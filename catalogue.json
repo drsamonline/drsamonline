@@ -55,6 +55,26 @@
     }
   ],
   "repos": {
+    "a2z": {
+      "description": "No description yet.",
+      "category": "other",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
+    "abhilekh": {
+      "description": "Offline, print-ready accreditation documents for Indian hospitals — NABH 6th Edition, SHCO, AYUSH and NCH MES. Runs in the browser. No server.",
+      "category": "health",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "accent-oracle": {
       "description": "It listens to four seconds of speech and guesses which accent it heard — on device, with a band on how sure it is.",
       "category": "audio",
@@ -1540,7 +1560,7 @@
       "tag": ""
     },
     "smlz": {
-      "description": "The CHCE browser front door \u2014 pack and unpack ZIP, TAR, TAR.GZ, GZIP and DEFLATE in a tab, with no upload, no account and no CDN.",
+      "description": "No description yet.",
       "category": "chce",
       "featured": false,
       "demo": true,
@@ -1585,6 +1605,16 @@
       "release": false,
       "kicker": "",
       "tag": ""
+    },
+    "TaskMeet": {
+      "description": "No description yet.",
+      "category": "other",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
     },
     "tessera": {
       "description": "UNDER DEVELOPMENT — not finished, not released. Federation mesh + CRM core with a hash-chained ledger. 748 tests, 53 documents, 4 claims unverified.",

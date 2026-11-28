@@ -143,7 +143,8 @@ shape it does.
 - <a href="https://drsamonline.github.io/saga-vn-engine/"><img src="assets/pills/saga-vn-engine.svg" height="24" alt="saga-vn-engine"></a> — Saga — a small, dependency-free visual-novel engine for the browser. Plain JavaScript, one stylesheet, no build step.
 - <a href="https://drsamonline.github.io/Scrap-and-Gun/"><img src="assets/pills/scrap-and-gun.svg" height="24" alt="Scrap-and-Gun"></a> — SCRAP & GUN — a retro pixel-art arena-defence shooter with tactical construction, escalating waves, persistent upgrades, roguelite drafts, bosses and local co-op.
 
-### <img src="assets/icons/health.svg" width="20" height="20" alt=""> Health & Medicine <img src="assets/pills/count-health.svg" height="22" alt="22 projects">
+### <img src="assets/icons/health.svg" width="20" height="20" alt=""> Health & Medicine <img src="assets/pills/count-health.svg" height="22" alt="23 projects">
+- <a href="https://github.com/drsamonline/abhilekh"><img src="assets/pills/abhilekh.svg" height="24" alt="abhilekh"></a> — Offline, print-ready accreditation documents for Indian hospitals — NABH 6th Edition, SHCO, AYUSH and NCH MES. Runs in the browser. No server.
 - <a href="https://drsamonline.github.io/app-babel/"><img src="assets/pills/app-babel.svg" height="24" alt="app-babel"></a> — A real-time bridge for sign language, on device.
 - <a href="https://drsamonline.github.io/app-encrypted-case-log/"><img src="assets/pills/app-encrypted-case-log.svg" height="24" alt="app-encrypted-case-log"></a> — Per-patient clinical notes encrypted on the device with AES-256-GCM — offline, no account, no server.
 - <a href="https://drsamonline.github.io/app-opd-register/"><img src="assets/pills/app-opd-register.svg" height="24" alt="app-opd-register"></a> — A daily OPD register for multi-location clinics — month register, dashboard, day-wise statistics, print and Excel. Offline, no account, no server.
@@ -279,12 +280,13 @@ shape it does.
 - <a href="https://drsamonline.github.io/weft8-kit/"><img src="assets/pills/weft8-kit.svg" height="24" alt="weft8-kit"></a> — The Loom's Weft-8 as a reusable kit — an auditable, step-limited rule engine you can drop into another app.
 - <a href="https://drsamonline.github.io/widgets-kit/"><img src="assets/pills/widgets-kit.svg" height="24" alt="widgets-kit"></a> — The component layer for offline apps: buttons, tags, avatars, alerts, progress, modals, drawers, toasts, menus, tabs, accordion, pagination, steps and layout. No CSS ships.
 
-### <img src="assets/icons/chce.svg" width="20" height="20" alt=""> CHCE Compression <img src="assets/pills/count-chce.svg" height="22" alt="6 projects">
+### <img src="assets/icons/chce.svg" width="20" height="20" alt=""> CHCE Compression <img src="assets/pills/count-chce.svg" height="22" alt="7 projects">
 - <a href="https://drsamonline.github.io/compfactory/"><img src="assets/pills/compfactory.svg" height="24" alt="compfactory"></a> — The development workspace for the CHCE multi-repository project.
 - <a href="https://drsamonline.github.io/HCS/"><img src="assets/pills/hcs.svg" height="24" alt="HCS"></a> — CHCE — Holistic Compression Sources: the reference compressor sources the CHCE engines are built from.
 - <a href="https://drsamonline.github.io/heavenzip/"><img src="assets/pills/heavenzip.svg" height="24" alt="heavenzip"></a> — The CHCE orchestrator — chains prebuilt compression binaries into one pipeline.
 - <a href="https://drsamonline.github.io/kosh/"><img src="assets/pills/kosh.svg" height="24" alt="kosh"></a> — The CHCE file workbench — split, squeeze, archive, verify and inspect files. CLI plus a local web UI.
 - <a href="https://drsamonline.github.io/lexora/"><img src="assets/pills/lexora.svg" height="24" alt="lexora"></a> — LEXORA — Layered EXact-text Repository and Adaptive compression architecture: canonicalise text, then compress it with guaranteed byte-exact recovery.
+- <a href="https://github.com/drsamonline/smlz"><img src="assets/pills/smlz.svg" height="24" alt="smlz"></a> — No description yet.
 - <a href="https://drsamonline.github.io/ziptastic/"><img src="assets/pills/ziptastic.svg" height="24" alt="ziptastic"></a> — The CHCE native engine — a single binary with the codecs embedded.
 
 ### <img src="assets/icons/infra.svg" width="20" height="20" alt=""> Meta & Infrastructure <img src="assets/pills/count-infra.svg" height="22" alt="9 projects">
@@ -298,8 +300,10 @@ shape it does.
 - <a href="https://drsamonline.github.io/profile-kit/"><img src="assets/pills/profile-kit.svg" height="24" alt="profile-kit"></a> — A small reusable kit for a theme-aware, self-updating GitHub profile — hero banner, metrics card and README generator.
 - <a href="https://drsamonline.github.io/skills/"><img src="assets/pills/skills.svg" height="24" alt="skills"></a> — Reusable, machine-consumable skills extracted from every drsamonline project — a categorised, self-updating catalogue.
 
-### <img src="assets/icons/other.svg" width="20" height="20" alt=""> Other / New <img src="assets/pills/count-other.svg" height="22" alt="1 projects">
+### <img src="assets/icons/other.svg" width="20" height="20" alt=""> Other / New <img src="assets/pills/count-other.svg" height="22" alt="3 projects">
+- <a href="https://github.com/drsamonline/a2z"><img src="assets/pills/a2z.svg" height="24" alt="a2z"></a> — No description yet.
 - <a href="https://drsamonline.github.io/MyChrome/"><img src="assets/pills/mychrome.svg" height="24" alt="MyChrome"></a> — Portable browser launcher for Windows. Downloads a browser, unpacks it beside the executable and runs it with its own profile. No installer, no registry, no admin rights — delete the folder to uninstall.
+- <a href="https://github.com/drsamonline/TaskMeet"><img src="assets/pills/taskmeet.svg" height="24" alt="TaskMeet"></a> — No description yet.
 
 <!-- PROJECTS:END -->
 
