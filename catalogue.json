@@ -1539,6 +1539,15 @@
       "kicker": "",
       "tag": ""
     },
+    "smlz": {
+      "description": "The CHCE browser front door \u2014 pack and unpack ZIP, TAR, TAR.GZ, GZIP and DEFLATE in a tab, with no upload, no account and no CDN.",
+      "category": "chce",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": ""
+    },
     "sorex": {
       "description": "A featherweight FLTK browser for machines the modern web forgot — a hardened, shell-scriptable fork of Dillo.",
       "category": "desktop",
