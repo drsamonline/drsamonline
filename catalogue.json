@@ -1560,11 +1560,11 @@
       "tag": ""
     },
     "smlz": {
-      "description": "No description yet.",
+      "description": "The CHCE browser front door — pack and unpack ZIP, TAR, TAR.GZ, GZIP and DEFLATE in a tab, with no upload, no account and no CDN.",
       "category": "chce",
       "featured": false,
       "demo": true,
-      "release": false,
+      "release": true,
       "kicker": "",
       "tag": ""
     },
