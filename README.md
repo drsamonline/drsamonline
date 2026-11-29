@@ -286,7 +286,7 @@ shape it does.
 - <a href="https://drsamonline.github.io/heavenzip/"><img src="assets/pills/heavenzip.svg" height="24" alt="heavenzip"></a> — The CHCE orchestrator — chains prebuilt compression binaries into one pipeline.
 - <a href="https://drsamonline.github.io/kosh/"><img src="assets/pills/kosh.svg" height="24" alt="kosh"></a> — The CHCE file workbench — split, squeeze, archive, verify and inspect files. CLI plus a local web UI.
 - <a href="https://drsamonline.github.io/lexora/"><img src="assets/pills/lexora.svg" height="24" alt="lexora"></a> — LEXORA — Layered EXact-text Repository and Adaptive compression architecture: canonicalise text, then compress it with guaranteed byte-exact recovery.
-- <a href="https://github.com/drsamonline/smlz"><img src="assets/pills/smlz.svg" height="24" alt="smlz"></a> — No description yet.
+- <a href="https://drsamonline.github.io/smlz/"><img src="assets/pills/smlz.svg" height="24" alt="smlz"></a> — Pack, compress and unpack files in the browser. No upload, no account, no CDN.
 - <a href="https://drsamonline.github.io/ziptastic/"><img src="assets/pills/ziptastic.svg" height="24" alt="ziptastic"></a> — The CHCE native engine — a single binary with the codecs embedded.
 
 ### <img src="assets/icons/infra.svg" width="20" height="20" alt=""> Meta & Infrastructure <img src="assets/pills/count-infra.svg" height="22" alt="9 projects">
@@ -301,9 +301,9 @@ shape it does.
 - <a href="https://drsamonline.github.io/skills/"><img src="assets/pills/skills.svg" height="24" alt="skills"></a> — Reusable, machine-consumable skills extracted from every drsamonline project — a categorised, self-updating catalogue.
 
 ### <img src="assets/icons/other.svg" width="20" height="20" alt=""> Other / New <img src="assets/pills/count-other.svg" height="22" alt="3 projects">
-- <a href="https://github.com/drsamonline/a2z"><img src="assets/pills/a2z.svg" height="24" alt="a2z"></a> — No description yet.
+- <a href="https://drsamonline.github.io/a2z/"><img src="assets/pills/a2z.svg" height="24" alt="a2z"></a> — The CHCE browser front end. Convert, compress, minify, unpack and inspect files on your own device — no upload, no account, no server, no telemetry, and no CDN.
 - <a href="https://drsamonline.github.io/MyChrome/"><img src="assets/pills/mychrome.svg" height="24" alt="MyChrome"></a> — Portable browser launcher for Windows. Downloads a browser, unpacks it beside the executable and runs it with its own profile. No installer, no registry, no admin rights — delete the folder to uninstall.
-- <a href="https://github.com/drsamonline/TaskMeet"><img src="assets/pills/taskmeet.svg" height="24" alt="TaskMeet"></a> — No description yet.
+- <a href="https://drsamonline.github.io/TaskMeet/"><img src="assets/pills/taskmeet.svg" height="24" alt="TaskMeet"></a> — Notes in. Decisions out. A private workspace where a meeting note becomes a numbered decision, and every decision keeps the follow-ups that hold it up.
 
 <!-- PROJECTS:END -->
 

@@ -56,7 +56,7 @@
   ],
   "repos": {
     "a2z": {
-      "description": "No description yet.",
+      "description": "The CHCE browser front end. Convert, compress, minify, unpack and inspect files on your own device — no upload, no account, no server, no telemetry, and no CDN.",
       "category": "other",
       "featured": false,
       "demo": false,
@@ -1560,7 +1560,7 @@
       "tag": ""
     },
     "smlz": {
-      "description": "The CHCE browser front door — pack and unpack ZIP, TAR, TAR.GZ, GZIP and DEFLATE in a tab, with no upload, no account and no CDN.",
+      "description": "Pack, compress and unpack files in the browser. No upload, no account, no CDN.",
       "category": "chce",
       "featured": false,
       "demo": true,
@@ -1607,7 +1607,7 @@
       "tag": ""
     },
     "TaskMeet": {
-      "description": "No description yet.",
+      "description": "Notes in. Decisions out. A private workspace where a meeting note becomes a numbered decision, and every decision keeps the follow-ups that hold it up.",
       "category": "other",
       "featured": false,
       "demo": false,
