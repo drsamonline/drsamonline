@@ -289,6 +289,13 @@ shape it does.
 - <a href="https://drsamonline.github.io/smlz/"><img src="assets/pills/smlz.svg" height="24" alt="smlz"></a> — Pack, compress and unpack files in the browser. No upload, no account, no CDN.
 - <a href="https://drsamonline.github.io/ziptastic/"><img src="assets/pills/ziptastic.svg" height="24" alt="ziptastic"></a> — The CHCE native engine — a single binary with the codecs embedded.
 
+Who reads what is written down once, not eight times:
+**[the fleet's format boundaries](https://github.com/drsamonline/compfactory/blob/main/docs/FLEET.md)** —
+which member opens which container, and the rule that a member which cannot read a
+file names the one that can. `smlz` refuses a 7z in words and points at the tool that
+extracts it; `ziptastic` decodes `.dr` and nothing else; `kosh` extracts `.tar.xz`,
+`.tar.bz2` and `.tar.zst` and inspects the rest.
+
 ### <img src="assets/icons/infra.svg" width="20" height="20" alt=""> Meta & Infrastructure <img src="assets/pills/count-infra.svg" height="22" alt="9 projects">
 - <a href="https://drsamonline.github.io/app-builder/"><img src="assets/pills/app-builder.svg" height="24" alt="app-builder"></a> — A shared build kit that compiles a static web app into a single-file portable Windows EXE and an Android WebView APK.
 - <a href="https://drsamonline.github.io/app-companion-forge/"><img src="assets/pills/app-companion-forge.svg" height="24" alt="app-companion-forge"></a> — Forge tooling, not a product app — an offline pocket console for the Forge system.
