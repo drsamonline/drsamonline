@@ -144,7 +144,7 @@ shape it does.
 - <a href="https://drsamonline.github.io/Scrap-and-Gun/"><img src="assets/pills/scrap-and-gun.svg" height="24" alt="Scrap-and-Gun"></a> — SCRAP & GUN — a retro pixel-art arena-defence shooter with tactical construction, escalating waves, persistent upgrades, roguelite drafts, bosses and local co-op.
 
 ### <img src="assets/icons/health.svg" width="20" height="20" alt=""> Health & Medicine <img src="assets/pills/count-health.svg" height="22" alt="23 projects">
-- <a href="https://github.com/drsamonline/abhilekh"><img src="assets/pills/abhilekh.svg" height="24" alt="abhilekh"></a> — Offline, print-ready accreditation documents for Indian hospitals — NABH 6th Edition, SHCO, AYUSH and NCH MES. Runs in the browser. No server.
+- <a href="https://drsamonline.github.io/abhilekh/"><img src="assets/pills/abhilekh.svg" height="24" alt="abhilekh"></a> — Offline, print-ready accreditation documents for Indian hospitals — NABH 6th Edition, SHCO, AYUSH and NCH MES. Runs in the browser. No server.
 - <a href="https://drsamonline.github.io/app-babel/"><img src="assets/pills/app-babel.svg" height="24" alt="app-babel"></a> — A real-time bridge for sign language, on device.
 - <a href="https://drsamonline.github.io/app-encrypted-case-log/"><img src="assets/pills/app-encrypted-case-log.svg" height="24" alt="app-encrypted-case-log"></a> — Per-patient clinical notes encrypted on the device with AES-256-GCM — offline, no account, no server.
 - <a href="https://drsamonline.github.io/app-opd-register/"><img src="assets/pills/app-opd-register.svg" height="24" alt="app-opd-register"></a> — A daily OPD register for multi-location clinics — month register, dashboard, day-wise statistics, print and Excel. Offline, no account, no server.
@@ -288,13 +288,6 @@ shape it does.
 - <a href="https://drsamonline.github.io/lexora/"><img src="assets/pills/lexora.svg" height="24" alt="lexora"></a> — LEXORA — Layered EXact-text Repository and Adaptive compression architecture: canonicalise text, then compress it with guaranteed byte-exact recovery.
 - <a href="https://drsamonline.github.io/smlz/"><img src="assets/pills/smlz.svg" height="24" alt="smlz"></a> — Pack, compress and unpack files in the browser. No upload, no account, no CDN.
 - <a href="https://drsamonline.github.io/ziptastic/"><img src="assets/pills/ziptastic.svg" height="24" alt="ziptastic"></a> — The CHCE native engine — a single binary with the codecs embedded.
-
-Who reads what is written down once, not eight times:
-**[the fleet's format boundaries](https://github.com/drsamonline/compfactory/blob/main/docs/FLEET.md)** —
-which member opens which container, and the rule that a member which cannot read a
-file names the one that can. `smlz` refuses a 7z in words and points at the tool that
-extracts it; `ziptastic` decodes `.dr` and nothing else; `kosh` extracts `.tar.xz`,
-`.tar.bz2` and `.tar.zst` and inspects the rest.
 
 ### <img src="assets/icons/infra.svg" width="20" height="20" alt=""> Meta & Infrastructure <img src="assets/pills/count-infra.svg" height="22" alt="9 projects">
 - <a href="https://drsamonline.github.io/app-builder/"><img src="assets/pills/app-builder.svg" height="24" alt="app-builder"></a> — A shared build kit that compiles a static web app into a single-file portable Windows EXE and an Android WebView APK.
