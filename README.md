@@ -390,6 +390,28 @@ are free and stay free. Where a book is on sale, the link is in its row.
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/drsamonline/drsamonline/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/drsamonline/drsamonline/output/github-snake.svg">
+    <img src="https://raw.githubusercontent.com/drsamonline/drsamonline/output/github-snake.svg" alt="This account's contribution graph, being eaten by a snake" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <sub>Every square is a day that had work in it. The snake is drawn by <code>snake.yml</code> and
+  committed to this repository's <code>output</code> branch — no render service is asked for the
+  picture, so the page still makes no request to anyone else's server.</sub>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/langs-light.svg">
+    <img src="assets/langs-light.svg" alt="Languages used across the repositories" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/metrics-light.svg">
     <img src="assets/metrics-light.svg" alt="Contribution activity and calendar for drsamonline" width="480">
@@ -397,15 +419,16 @@ are free and stay free. Where a book is on sale, the link is in its row.
 </p>
 
 <p align="center">
-  <sub>Contribution activity, rendered from the GitHub API by a scheduled workflow. The strip at the
-  top of this page is counted the same way, on every run.</sub>
+  <sub>The languages card and the strip at the top of this page are counted from the same API call,
+  on every run. Contribution activity is rendered the same way. Every one of them is an SVG committed
+  to this repository — nothing on this page is fetched from a third party.</sub>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
 ## Colophon
 
-**How this page is made.** Two GitHub Actions workflows and one file. `catalogue.json` holds the
+**How this page is made.** A few GitHub Actions workflows and one file. `catalogue.json` holds the
 description and the purpose of every repository; this profile and the [project hub](https://drsamonline.github.io/)
 are both generated from it, daily. A new repository appears in both without anyone editing this
 page — and if a description is edited on GitHub, this page follows it on the next run. The numbers

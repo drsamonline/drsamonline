@@ -55,6 +55,7 @@ PILLS = os.path.join(ROOT, "assets", "pills")
 ACHIEVEMENTS = os.path.join(ROOT, "assets", "achievements")
 
 FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"
+MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace"
 
 PROJ_START, PROJ_END = "<!-- PROJECTS:START -->", "<!-- PROJECTS:END -->"
 NUM_START, NUM_END = "<!-- NUMBERS:START -->", "<!-- NUMBERS:END -->"
@@ -523,6 +524,80 @@ def write_stats(projects, api_repos, public_repos):
         write_if_changed(os.path.join(ROOT, "assets", "stats-%s.svg" % theme),
                          render_stats(theme, cells))
     print("stats: " + " \u00b7 ".join("%s %s" % (v, l.lower()) for v, l in cells))
+    write_langs(live)
+
+
+# The colours GitHub itself uses for these languages, so the bar matches the dot
+# the same repository shows on its own page.
+LANG_COLOURS = {
+    "JavaScript": "#F1E05A", "TypeScript": "#3178C6", "Python": "#3572A5",
+    "HTML": "#E34C26", "CSS": "#563D7C", "Rust": "#DEA584", "C": "#555555",
+    "C++": "#F34B7D", "Shell": "#89E051", "Dart": "#00B4AB", "Java": "#B07219",
+    "GDScript": "#355570", "C#": "#178600", "Go": "#00ADD8", "Lua": "#000080",
+    "Kotlin": "#A97BFF", "Swift": "#F05138", "Ruby": "#701516", "PHP": "#4F5D95",
+    "Makefile": "#427819", "PowerShell": "#012456", "Batchfile": "#C1F12E",
+    "Nix": "#7E7EFF", "Vue": "#41B883", "WebAssembly": "#654FF0", "GLSL": "#5686A5",
+    "CMake": "#DA3434", "Dockerfile": "#384D54", "Assembly": "#6E4C13",
+    "Jupyter Notebook": "#DA5B0B", "Astro": "#FF5A03", "Svelte": "#FF3E00",
+    "Roff": "#ECDEBE", "Objective-C": "#438EFF", "Perl": "#0298C3", "Haxe": "#DF7900",
+}
+FALLBACK_COLOUR = "#64748B"
+
+
+def write_langs(live):
+    """A top-languages card, drawn here instead of requested from a render service.
+
+    github-readme-stats would do this from a URL, which means the card on the page
+    is fetched from someone else's server every time the page is read - the one
+    thing this profile says it does not do. The counts come from the same API call
+    the rest of the page already makes, so the picture cannot disagree with the
+    numbers beside it.
+    """
+    counts = {}
+    for r in live:
+        lang = r.get("language")
+        if lang:
+            counts[lang] = counts.get(lang, 0) + 1
+    total = sum(counts.values()) or 1
+    top = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))[:8]
+    for theme in ("light", "dark"):
+        write_if_changed(os.path.join(ROOT, "assets", "langs-%s.svg" % theme),
+                         render_langs(theme, top, total, len(live)))
+    print("langs: " + ", ".join("%s %d" % kv for kv in top))
+
+
+def render_langs(theme, top, total, n_repos):
+    dark = theme == "dark"
+    ink = "#E7EAF0" if dark else "#12161E"
+    mute = "#9AA4B2" if dark else "#5A6473"
+    bg = "#0E1420" if dark else "#FFFFFF"
+    edge = "#243043" if dark else "#E4E8EF"
+    x0, w = 40, 1120
+    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" '
+             'viewBox="0 0 1200 300" role="img" aria-label="Languages used across the fleet">',
+             '<rect width="1200" height="300" rx="14" fill="%s" stroke="%s"/>' % (bg, edge),
+             '<text x="40" y="54" font-family="%s" font-size="12" letter-spacing="2.8" fill="%s">LANGUAGES ACROSS THE FLEET</text>'
+             % (FONT, mute)]
+    cursor = float(x0)
+    for lang, n in top:
+        seg = w * n / total
+        parts.append('<rect x="%.1f" y="80" width="%.1f" height="26" fill="%s"/>'
+                     % (cursor, max(seg, 2), LANG_COLOURS.get(lang, FALLBACK_COLOUR)))
+        cursor += seg
+    parts.append('<rect x="%d" y="80" width="%d" height="26" rx="6" fill="none" stroke="%s"/>'
+                 % (x0, w, edge))
+    for i, (lang, n) in enumerate(top):
+        col, row = i % 3, i // 3
+        x = x0 + col * 380
+        y = 158 + row * 46
+        parts.append('<circle cx="%d" cy="%d" r="6" fill="%s"/>'
+                     % (x + 6, y - 4, LANG_COLOURS.get(lang, FALLBACK_COLOUR)))
+        parts.append('<text x="%d" y="%d" font-family="%s" font-size="16" fill="%s">%s</text>'
+                     % (x + 22, y, FONT, ink, esc(lang)))
+        parts.append('<text x="%d" y="%d" text-anchor="end" font-family="%s" font-size="13" fill="%s">%d \u00b7 %d%%</text>'
+                     % (x + 340, y, MONO, mute, n, round(100 * n / total)))
+    parts.append('</svg>')
+    return "\n".join(parts) + "\n"
 
 
 # --------------------------------------------------------------------------- #

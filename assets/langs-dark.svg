@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Languages used across the fleet">
+<rect width="1200" height="300" rx="14" fill="#0E1420" stroke="#243043"/>
+<text x="40" y="54" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" letter-spacing="2.8" fill="#9AA4B2">LANGUAGES ACROSS THE FLEET</text>
+<rect x="40.0" y="80" width="677.9" height="26" fill="#F1E05A"/>
+<rect x="717.9" y="80" width="176.8" height="26" fill="#3572A5"/>
+<rect x="894.7" y="80" width="100.2" height="26" fill="#E34C26"/>
+<rect x="994.9" y="80" width="47.2" height="26" fill="#3178C6"/>
+<rect x="1042.1" y="80" width="35.4" height="26" fill="#DEA584"/>
+<rect x="1077.5" y="80" width="23.6" height="26" fill="#555555"/>
+<rect x="1101.1" y="80" width="23.6" height="26" fill="#F34B7D"/>
+<rect x="1124.6" y="80" width="5.9" height="26" fill="#64748B"/>
+<rect x="40" y="80" width="1120" height="26" rx="6" fill="none" stroke="#243043"/>
+<circle cx="46" cy="154" r="6" fill="#F1E05A"/>
+<text x="62" y="158" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#E7EAF0">JavaScript</text>
+<text x="380" y="158" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#9AA4B2">115 · 61%</text>
+<circle cx="426" cy="154" r="6" fill="#3572A5"/>
+<text x="442" y="158" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#E7EAF0">Python</text>
+<text x="760" y="158" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#9AA4B2">30 · 16%</text>
+<circle cx="806" cy="154" r="6" fill="#E34C26"/>
+<text x="822" y="158" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#E7EAF0">HTML</text>
+<text x="1140" y="158" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#9AA4B2">17 · 9%</text>
+<circle cx="46" cy="200" r="6" fill="#3178C6"/>
+<text x="62" y="204" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#E7EAF0">TypeScript</text>
+<text x="380" y="204" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#9AA4B2">8 · 4%</text>
+<circle cx="426" cy="200" r="6" fill="#DEA584"/>
+<text x="442" y="204" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#E7EAF0">Rust</text>
+<text x="760" y="204" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#9AA4B2">6 · 3%</text>
+<circle cx="806" cy="200" r="6" fill="#555555"/>
+<text x="822" y="204" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#E7EAF0">C</text>
+<text x="1140" y="204" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#9AA4B2">4 · 2%</text>
+<circle cx="46" cy="246" r="6" fill="#F34B7D"/>
+<text x="62" y="250" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#E7EAF0">C++</text>
+<text x="380" y="250" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#9AA4B2">4 · 2%</text>
+<circle cx="426" cy="246" r="6" fill="#64748B"/>
+<text x="442" y="250" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#E7EAF0">AutoIt</text>
+<text x="760" y="250" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#9AA4B2">1 · 1%</text>
+</svg>
