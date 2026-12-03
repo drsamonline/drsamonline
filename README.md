@@ -123,13 +123,17 @@ shape it does.
 - <a href="https://drsamonline.github.io/TTB/"><img src="assets/pills/ttb.svg" height="24" alt="TTB"></a> — TinyToolBox — 591 tiny utilities bundled into one lightweight, offline-first browser extension for Chrome, Edge, Firefox and Safari.
 - <a href="https://drsamonline.github.io/ULTIMATE-WINDOWS-OPTIMIZER/"><img src="assets/pills/ultimate-windows-optimizer.svg" height="24" alt="ULTIMATE-WINDOWS-OPTIMIZER"></a> — A PowerShell and batch toolkit for documented, reversible Windows 10/11 debloat and performance tweaks.
 
-### <img src="assets/icons/games.svg" width="20" height="20" alt=""> Games & Engines <img src="assets/pills/count-games.svg" height="22" alt="18 projects">
+### <img src="assets/icons/games.svg" width="20" height="20" alt=""> Games & Engines <img src="assets/pills/count-games.svg" height="22" alt="22 projects">
 - <a href="https://drsamonline.github.io/aethelgard-games/"><img src="assets/pills/aethelgard-games.svg" height="24" alt="aethelgard-games"></a> — Two free Aethelgard browser games — a visual novel (The Books) and a role-playing game (Chronicles of Fate).
 - <a href="https://drsamonline.github.io/aethelgard-rpg-engine/"><img src="assets/pills/aethelgard-rpg-engine.svg" height="24" alt="aethelgard-rpg-engine"></a> — A dependency-free vanilla-JavaScript engine for deep single-player browser RPGs. Engine only — the games it powers live in aethelgard-games.
+- <a href="https://drsamonline.github.io/APEX/"><img src="assets/pills/apex.svg" height="24" alt="APEX"></a> — A browser-based open-world superpower simulation built on Three.js (WebGPU + TSL), Rust/WASM and Rapier. Batch 1 of 7 is playable.
 - <a href="https://drsamonline.github.io/app-rally/"><img src="assets/pills/app-rally.svg" height="24" alt="app-rally"></a> — Party games for everyone in the room.
 - <a href="https://drsamonline.github.io/app-story-engine/"><img src="assets/pills/app-story-engine.svg" height="24" alt="app-story-engine"></a> — A book the reader moves through: choices, carried state, and a trail of where you have been. Offline, no accounts.
 - <a href="https://drsamonline.github.io/dance-fight/"><img src="assets/pills/dance-fight.svg" height="24" alt="dance-fight"></a> — A single-file browser rhythm game where every fight move is a dance move, driven by the beat grid of your own track.
+- <a href="https://drsamonline.github.io/eldervale/"><img src="assets/pills/eldervale.svg" height="24" alt="eldervale"></a> — A third-person low-poly action RPG that runs in a browser tab. Sword, sprint, quest, save — Three.js r160 + TypeScript + Vite, and every tree, bone and sound effect generated in code.
 - <a href="https://drsamonline.github.io/eon-commando/"><img src="assets/pills/eon-commando.svg" height="24" alt="eon-commando"></a> — EON COMMANDO — a retro run-and-gun platformer in one self-contained HTML file: three eras, five weapons, three bosses, chiptune audio. No dependencies, works offline.
+- <a href="https://github.com/drsamonline/GAMEASSETS"><img src="assets/pills/gameassets.svg" height="24" alt="GAMEASSETS"></a> — GAME ASSESTS COLLECTION
+- <a href="https://github.com/drsamonline/GAMEASSETS2"><img src="assets/pills/gameassets2.svg" height="24" alt="GAMEASSETS2"></a> — GAME ASSESTS COLLECTION 2
 - <a href="https://drsamonline.github.io/Hellgate/"><img src="assets/pills/hellgate.svg" height="24" alt="Hellgate"></a> — A Doom-style 2.5D arena shooter in a browser tab — procedural sector maps, three weapons, zero external assets.
 - <a href="https://drsamonline.github.io/idle-city-ages-of-growth/"><img src="assets/pills/idle-city-ages-of-growth.svg" height="24" alt="idle-city-ages-of-growth"></a> — A single-file idle city-builder that grows from a Stone Age village into a Fusion Age world-city.
 - <a href="https://drsamonline.github.io/neon-engine/"><img src="assets/pills/neon-engine.svg" height="24" alt="neon-engine"></a> — A code-only open-world game engine for the browser — no assets, no dependencies; every texture, mesh and sound is generated at runtime.
@@ -300,9 +304,10 @@ shape it does.
 - <a href="https://drsamonline.github.io/profile-kit/"><img src="assets/pills/profile-kit.svg" height="24" alt="profile-kit"></a> — A small reusable kit for a theme-aware, self-updating GitHub profile — hero banner, metrics card and README generator.
 - <a href="https://drsamonline.github.io/skills/"><img src="assets/pills/skills.svg" height="24" alt="skills"></a> — Reusable, machine-consumable skills extracted from every drsamonline project — a categorised, self-updating catalogue.
 
-### <img src="assets/icons/other.svg" width="20" height="20" alt=""> Other / New <img src="assets/pills/count-other.svg" height="22" alt="3 projects">
+### <img src="assets/icons/other.svg" width="20" height="20" alt=""> Other / New <img src="assets/pills/count-other.svg" height="22" alt="4 projects">
 - <a href="https://drsamonline.github.io/a2z/"><img src="assets/pills/a2z.svg" height="24" alt="a2z"></a> — The CHCE browser front end. Convert, compress, minify, unpack and inspect files on your own device — no upload, no account, no server, no telemetry, and no CDN.
 - <a href="https://drsamonline.github.io/MyChrome/"><img src="assets/pills/mychrome.svg" height="24" alt="MyChrome"></a> — Portable browser launcher for Windows. Downloads a browser, unpacks it beside the executable and runs it with its own profile. No installer, no registry, no admin rights — delete the folder to uninstall.
+- <a href="https://drsamonline.github.io/Nived/"><img src="assets/pills/nived.svg" height="24" alt="Nived"></a> — No description yet.
 - <a href="https://drsamonline.github.io/TaskMeet/"><img src="assets/pills/taskmeet.svg" height="24" alt="TaskMeet"></a> — Notes in. Decisions out. A private workspace where a meeting note becomes a numbered decision, and every decision keeps the follow-ups that hold it up.
 
 <!-- PROJECTS:END -->

@@ -129,6 +129,16 @@
       "kicker": "",
       "tag": ""
     },
+    "APEX": {
+      "description": "A browser-based open-world superpower simulation built on Three.js (WebGPU + TSL), Rust/WASM and Rapier. Batch 1 of 7 is playable.",
+      "category": "games",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "app-argue": {
       "description": "Practise being pushed back on — a counterparty with a hidden goal and a script, plus the strongest honest case against your own position.",
       "category": "mind",
@@ -894,6 +904,16 @@
       "tag": "",
       "pin": true
     },
+    "eldervale": {
+      "description": "A third-person low-poly action RPG that runs in a browser tab. Sword, sprint, quest, save — Three.js r160 + TypeScript + Vite, and every tree, bone and sound effect generated in code.",
+      "category": "games",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "eon-commando": {
       "description": "EON COMMANDO — a retro run-and-gun platformer in one self-contained HTML file: three eras, five weapons, three bosses, chiptune audio. No dependencies, works offline.",
       "category": "games",
@@ -959,6 +979,26 @@
       "release": false,
       "kicker": "",
       "tag": ""
+    },
+    "GAMEASSETS": {
+      "description": "GAME ASSESTS COLLECTION",
+      "category": "games",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
+    "GAMEASSETS2": {
+      "description": "GAME ASSESTS COLLECTION 2",
+      "category": "games",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
     },
     "gentle-pediatrics-companion": {
       "description": "A triage-first home companion for a sick child — nine common childhood situations, a red-flag check and remedy orientation from the book Gentle Pediatrics.",
@@ -1318,6 +1358,16 @@
     "NIDHI": {
       "description": "A private record vault. Records, folders, tags and [[links]] between them — offline, no account, no server, no telemetry. Everything stays on the device you opened it on.",
       "category": "mind",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
+    "Nived": {
+      "description": "No description yet.",
+      "category": "other",
       "featured": false,
       "demo": true,
       "release": false,
