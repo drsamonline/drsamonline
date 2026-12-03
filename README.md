@@ -1,9 +1,4 @@
 
-<!-- visual:start -->
-<p align="center">
-  <img src="assets/readme/card.svg" alt="drsamonline — Dr. Sohil Momin — homeopathic physician &amp; builder of offline-first open-source software" width="100%">
-</p>
-<!-- visual:end -->
 <div align="center">
 
 <picture>
