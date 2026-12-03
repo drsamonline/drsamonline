@@ -98,7 +98,7 @@
 | <img src="assets/icons/desktop.svg" width="18" height="18" alt=""> | **Tools & System** | <img src="assets/pills/count-tools.svg" height="20" alt="33 projects"> | a2z, ai-bridge, All4ONE, app-babel, and 29 more |
 | <img src="assets/icons/learning.svg" width="18" height="18" alt=""> | **Learning & Reference** | <img src="assets/pills/count-learning.svg" height="20" alt="19 projects"> | app-argue, app-belief, app-claim, app-esoteric, and 15 more |
 | <img src="assets/icons/audio.svg" width="18" height="18" alt=""> | **Media & Creative** | <img src="assets/pills/count-media.svg" height="20" alt="12 projects"> | accent-oracle, ambient-sound-studio, app-daily-doodle, app-oracle, and 8 more |
-| <img src="assets/icons/business.svg" width="18" height="18" alt=""> | **Business & Productivity** | <img src="assets/pills/count-business.svg" height="20" alt="33 projects"> | app-attention, app-carrier, app-decay, app-doc-diff, and 29 more |
+| <img src="assets/icons/business.svg" width="18" height="18" alt=""> | **Business & Productivity** | <img src="assets/pills/count-business.svg" height="20" alt="32 projects"> | app-attention, app-carrier, app-decay, app-doc-diff, and 28 more |
 | <img src="assets/icons/kits.svg" width="18" height="18" alt=""> | **Libraries & Kits** | <img src="assets/pills/count-kits.svg" height="20" alt="28 projects"> | art-kit, astro-kit, audio-kit, book-kit, and 24 more |
 | <img src="assets/icons/infra.svg" width="18" height="18" alt=""> | **Platforms & Infrastructure** | <img src="assets/pills/count-infra.svg" height="20" alt="22 projects"> | app-builder, app-clip-loom, app-companion-forge, app-jacquard, and 18 more |
 
@@ -258,7 +258,7 @@ Ten to open first — the widest, the deepest, and the ones the rest are built o
 - <a href="https://drsamonline.github.io/musicgen/"><img src="assets/pills/musicgen.svg" height="24" alt="musicgen"></a> — A pocket generative composer — an offline-first PWA that writes, synthesises, masters and exports music in the browser, with no server and no samples.
 - <a href="https://drsamonline.github.io/neonboom/"><img src="assets/pills/neonboom.svg" height="24" alt="neonboom"></a> — A beat workstation that lives in a browser tab. 27 procedurally synthesised loops, hardware-style pad grid, canvas arrangement, mixer with sends, master FX, automation, scenes and WAV/stem export. Offline-first PWA, 192 KB single file, zero dependencies. Feature-frozen at 2.4.0.
 
-### <img src="assets/icons/business.svg" width="20" height="20" alt=""> Business & Productivity <sub>&middot; 33</sub>
+### <img src="assets/icons/business.svg" width="20" height="20" alt=""> Business & Productivity <sub>&middot; 32</sub>
 - <a href="https://drsamonline.github.io/app-attention/"><img src="assets/pills/app-attention.svg" height="24" alt="app-attention"></a> — Run a focus session, log every interruption in one tap, and see where the drift actually happens — by hour and by label.
 - <a href="https://drsamonline.github.io/app-carrier/"><img src="assets/pills/app-carrier.svg" height="24" alt="app-carrier"></a> — Carry a message to someone who has no network.
 - <a href="https://drsamonline.github.io/app-decay/"><img src="assets/pills/app-decay.svg" height="24" alt="app-decay"></a> — Notes with a life — they fire for a set number of days before you can act on them, grow with attention, and compost into a soil you can still search.
@@ -286,8 +286,7 @@ Ten to open first — the widest, the deepest, and the ones the rest are built o
 - <a href="https://drsamonline.github.io/planner-pro/"><img src="assets/pills/planner-pro.svg" height="24" alt="planner-pro"></a> — An offline-first planner for day, week, month and year. Multi-profile, PIN locked, no accounts, no servers, no networking code. ~210 KB of vanilla JS.
 - <a href="https://drsamonline.github.io/seance/"><img src="assets/pills/seance.svg" height="24" alt="seance"></a> — Strongbox — sealed notes opened once: seal a note with a passphrase and it opens a single time. Offline, no accounts.
 - <a href="https://drsamonline.github.io/smartbill-app/"><img src="assets/pills/smartbill-app.svg" height="24" alt="smartbill-app"></a> — A fast, serverless single-page GST billing and invoicing app for Indian businesses, with local IndexedDB storage.
-- <a href="https://drsamonline.github.io/smartnote-scheduler/"><img src="assets/pills/smartnote-scheduler.svg" height="24" alt="smartnote-scheduler"></a> — Notes that schedule themselves — write in plain English and the note is classified, prioritised, dated and reminded. In development.
-- <a href="https://drsamonline.github.io/SmartNotes/"><img src="assets/pills/smartnotes.svg" height="24" alt="SmartNotes"></a> — SmartNote Scheduler — AI-powered notes, reminders and scheduling: write in plain English and it files itself.
+- <a href="https://drsamonline.github.io/SmartNotes/"><img src="assets/pills/smartnotes.svg" height="24" alt="SmartNotes"></a> — Notes that schedule themselves — write in plain English and the note is classified, prioritised, dated and reminded. React 19 + tRPC, SQLite or MySQL, portable Windows and Linux builds, offline mode. The app's only home since the earlier build was merged into it.
 - <a href="https://drsamonline.github.io/TaskMeet/"><img src="assets/pills/taskmeet.svg" height="24" alt="TaskMeet"></a> — Notes in. Decisions out. A private workspace where a meeting note becomes a numbered decision, and every decision keeps the follow-ups that hold it up.
 - <a href="https://drsamonline.github.io/tessera/"><img src="assets/pills/tessera.svg" height="24" alt="tessera"></a> — UNDER DEVELOPMENT — not finished, not released. Federation mesh + CRM core with a hash-chained ledger. 748 tests, 53 documents, 4 claims unverified.
 - <a href="https://drsamonline.github.io/tessera-app/"><img src="assets/pills/tessera-app.svg" height="24" alt="tessera-app"></a> — UNDER DEVELOPMENT — not finished, not released. Single-file CRM console: provenance per field, hash-chained ledger, works offline and as an installable app.
@@ -353,18 +352,31 @@ Ten to open first — the widest, the deepest, and the ones the rest are built o
 
 ## The books, and the apps that come with them
 
-Seven of these projects are companions to books I have written — the book does the reading, the app
-does the practice: a checklist, a symptom finder, a case log, a set of flashcards.
+Eight of these projects are companions to books I have written — the book does the reading, the app
+does the practice: a checklist, a symptom finder, a case log, a set of flashcards. The web editions
+are free and stay free. Where a book is on sale, the link is in its row.
 
-| The book | The companion | What it does |
-| :-- | :-- | :-- |
-| *Gentle Pediatrics* | [gentle-pediatrics-companion](https://drsamonline.github.io/gentle-pediatrics-companion/) | Triage-first help for a sick child: nine common situations, a red-flag check, remedy orientation. |
-| *The Skin Is a Liar* | [skin-case-tracker](https://drsamonline.github.io/skin-case-tracker/) | A private skin-case log with a 90-day pattern engine. |
-| *The Whispering Body* | [whispering-body-first-aid](https://drsamonline.github.io/whispering-body-first-aid/) | A home first-aid box of 30 remedies, with a symptom finder and emergency signs. |
-| *The Symphony of the Present* | [the-symphony-companion](https://drsamonline.github.io/the-symphony-companion/) | The ideas as cards, the practices as a checklist, a breathing timer, a gratitude journal. |
-| *The Unstoppable Mind* | [unstoppable-mind-companion](https://drsamonline.github.io/unstoppable-mind-companion/) | Key points, exercises, a seven-day challenge, flashcards. |
-| *Read. Live. Transform.* | [read-live-transform-app](https://drsamonline.github.io/read-live-transform-app/) | A practical reading of the Qur'an: read the verse, live the practice, keep the change. |
-| *Mnemosyne Materia Medica* | [mnemosyne-companion](https://drsamonline.github.io/mnemosyne-companion/) | A hundred polycrest remedies as poetic pearls, keynotes and spaced repetition. |
+| The book | Softcover | Kindle | The companion |
+| :-- | :-- | :-- | :-- |
+| ***Open Materia Medica*** — 758 pages | [Buy](https://www.amazon.com/dp/B0HRJTCD79) <sub>US</sub> | [Buy](https://www.amazon.com/Open-Materia-Medica-classical-language-ebook/dp/B0HQP2K44S/) <sub>$3.18</sub> | [open-materia-medica](https://drsamonline.github.io/open-materia-medica/) — the classical materia medica in plain language: 344 remedy portraits, free in the browser, with an offline Android app. |
+| *Gentle Pediatrics* | — | — | [gentle-pediatrics-companion](https://drsamonline.github.io/gentle-pediatrics-companion/) — triage-first help for a sick child: nine common situations, a red-flag check, remedy orientation. |
+| *The Skin Is a Liar* | — | — | [skin-case-tracker](https://drsamonline.github.io/skin-case-tracker/) — a private skin-case log with a 90-day pattern engine. |
+| *The Whispering Body* | — | — | [whispering-body-first-aid](https://drsamonline.github.io/whispering-body-first-aid/) — a home first-aid box of 30 remedies, with a symptom finder and emergency signs. |
+| *The Symphony of the Present* | — | — | [the-symphony-companion](https://drsamonline.github.io/the-symphony-companion/) — the ideas as cards, the practices as a checklist, a breathing timer, a gratitude journal. |
+| *The Unstoppable Mind* | — | — | [unstoppable-mind-companion](https://drsamonline.github.io/unstoppable-mind-companion/) — key points, exercises, a seven-day challenge, flashcards. |
+| *Read. Live. Transform.* | — | — | [read-live-transform-app](https://drsamonline.github.io/read-live-transform-app/) — a practical reading of the Qur'an: read the verse, live the practice, keep the change. |
+| *Mnemosyne Materia Medica* | — | — | [mnemosyne-companion](https://drsamonline.github.io/mnemosyne-companion/) — a hundred polycrest remedies as poetic pearls, keynotes and spaced repetition. |
+
+> [!NOTE]
+> **Softcover and Kindle — coming soon for the other seven.**
+> *Gentle Pediatrics*, *The Skin Is a Liar*, *The Whispering Body*, *The Symphony of the Present*,
+> *The Unstoppable Mind*, *Read. Live. Transform.* and *Mnemosyne Materia Medica* are written, and
+> their companions are free here today. Their print and Kindle editions are not on sale yet; when
+> they are, the links appear in the two empty columns above rather than somewhere else on the page.
+>
+> **Already published:** [the Amazon author store](https://www.amazon.com/stores/author/B08ZT331LY/allbooks).
+> *Open Materia Medica* is on Amazon.com — the paperback is currently US-only, and the Kindle edition
+> is $3.18. The rupee price is set per store by Amazon.in.
 
 <img src="assets/divider.svg" width="100%" alt="">
 

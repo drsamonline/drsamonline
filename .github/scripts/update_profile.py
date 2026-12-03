@@ -596,6 +596,12 @@ def build_projects(api_repos, data):
         name = repo["name"]
         if repo.get("fork") or name.lower() in meta:
             continue
+        # A repository merged into another one is not a project of its own. The
+        # catalogue keeps its entry - so the profile does not silently lose a
+        # repository, and so sync_catalogue does not re-add it as a new arrival - and
+        # marks it hidden. Its README points at the repository that absorbed it.
+        if (curated.get(name.lower()) or {}).get("hidden"):
+            continue
         entry = curated.get(name.lower())
         if entry:
             desc, cat = entry["description"], entry["category"]

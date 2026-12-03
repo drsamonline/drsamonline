@@ -1717,24 +1717,27 @@
    "auto": false
   },
   "smartnote-scheduler": {
-   "description": "Notes that schedule themselves — write in plain English and the note is classified, prioritised, dated and reminded. In development.",
+   "description": "Retired — merged into SmartNotes on 2026-12-03. The earlier build of the same app; its one unique file and its test were carried across, and this repository now points there.",
    "category": "business",
    "featured": false,
    "demo": true,
    "release": false,
    "kicker": "",
    "tag": "",
-   "auto": false
+   "auto": false,
+   "hidden": true,
+   "pin": true
   },
   "SmartNotes": {
-   "description": "SmartNote Scheduler — AI-powered notes, reminders and scheduling: write in plain English and it files itself.",
+   "description": "Notes that schedule themselves — write in plain English and the note is classified, prioritised, dated and reminded. React 19 + tRPC, SQLite or MySQL, portable Windows and Linux builds, offline mode. The app's only home since the earlier build was merged into it.",
    "category": "business",
    "featured": false,
    "demo": true,
    "release": false,
    "kicker": "",
    "tag": "",
-   "auto": false
+   "auto": false,
+   "pin": true
   },
   "smlz": {
    "description": "Pack, compress and unpack files in the browser. No upload, no account, no CDN.",
