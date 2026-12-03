@@ -47,6 +47,8 @@
 
 <p>
   <a href="https://drsamonline.github.io/"><img src="https://img.shields.io/badge/projects-hub-3E6C9E?style=flat-square" alt="Project hub"></a>
+  <a href="https://drsohil.freebuff.site/"><img src="https://img.shields.io/badge/portfolio-physician%2C%20author%2C%20builder-D8AC47?style=flat-square" alt="Portfolio — physician, author, builder"></a>
+  <a href="https://sites.google.com/view/dr-sohil-momi/home"><img src="https://img.shields.io/badge/healing%20heart-Google%20Sites-D8AC47?style=flat-square" alt="Healing Heart — Google Sites"></a>
   <a href="https://www.linkedin.com/in/drsamz"><img src="https://img.shields.io/badge/LinkedIn-drsamz-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.reddit.com/user/drsambaroda"><img src="https://img.shields.io/badge/Reddit-drsambaroda-FF4500?style=flat-square&logo=reddit&logoColor=white" alt="Reddit"></a>
   <a href="https://www.facebook.com/msohil"><img src="https://img.shields.io/badge/Facebook-msohil-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"></a>
@@ -347,6 +349,27 @@ Ten to open first — the widest, the deepest, and the ones the rest are built o
 - <a href="https://drsamonline.github.io/ziptastic/"><img src="assets/pills/ziptastic.svg" height="24" alt="ziptastic"></a> — The CHCE native engine — a single binary with the codecs embedded.
 
 <!-- PROJECTS:END -->
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## Portfolio
+
+The work lives in more than one place. These are the doors — the portfolio sites, the profiles,
+the shop and the books. All equal, none of them a funnel.
+
+| Where | What it is | Link |
+| :-- | :-- | :-- |
+| **Physician, Author, Builder** <br><sub>Portfolio</sub> | Practice, books, papers and the software — the whole portrait on one page. | [drsohil.freebuff.site](https://drsohil.freebuff.site/) |
+| **Healing Heart** <br><sub>Portfolio</sub> | The clinic's own page — HEALING HEART, on Google Sites. | [sites.google.com/view/dr-sohil-momi](https://sites.google.com/view/dr-sohil-momi/home) |
+| **about.me** <br><sub>Profile</sub> | Writer, photographer and doctor in Vadodara — the short profile. | [about.me/drsohil](https://about.me/drsohil) |
+| **LinkedIn** <br><sub>Professional</sub> | Roles, professional history and posts. | [linkedin.com/in/drsamz](https://www.linkedin.com/in/drsamz) |
+| **GitHub** <br><sub>Source</sub> | Every repository, release and line of source, in the open. | [github.com/drsamonline](https://github.com/drsamonline) |
+| **Matneo** <br><sub>Shop</sub> | Books, a course and software licences from one desk in Vadodara. | [drsamonline.github.io/Matneo](https://drsamonline.github.io/Matneo/) |
+| **Amazon author store** <br><sub>Books</sub> | The books, in paperback and on Kindle. | [amazon.com/stores/author](https://www.amazon.com/stores/author/B08ZT331LY/allbooks) |
+| **Ko-fi** <br><sub>Support</sub> | One person, no company, no ads — any amount, or none. | [ko-fi.com/matneo](https://ko-fi.com/matneo) |
+| **Reddit** <br><sub>Community</sub> | u/drsambaroda — questions answered in public. | [reddit.com/user/drsambaroda](https://www.reddit.com/user/drsambaroda) |
+| **Facebook** <br><sub>Community</sub> | The personal account, in the open. | [facebook.com/msohil](https://www.facebook.com/msohil) |
+| **Email** <br><sub>Contact</sub> | sohilmomin2000@gmail.com — the fastest way to reach me. | [sohilmomin2000@gmail.com](mailto:sohilmomin2000@gmail.com) |
 
 <img src="assets/divider.svg" width="100%" alt="">
 
