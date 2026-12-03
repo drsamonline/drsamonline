@@ -1,2017 +1,2017 @@
 {
- "owner": "drsamonline",
- "metaRepos": [
-  "drsamonline",
-  "drsamonline.github.io"
- ],
- "categories": [
-  {
-   "key": "health",
-   "label": "Health & Wellbeing"
-  },
-  {
-   "key": "games",
-   "label": "Games & Engines"
-  },
-  {
-   "key": "tools",
-   "label": "Tools & System"
-  },
-  {
-   "key": "learning",
-   "label": "Learning & Reference"
-  },
-  {
-   "key": "media",
-   "label": "Media & Creative"
-  },
-  {
-   "key": "business",
-   "label": "Business & Productivity"
-  },
-  {
-   "key": "kits",
-   "label": "Libraries & Kits"
-  },
-  {
-   "key": "infra",
-   "label": "Platforms & Infrastructure"
+  "owner": "drsamonline",
+  "metaRepos": [
+    "drsamonline",
+    "drsamonline.github.io"
+  ],
+  "categories": [
+    {
+      "key": "health",
+      "label": "Health & Wellbeing"
+    },
+    {
+      "key": "games",
+      "label": "Games & Engines"
+    },
+    {
+      "key": "tools",
+      "label": "Tools & System"
+    },
+    {
+      "key": "learning",
+      "label": "Learning & Reference"
+    },
+    {
+      "key": "media",
+      "label": "Media & Creative"
+    },
+    {
+      "key": "business",
+      "label": "Business & Productivity"
+    },
+    {
+      "key": "kits",
+      "label": "Libraries & Kits"
+    },
+    {
+      "key": "infra",
+      "label": "Platforms & Infrastructure"
+    }
+  ],
+  "repos": {
+    "a2z": {
+      "description": "The CHCE browser front end. Convert, compress, minify, unpack and inspect files on your own device — no upload, no account, no server, no telemetry, and no CDN.",
+      "category": "tools",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "abhilekh": {
+      "description": "Offline, print-ready accreditation documents for Indian hospitals — NABH 6th Edition, SHCO, AYUSH and NCH MES. Runs in the browser. No server.",
+      "category": "health",
+      "featured": true,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false,
+      "rank": 2
+    },
+    "accent-oracle": {
+      "description": "It listens to four seconds of speech and guesses which accent it heard — on device, with a band on how sure it is.",
+      "category": "media",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "aethelgard-games": {
+      "description": "Two free Aethelgard browser games — a visual novel (The Books) and a role-playing game (Chronicles of Fate).",
+      "category": "games",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "aethelgard-rpg-engine": {
+      "description": "A dependency-free vanilla-JavaScript engine for deep single-player browser RPGs. Engine only — the games it powers live in aethelgard-games.",
+      "category": "games",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "ai-bridge": {
+      "description": "A VS Code extension that brings web-chat AI models into the editor, so you can work without leaving the code.",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "All4ONE": {
+      "description": "407 working tools in one portable Windows binary — file and folder work, encoding and hashing, images, PDFs, media, documents, network diagnostics, system maintenance, security checks and generators. No installer, no registry writes, no telemetry.",
+      "category": "tools",
+      "featured": true,
+      "demo": true,
+      "release": true,
+      "kicker": "Windows toolkit",
+      "tag": "403 tools · one file",
+      "auto": false,
+      "pin": true,
+      "rank": 4
+    },
+    "ambient-sound-studio": {
+      "description": "A private, offline ambient sound mixer in a single HTML file — 25 synthesised layers, 36 presets and WAV/Opus export.",
+      "category": "media",
+      "featured": false,
+      "demo": true,
+      "release": true,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "APEX": {
+      "description": "A browser-based open-world superpower simulation built on Three.js (WebGPU + TSL), Rust/WASM and Rapier. Batch 1 of 7 is playable.",
+      "category": "games",
+      "featured": true,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false,
+      "rank": 8
+    },
+    "app-argue": {
+      "description": "Practise being pushed back on — a counterparty with a hidden goal and a script, plus the strongest honest case against your own position.",
+      "category": "learning",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-attention": {
+      "description": "Run a focus session, log every interruption in one tap, and see where the drift actually happens — by hour and by label.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-babel": {
+      "description": "A real-time bridge for sign language, on device.",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-belief": {
+      "description": "Six mechanisms, six interactive demonstrations, and a map of how a story mutated as it was retold.",
+      "category": "learning",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-builder": {
+      "description": "A shared build kit that compiles a static web app into a single-file portable Windows EXE and an Android WebView APK.",
+      "category": "infra",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "app-calm-room": {
+      "description": "A fire that burns down on its own, a place you can return to, and sand you can rake — nothing here asks anything of you.",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-carrier": {
+      "description": "Carry a message to someone who has no network.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-claim": {
+      "description": "Where a claim came from and how it travelled — it does not say whether the claim is true.",
+      "category": "learning",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-clip-loom": {
+      "description": "Clip Loom — clipboard programs you can read: strip tracking, tidy text, keep what matters. Weft-8 on the Loom.",
+      "category": "infra",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "app-companion-forge": {
+      "description": "Forge tooling, not a product app — an offline pocket console for the Forge system.",
+      "category": "infra",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "app-daily-doodle": {
+      "description": "A prompt a day, a drawing a day, no skill required.",
+      "category": "media",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-decay": {
+      "description": "Notes with a life — they fire for a set number of days before you can act on them, grow with attention, and compost into a soil you can still search.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-doc-diff": {
+      "description": "Compare two documents and see exactly what changed, clause by clause.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-encrypted-case-log": {
+      "description": "Per-patient clinical notes encrypted on the device with AES-256-GCM — offline, no account, no server.",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "app-endpoints": {
+      "description": "Endpoints — find the right free API for a job: an offline directory of 2,214 public APIs, filterable by auth, CORS and HTTPS. No account, no server, no network at runtime.",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "app-esoteric": {
+      "description": "Look up a symbol, its traditions and its sources.",
+      "category": "learning",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-field-kit": {
+      "description": "Aviary — rank a bird call against eight bundled sketches and keep a lifelist with the time, the place and the clip. No microphone, and it says what it is not.",
+      "category": "learning",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false,
+      "pin": true
+    },
+    "app-hearth": {
+      "description": "A smart home that never phones home.",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-image-toolkit": {
+      "description": "Compress, resize, convert and strip the GPS from photos on your own device — nothing uploaded, no account, works offline.",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "app-jacquard": {
+      "description": "Jacquard — the loom you program: a Weft-8 8-bit assembler and VM with the device's sensors as memory-mapped peripherals.",
+      "category": "infra",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "app-lantern": {
+      "description": "A whole library served over your own Wi-Fi — browse and search offline content on the LAN, with no internet at any point.",
+      "category": "tools",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "app-ledger": {
+      "description": "Real double-entry bookkeeping on this device — a transaction that does not balance cannot be saved.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-mail-merge": {
+      "description": "One sheet, one template — a personalised message prepared for every row and handed to you to send.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-memory": {
+      "description": "Keep the day, privately — encrypted at rest with a key only you hold, and the export is the only way out.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-memory-palace": {
+      "description": "Teaches a memory technique by making you use it, not by explaining it.",
+      "category": "learning",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-mind-kit": {
+      "description": "A worry window and a sleep ledger — set a worry aside until its time, and keep the arithmetic of your nights. No advice, no diagnosis.",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false,
+      "pin": true
+    },
+    "app-minutes": {
+      "description": "Decisions and actions separated as you type, so the follow-up list exists before the meeting ends.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-monitor": {
+      "description": "Collect pages into a searchable local archive.",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-nearby": {
+      "description": "Find the people you came with, inside a venue.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-nest": {
+      "description": "Run a household over the LAN — shopping, chores, who is home.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-opd-register": {
+      "description": "A daily OPD register for multi-location clinics — month register, dashboard, day-wise statistics, print and Excel. Offline, no account, no server.",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "app-open-when-bad": {
+      "description": "One grounding step at a time, and the plan you wrote in a calm moment — one action away, offline.",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-oracle": {
+      "description": "A compliment built from one real detail you supply, and a myth invented from what a photograph actually shows.",
+      "category": "media",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-organon-reader": {
+      "description": "An offline reader for the Organon of Medicine, sixth edition, in the 1922 Boericke translation — full-text search, bookmarks and notes, no network.",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "app-palimpsest": {
+      "description": "A journal that overwrites itself.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-panchang": {
+      "description": "A daily Indian almanac — tithi, nakshatra, yoga, karana, rahu-kaal and muhurat, computed offline.",
+      "category": "learning",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "app-pantry": {
+      "description": "What you have, what goes first, what to buy — expiry is the order the shelf is in, not a column.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-paperwork": {
+      "description": "Read the notice, see what it asks for, check whether you likely qualify, then fill the form from your own answers.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-poets-studio": {
+      "description": "Rhyme, metre and fixed forms, fully offline — a poetry workshop that measures what you wrote, with 124,085 words bundled.",
+      "category": "learning",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "app-quorum": {
+      "description": "Group decisions you can prove, with no server.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-rally": {
+      "description": "Party games for everyone in the room.",
+      "category": "games",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-repair": {
+      "description": "From the model number on the appliance to its repair guide and its parts, and whether this is a repair to attempt.",
+      "category": "learning",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-rota": {
+      "description": "Build the rota, catch the clashes, see the load, print it — no pay is calculated.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-semaphore": {
+      "description": "Messaging that works when the internet is down.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-stethoscope": {
+      "description": "Diagnose machines by their sound.",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-story-engine": {
+      "description": "A book the reader moves through: choices, carried state, and a trail of where you have been. Offline, no accounts.",
+      "category": "games",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "app-study": {
+      "description": "A page of notes into active recall — cards answered verbatim from your own text, SM-2 scheduling, and a tutor that asks without ever giving the answer.",
+      "category": "learning",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false,
+      "pin": true
+    },
+    "app-sundial": {
+      "description": "A calendar you schedule by drawing shadows.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-symbiote": {
+      "description": "An AI companion you owe something to, on device.",
+      "category": "media",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-thermals": {
+      "description": "Homoeopathic remedies by thermal reaction — what each classical source actually says, quoted in its own words with the source named, and where the sources do not say the same thing. Offline, no accounts.",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "app-voice": {
+      "description": "An elder's own words, kept and printed as they were given — and your written voice, measured so a draft stays inside it.",
+      "category": "learning",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "app-weft-puzzles": {
+      "description": "Weft Puzzles — small programming puzzles you solve in Weft-8 assembly, on the machine from Jacquard.",
+      "category": "learning",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "art-kit": {
+      "description": "The art primitives Forge was missing: an indexed palette, a pixel canvas, draw ops, a delta undo stack, dithering, median-cut quantisation and sprite sheets.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "astro-kit": {
+      "description": "The shared astronomy core: sun and moon longitude (Meeus), ayanamsa, sunrise/sunset, and tithi, nakshatra, yoga and karana.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "audio-kit": {
+      "description": "Synthesis, theory, patterns and notation for offline apps: ADSR envelopes, oscillator voices, filters, scales, chords, a pattern sequencer and staff layout.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "audit": {
+      "description": "The change log for the drsamonline fleet: what was measured, what was fixed, and the evidence.",
+      "category": "infra",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "backup": {
+      "description": "Snapshot a repository before a merge replaces it — a reusable GitHub workflow plus a zero-dependency script, compressed, timestamped and rotated to keep the newest 100.",
+      "category": "infra",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "base-bench": {
+      "description": "Every number base, unit and timezone on one page, with the working shown — offline, no accounts.",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "blinkcode-ai": {
+      "description": "An optical file-transfer PWA — compress a file into a File DNA container, paint it as SpectraCode colour matrices and recover it with a camera.",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "BLINKTRANSFER": {
+      "description": "Offline file transfer over animated QR codes — no internet, no Bluetooth, no cables.",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "bmi-bmr-tdee-macros-fluid-calculator": {
+      "description": "A single-file clinical calculator — BMI, BMR (Mifflin–St Jeor), TDEE, macros, fluids and body composition, with Indian and WHO cut-offs in English, Hindi and Gujarati.",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": true,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "boericke-repertory": {
+      "description": "Boericke's Repertory as a free, offline single-file web app — a searchable clinical repertory and repertorisation tool, after Oscar E. Boericke, M.D. (1927).",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "book-kit": {
+      "description": "The companion-app-from-a-book pattern: chapters, key points, practices, flashcards, search and reading progress.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "canteen-lan": {
+      "description": "Order from your table over the room's own Wi-Fi — a LAN canteen board built with Forge.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "case-kit": {
+      "description": "Clinical case tracking: sections, dated symptoms, follow-ups, a timeline and a summary.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "chalk-lan": {
+      "description": "A shared whiteboard for the room: everyone on the same Wi-Fi draws on the same board, live.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "CLDR": {
+      "description": "A single tiny Rust binary that sits in the system tray, pops up on a keystroke and runs whatever you type — a sum, a path, an app or a search.",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": true,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "Cobble": {
+      "description": "A city made of small things — save a moment you noticed and a building appears; colour is the kind of moment, height is how much it mattered.",
+      "category": "media",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "code-kit": {
+      "description": "QR encoding (versions 1-40, L/M/Q/H, all eight masks), a small syntax highlighter and copyable snippet blocks — one zero-dependency file.",
+      "category": "kits",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "compfactory": {
+      "description": "The development workspace for the CHCE multi-repository project.",
+      "category": "infra",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "compress-kit": {
+      "description": "The shared compression core: gzip, deflate and deflate-raw via the platform's Compression Streams.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "conqueror-os": {
+      "description": "A private, offline resilience workspace in a single HTML file — read, reflect, journal, track and review.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": true,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "control-panel": {
+      "description": "Every workflow in every repo: what runs, when, what calls what, and what is connected to nothing.",
+      "category": "infra",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "corefit-md": {
+      "description": "CoreFit MD — a five-minute video-guided morning core routine. Clip-accurate playback (every set opens at 0:30), six-week progression, streaks, trilingual UI. Static, offline-first, no backend.",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "corpus-extendum": {
+      "description": "The public domain, properly shelved — a free library of out-of-copyright books, readable in the page as PDF, EPUB or text. No accounts, no tracking, no paywall.",
+      "category": "learning",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "corpus-extendum-vault-01": {
+      "description": "Book storage for Corpus Extendum — public-domain books as PDF, EPUB, text and records, built to reach 2.5 GB where a Pages site cannot.",
+      "category": "learning",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "crypto-kit": {
+      "description": "The shared crypto core: AES-256-GCM, PBKDF2 passphrase keys, sealed envelopes and one-time view, on Web Crypto.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "dance-fight": {
+      "description": "A single-file browser rhythm game where every fight move is a dance move, driven by the beat grid of your own track.",
+      "category": "games",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "dashboard": {
+      "description": "Live status of the drsamonline system — the repo fleet, build health, downloads and the store.",
+      "category": "infra",
+      "featured": true,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false,
+      "rank": 10
+    },
+    "DayDoc": {
+      "description": "Decision-first office notes — it stores decisions and treats notes as the evidence for them.",
+      "category": "business",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "eldervale": {
+      "description": "A third-person low-poly action RPG that runs in a browser tab. Sword, sprint, quest, save — Three.js r160 + TypeScript + Vite, and every tree, bone and sound effect generated in code.",
+      "category": "games",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "eon-commando": {
+      "description": "EON COMMANDO — a retro run-and-gun platformer in one self-contained HTML file: three eras, five weapons, three bosses, chiptune audio. No dependencies, works offline.",
+      "category": "games",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "export-kit": {
+      "description": "Save text, JSON, CSV and binary to the user's device, and bundle files into a store-only ZIP.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "faztest-fast-file-forge": {
+      "description": "A Brotli front end for files you would rather not upload — compress and decompress in the browser.",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "feather": {
+      "description": "A read-only document viewer that opens before you blink — small, portable, cross-platform, summoned by a keystroke.",
+      "category": "tools",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "form-kit": {
+      "description": "24 form controls for offline apps — inputs, OTP, select, autocomplete, calendar, upload, checkbox, switch, slider, rate, toggles, colour — with one API and one validation pass.",
+      "category": "kits",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "frame-kit": {
+      "description": "The shared transfer-frame core: a self-describing frame, a rateless collector and byte/checksum utilities.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "game-kit": {
+      "description": "The shared game core: a fixed-timestep loop, input, scenes, save/load and maths.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "GAMEASSETS": {
+      "description": "GAME ASSESTS COLLECTION",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "GAMEASSETS2": {
+      "description": "GAME ASSESTS COLLECTION 2",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "gentle-pediatrics-companion": {
+      "description": "A triage-first home companion for a sick child — nine common childhood situations, a red-flag check and remedy orientation from the book Gentle Pediatrics.",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "HCS": {
+      "description": "CHCE — Holistic Compression Sources: the reference compressor sources the CHCE engines are built from.",
+      "category": "infra",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "heavenzip": {
+      "description": "The CHCE orchestrator — chains prebuilt compression binaries into one pipeline.",
+      "category": "infra",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "helioprism": {
+      "description": "One app, two optical transports — send a file with light over QR codes or a colour matrix, with no network at all.",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "Hellgate": {
+      "description": "A Doom-style 2.5D arena shooter in a browser tab — procedural sector maps, three weapons, zero external assets.",
+      "category": "games",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "HMS": {
+      "description": "HHMS — a LAN-based hospital management system purpose-built for homeopathic hospitals and clinics, with a server-owned database and no cloud lock-in.",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "holistic": {
+      "description": "Eight traditions, one quiet app — numerology, sun-sign astrology, lunar phase and biorhythm. Offline, private, 92 KB, zero network requests.",
+      "category": "learning",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "homoeopathic-materia-medica-repertory-json": {
+      "description": "Open-domain homoeopathic materia medica and repertory texts as app-ready JSON — 13 books (1840–1906), about 108,000 rubrics.",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "idle-city-ages-of-growth": {
+      "description": "A single-file idle city-builder that grows from a Stone Age village into a Fusion Age world-city.",
+      "category": "games",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "INDIA": {
+      "description": "Twenty-four Indian monuments rebuilt as live 3D miniatures in the browser — every dome and lattice screen generated in code, no photographs, no downloaded meshes.",
+      "category": "learning",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "KILN": {
+      "description": "Spec in. Finished app out. A deterministic compiler for offline single-file apps — no model, no network, no dependencies.",
+      "category": "infra",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "kinemorph": {
+      "description": "A browser animation studio for real video: React + TypeScript + PixiJS editor with a GSAP timeline, a Tone.js generative score and WebCodecs MP4 export. The heavy sibling of Kinemotif.",
+      "category": "media",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "kinemotif": {
+      "description": "A single-file HTML animation studio: turn a paragraph into a moving, scored presentation. Six art styles, real shape morphing, a procedurally synthesised soundtrack, and a one-file offline HTML export.",
+      "category": "media",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "kitbox": {
+      "description": "493 tools across 27 categories in one HTML file — no install, no account, no server, works offline.",
+      "category": "tools",
+      "featured": true,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false,
+      "rank": 6,
+      "pin": true
+    },
+    "kosh": {
+      "description": "The CHCE file workbench — split, squeeze, archive, verify and inspect files. CLI plus a local web UI.",
+      "category": "infra",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "lan-kit": {
+      "description": "The shared LAN core: a local room with a real-time channel over Server-Sent Events and POST.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "LARGE_GLOBE": {
+      "description": "A sourced reference library of hidden-world claims — the larger globe, the flat disc, the hollow shell, the ice wall, the inner sun, the sea beneath the sea — plus the giants, dragons, cryptids, aliens and secret societies that are said to live in them.",
+      "category": "learning",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "lexora": {
+      "description": "LEXORA — Layered EXact-text Repository and Adaptive compression architecture: canonicalise text, then compress it with guaranteed byte-exact recovery.",
+      "category": "infra",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "lm-kit": {
+      "description": "Small, schema-locked language models for the fleet — harvest the corpus, train a tiny transformer, export int8, ship it beside the app. Standard library only, no network, no key.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false,
+      "pin": true
+    },
+    "lockhtml": {
+      "description": "PIN-protect or one-time-view any HTML file with AES-256-GCM — a cross-platform CLI plus a browser GUI that runs on any OS.",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": true,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "lofi-studio-pro": {
+      "description": "A lofi beat machine that runs entirely in the browser. Six tracks, nine ambience layers, live tape chain — offline-first PWA, no samples, no account.",
+      "category": "media",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "lumen": {
+      "description": "Lumen — a fast, fully offline photo library in the spirit of Google Picasa. Windows, Linux and Android from one Flutter codebase.",
+      "category": "tools",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "markdown-kit": {
+      "description": "Markdown to HTML with a streaming reveal: render what is finished and hold back what could still change, so model output never flashes a broken parse.",
+      "category": "kits",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "MATERIA-MEDICA-BUILDER": {
+      "description": "Build your own materia medica and repertory — offline, private and yours to export.",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "Matneo": {
+      "description": "An AI-powered digital products and automation platform — practical planners, templates, AI resources and offline browser tools.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "ml-kit": {
+      "description": "The classic algorithms from scratch for offline features: tf-idf, Naive Bayes, k-NN, k-means, PCA, ID3, linear regression and Markov chains — no model, no API key, no network.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "mnemosyne-companion": {
+      "description": "A study companion for Mnemosyne Materia Medica — 100 polycrest remedies as poetic pearls, keynotes and spaced-repetition drills.",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "mood-mixer": {
+      "description": "A private, offline-ready color playground: three mood sliders in, a four-color palette out. HSL/RGB/HSV, six harmony schemes, WCAG contrast, CSS/JSON/Tailwind/PNG export, PWA. No tracking.",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "motion-kit": {
+      "description": "The shared motion core: springs, easings and transition presets as numbers — the Lobe UI motion vocabulary in one zero-dependency file.",
+      "category": "kits",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "music": {
+      "description": "Album-wise music page for drsamonline.github.io/music — streams from SoundCloud, Suno, Flow Music, Newgrounds and Freesound",
+      "category": "media",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "musicgen": {
+      "description": "A pocket generative composer — an offline-first PWA that writes, synthesises, masters and exports music in the browser, with no server and no samples.",
+      "category": "media",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "MyChrome": {
+      "description": "Portable browser launcher for Windows. Downloads a browser, unpacks it beside the executable and runs it with its own profile. No installer, no registry, no admin rights — delete the folder to uninstall.",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "NEO": {
+      "description": "NOVA — a statically typed, compiled systems programming language whose compiler lowers to C, JavaScript, Rust and WebAssembly.",
+      "category": "infra",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "neon-engine": {
+      "description": "A code-only open-world game engine for the browser — no assets, no dependencies; every texture, mesh and sound is generated at runtime.",
+      "category": "games",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "neon-games": {
+      "description": "Two free open-world browser games on the Neon Engine — Dead Zone (zombie survival) and Neon Police.",
+      "category": "games",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "neon-runner": {
+      "description": "A retro auto-fire side-scrolling shooter in one self-contained HTML file — move, jump and duck; the gun fires itself.",
+      "category": "games",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "Browser game",
+      "tag": "Auto-fire shooter",
+      "auto": false
+    },
+    "neon-velocity": {
+      "description": "A procedural retro side-scrolling shooter for Godot 4.3 — zero binary assets, every sprite and sound generated at runtime.",
+      "category": "games",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "neonboom": {
+      "description": "A beat workstation that lives in a browser tab. 27 procedurally synthesised loops, hardware-style pad grid, canvas arrangement, mixer with sends, master FX, automation, scenes and WAV/stem export. Offline-first PWA, 192 KB single file, zero dependencies. Feature-frozen at 2.4.0.",
+      "category": "media",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "NIDHI": {
+      "description": "A private record vault. Records, folders, tags and links between them — offline, in one HTML file, on your disk.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "Nived": {
+      "description": "A static, browser-only market research workspace for Indian markets — index dashboard, regime read, 24 shares and 9 funds with scenario bands and a call journal.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false,
+      "pin": true
+    },
+    "nodus": {
+      "description": "One browser core, many faces. Fork of NetSurf rebuilt as a library with framebuffer, GTK, headless and text frontends. Tier 1 of the Aetheris browser family.",
+      "category": "tools",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "offline-pdf-toolkit": {
+      "description": "Merge, split, rotate, reorder, watermark, number and compress PDFs entirely in the browser — no upload, no account, no server, works offline.",
+      "category": "tools",
+      "featured": true,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false,
+      "rank": 7
+    },
+    "open-materia-medica": {
+      "description": "The classical homeopathic materia medica in plain language — 344 remedy portraits, with a free web edition and an offline Android companion.",
+      "category": "health",
+      "featured": true,
+      "demo": true,
+      "release": false,
+      "kicker": "Homeopathy",
+      "tag": "344 remedy portraits",
+      "auto": false,
+      "rank": 1
+    },
+    "optical-kit": {
+      "description": "The shared optical-transfer core: a systematic LT fountain code, self-describing frames and a pluggable codec.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "pico": {
+      "description": "A personal automation engine on the Python standard library alone: 66 rules, four risk tiers, universal undo, and an optional model that may only propose a command — never run one.",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "planner-pro": {
+      "description": "An offline-first planner for day, week, month and year. Multi-profile, PIN locked, no accounts, no servers, no networking code. ~210 KB of vanilla JS.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "profile-kit": {
+      "description": "A small reusable kit for a theme-aware, self-updating GitHub profile — hero banner, metrics card and README generator.",
+      "category": "infra",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "raylib-starter": {
+      "description": "One C file on raylib: fixed timestep, scenes, CRC-checked save and an ECS — the C answer to game-kit, built for the 10 MB ceiling.",
+      "category": "kits",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "read-live-transform-app": {
+      "description": "A companion PWA to Read. Live. Transform.: A Practical Reading of the Qur'an — read the verse, live the practice, keep the change.",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": true,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "remedy-finder": {
+      "description": "An offline homeopathic repertory workbench — 178 remedies, 634 symptoms, 30,412 graded links from Repertorium Publicum (2008). Single-file HTML, PWA, no account, no tracking.",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "remedy-relationship-explorer": {
+      "description": "An offline single-file explorer for homeopathic remedy relationships, built from public-domain materia medicas (Boericke 1927, Clarke 1900, Hering 1879).",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "Homeopathy",
+      "tag": "686 remedies · 7,786 links",
+      "auto": false
+    },
+    "Repertorium-Publicum": {
+      "description": "Repertorium Publicum (2008), an open Kent-derived repertory, as a searchable ledger — 74,480 rubrics, 735,460 graded remedy links, a case builder and grade-weighted repertorisation. Offline in one HTML file: no server, no account.",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "repertory-kit": {
+      "description": "The homeopathic repertorisation core: rubric grading and grade-weighted remedy scoring.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "repertory-reader": {
+      "description": "A quiet reading room for seventeen classical homoeopathic repertories — 271,421 rubrics and 744,394 graded remedy links, read straight from the open JSON library. No account, no server, no tracking, no build step.",
+      "category": "health",
+      "featured": true,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false,
+      "rank": 3
+    },
+    "retro-strike": {
+      "description": "A complete retro third-person shooter in a single HTML file — a custom software 3D renderer and chiptune audio, no dependencies.",
+      "category": "games",
+      "featured": true,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false,
+      "rank": 9
+    },
+    "saga-vn-engine": {
+      "description": "Saga — a small, dependency-free visual-novel engine for the browser. Plain JavaScript, one stylesheet, no build step.",
+      "category": "games",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "savehorse": {
+      "description": "Twenty-two small Windows utilities replaced by thirteen modules behind one command line, with one desktop application to follow.",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "Scrap-and-Gun": {
+      "description": "SCRAP & GUN — a retro pixel-art arena-defence shooter with tactical construction, escalating waves, persistent upgrades, roguelite drafts, bosses and local co-op.",
+      "category": "games",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "seance": {
+      "description": "Strongbox — sealed notes opened once: seal a note with a passphrase and it opens a single time. Offline, no accounts.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "search-kit": {
+      "description": "Ranked search over big corpora — an inverted index with prefix and fuzzy matching.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "skills": {
+      "description": "Reusable, machine-consumable skills extracted from every drsamonline project — a categorised, self-updating catalogue.",
+      "category": "infra",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "skin-case-tracker": {
+      "description": "A private, offline skin-case tracker built on the HHMS dashboard — history, habits, mapping and symptoms — with a 90-day pattern engine, from the book The Skin Is a Liar.",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "smartbill-app": {
+      "description": "A fast, serverless single-page GST billing and invoicing app for Indian businesses, with local IndexedDB storage.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "smartnote-scheduler": {
+      "description": "Retired — merged into SmartNotes on 2026-12-03. The earlier build of the same app; its one unique file and its test were carried across, and this repository now points there.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false,
+      "hidden": true,
+      "pin": true
+    },
+    "SmartNotes": {
+      "description": "Notes that schedule themselves — write in plain English and the note is classified, prioritised, dated and reminded. React 19 + tRPC, SQLite or MySQL, portable Windows and Linux builds, offline mode. The app's only home since the earlier build was merged into it.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false,
+      "pin": true
+    },
+    "smlz": {
+      "description": "Pack, compress and unpack files in the browser. No upload, no account, no CDN.",
+      "category": "infra",
+      "featured": false,
+      "demo": true,
+      "release": true,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "sorex": {
+      "description": "A featherweight FLTK browser for machines the modern web forgot — a hardened, shell-scriptable fork of Dillo.",
+      "category": "tools",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "Sorta": {
+      "description": "An ultra-light, offline-first semantic document sorter — one binary, no service, no telemetry, no cloud; drop a file and it lands where you can predict.",
+      "category": "tools",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "pin": true,
+      "auto": false
+    },
+    "srs-kit": {
+      "description": "Spaced repetition (SM-2) for flashcards — scheduling, lapses, due cards and stats.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "sui": {
+      "description": "Sui — verification-first, privacy-aware free-tier AI gateway. Free tiers, verified before use.",
+      "category": "infra",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "TaskMeet": {
+      "description": "Notes in. Decisions out. A private workspace where a meeting note becomes a numbered decision, and every decision keeps the follow-ups that hold it up.",
+      "category": "business",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "tessera": {
+      "description": "UNDER DEVELOPMENT — not finished, not released. Federation mesh + CRM core with a hash-chained ledger. 748 tests, 53 documents, 4 claims unverified.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "tessera-app": {
+      "description": "UNDER DEVELOPMENT — not finished, not released. Single-file CRM console: provenance per field, hash-chained ledger, works offline and as an installable app.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "the-symphony-companion": {
+      "description": "A pocket PWA companion to The Symphony of the Present — the book's ideas as cards, its practices as a checklist, a breathing timer and a gratitude journal.",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "The_Browser": {
+      "description": "Aetheris — an experimental C++ browser engine on a Ladybird/SerenityOS-derived codebase, built to learn how rendering works. Not production-ready.",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "today-card": {
+      "description": "Today Card — one card for the day: your date, one intention, one task and a streak. Offline, no accounts.",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "tokens-kit": {
+      "description": "The Lobe UI token set as data: 121 colour names, 187 values per mode, sizes and shadows — generated from lobe-mygo, opt-in only.",
+      "category": "kits",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "TOOLWORKS": {
+      "description": "969 tools from TTB and All4ONE in one searchable index. Both stay their own projects.",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "TTB": {
+      "description": "TinyToolBox — 568 tiny utilities across 18 categories in one lightweight, offline-first browser extension for Chrome, Edge, Firefox and Safari.",
+      "category": "tools",
+      "featured": true,
+      "demo": true,
+      "release": true,
+      "kicker": "",
+      "tag": "",
+      "auto": false,
+      "pin": true,
+      "rank": 5
+    },
+    "ui-kit": {
+      "description": "A reactive UI layer small enough for a single file: signals, computed, reactive effects, hyperscript, a keyed list, events, a hash router and form binding.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "ULTIMATE-WINDOWS-OPTIMIZER": {
+      "description": "A PowerShell and batch toolkit for documented, reversible Windows 10/11 debloat and performance tweaks.",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": true,
+      "kicker": "Windows 10/11",
+      "tag": "Debloat & tune",
+      "auto": false
+    },
+    "UniRep": {
+      "description": "Universal index over the classical homoeopathic repertories — one search surface across several books. Policy documents here; the app runs on Replit.",
+      "category": "health",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "unstoppable-mind-companion": {
+      "description": "An offline companion to The Unstoppable Mind — the book's key points, exercises, a 7-day challenge and flashcards.",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "volumen": {
+      "description": "The web as text, at the speed of reading. Fork of Lynx with deterministic markdown and JSON dumps for automation. Tier 3 of the Aetheris browser family.",
+      "category": "tools",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "web-kit": {
+      "description": "The shared offline-first runtime for drsamonline apps: storage, i18n (EN/HI/GU), CSV, PWA, theme, SEO and accessibility.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "weft8-classroom": {
+      "description": "Weft-8 Classroom — a teacher's pack and exercises for teaching how a computer works, offline, in one file.",
+      "category": "learning",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "weft8-compare": {
+      "description": "Weft-8 beside x86 and ARM — the same algorithm in three machines, so you can see which part is the computer.",
+      "category": "learning",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "weft8-hardware": {
+      "description": "Weft-8 on real silicon — a C port of the Loom's 8-bit machine, an Arduino/ESP32 sketch and a parity harness.",
+      "category": "infra",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "weft8-kit": {
+      "description": "The Loom's Weft-8 as a reusable kit — an auditable, step-limited rule engine you can drop into another app.",
+      "category": "infra",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "whispering-body-first-aid": {
+      "description": "A home homeopathic first-aid companion of 30 remedies with a symptom finder, dosing guidance and emergency signs, in English, Hindi and Gujarati.",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "widgets-kit": {
+      "description": "The component layer for offline apps: buttons, tags, avatars, alerts, progress, modals, drawers, toasts, menus, tabs, accordion, pagination, steps and layout. No CSS ships.",
+      "category": "kits",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    },
+    "ziptastic": {
+      "description": "The CHCE native engine — a single binary with the codecs embedded.",
+      "category": "infra",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": false
+    }
   }
- ],
- "repos": {
-  "a2z": {
-   "description": "The CHCE browser front end. Convert, compress, minify, unpack and inspect files on your own device — no upload, no account, no server, no telemetry, and no CDN.",
-   "category": "tools",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "abhilekh": {
-   "description": "Offline, print-ready accreditation documents for Indian hospitals — NABH 6th Edition, SHCO, AYUSH and NCH MES. Runs in the browser. No server.",
-   "category": "health",
-   "featured": true,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false,
-   "rank": 2
-  },
-  "accent-oracle": {
-   "description": "It listens to four seconds of speech and guesses which accent it heard — on device, with a band on how sure it is.",
-   "category": "media",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "aethelgard-games": {
-   "description": "Two free Aethelgard browser games — a visual novel (The Books) and a role-playing game (Chronicles of Fate).",
-   "category": "games",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "aethelgard-rpg-engine": {
-   "description": "A dependency-free vanilla-JavaScript engine for deep single-player browser RPGs. Engine only — the games it powers live in aethelgard-games.",
-   "category": "games",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "ai-bridge": {
-   "description": "A VS Code extension that brings web-chat AI models into the editor, so you can work without leaving the code.",
-   "category": "tools",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "All4ONE": {
-   "description": "407 working tools in one portable Windows binary — file and folder work, encoding and hashing, images, PDFs, media, documents, network diagnostics, system maintenance, security checks and generators. No installer, no registry writes, no telemetry.",
-   "category": "tools",
-   "featured": true,
-   "demo": true,
-   "release": true,
-   "kicker": "Windows toolkit",
-   "tag": "403 tools · one file",
-   "auto": false,
-   "pin": true,
-   "rank": 4
-  },
-  "ambient-sound-studio": {
-   "description": "A private, offline ambient sound mixer in a single HTML file — 25 synthesised layers, 36 presets and WAV/Opus export.",
-   "category": "media",
-   "featured": false,
-   "demo": true,
-   "release": true,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "APEX": {
-   "description": "A browser-based open-world superpower simulation built on Three.js (WebGPU + TSL), Rust/WASM and Rapier. Batch 1 of 7 is playable.",
-   "category": "games",
-   "featured": true,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false,
-   "rank": 8
-  },
-  "app-argue": {
-   "description": "Practise being pushed back on — a counterparty with a hidden goal and a script, plus the strongest honest case against your own position.",
-   "category": "learning",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-attention": {
-   "description": "Run a focus session, log every interruption in one tap, and see where the drift actually happens — by hour and by label.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-babel": {
-   "description": "A real-time bridge for sign language, on device.",
-   "category": "tools",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-belief": {
-   "description": "Six mechanisms, six interactive demonstrations, and a map of how a story mutated as it was retold.",
-   "category": "learning",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-builder": {
-   "description": "A shared build kit that compiles a static web app into a single-file portable Windows EXE and an Android WebView APK.",
-   "category": "infra",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "app-calm-room": {
-   "description": "A fire that burns down on its own, a place you can return to, and sand you can rake — nothing here asks anything of you.",
-   "category": "health",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-carrier": {
-   "description": "Carry a message to someone who has no network.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-claim": {
-   "description": "Where a claim came from and how it travelled — it does not say whether the claim is true.",
-   "category": "learning",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-clip-loom": {
-   "description": "Clip Loom — clipboard programs you can read: strip tracking, tidy text, keep what matters. Weft-8 on the Loom.",
-   "category": "infra",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "app-companion-forge": {
-   "description": "Forge tooling, not a product app — an offline pocket console for the Forge system.",
-   "category": "infra",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "app-daily-doodle": {
-   "description": "A prompt a day, a drawing a day, no skill required.",
-   "category": "media",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-decay": {
-   "description": "Notes with a life — they fire for a set number of days before you can act on them, grow with attention, and compost into a soil you can still search.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-doc-diff": {
-   "description": "Compare two documents and see exactly what changed, clause by clause.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-encrypted-case-log": {
-   "description": "Per-patient clinical notes encrypted on the device with AES-256-GCM — offline, no account, no server.",
-   "category": "health",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "app-endpoints": {
-   "description": "Endpoints — find the right free API for a job: an offline directory of 2,214 public APIs, filterable by auth, CORS and HTTPS. No account, no server, no network at runtime.",
-   "category": "tools",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "app-esoteric": {
-   "description": "Look up a symbol, its traditions and its sources.",
-   "category": "learning",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-field-kit": {
-   "description": "Aviary — rank a bird call against eight bundled sketches and keep a lifelist with the time, the place and the clip. No microphone, and it says what it is not.",
-   "category": "learning",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false,
-   "pin": true
-  },
-  "app-hearth": {
-   "description": "A smart home that never phones home.",
-   "category": "tools",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-image-toolkit": {
-   "description": "Compress, resize, convert and strip the GPS from photos on your own device — nothing uploaded, no account, works offline.",
-   "category": "tools",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "app-jacquard": {
-   "description": "Jacquard — the loom you program: a Weft-8 8-bit assembler and VM with the device's sensors as memory-mapped peripherals.",
-   "category": "infra",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "app-lantern": {
-   "description": "A whole library served over your own Wi-Fi — browse and search offline content on the LAN, with no internet at any point.",
-   "category": "tools",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "app-ledger": {
-   "description": "Real double-entry bookkeeping on this device — a transaction that does not balance cannot be saved.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-mail-merge": {
-   "description": "One sheet, one template — a personalised message prepared for every row and handed to you to send.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-memory": {
-   "description": "Keep the day, privately — encrypted at rest with a key only you hold, and the export is the only way out.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-memory-palace": {
-   "description": "Teaches a memory technique by making you use it, not by explaining it.",
-   "category": "learning",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-mind-kit": {
-   "description": "A worry window and a sleep ledger — set a worry aside until its time, and keep the arithmetic of your nights. No advice, no diagnosis.",
-   "category": "health",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false,
-   "pin": true
-  },
-  "app-minutes": {
-   "description": "Decisions and actions separated as you type, so the follow-up list exists before the meeting ends.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-monitor": {
-   "description": "Collect pages into a searchable local archive.",
-   "category": "tools",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-nearby": {
-   "description": "Find the people you came with, inside a venue.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-nest": {
-   "description": "Run a household over the LAN — shopping, chores, who is home.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-opd-register": {
-   "description": "A daily OPD register for multi-location clinics — month register, dashboard, day-wise statistics, print and Excel. Offline, no account, no server.",
-   "category": "health",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "app-open-when-bad": {
-   "description": "One grounding step at a time, and the plan you wrote in a calm moment — one action away, offline.",
-   "category": "health",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-oracle": {
-   "description": "A compliment built from one real detail you supply, and a myth invented from what a photograph actually shows.",
-   "category": "media",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-organon-reader": {
-   "description": "An offline reader for the Organon of Medicine, sixth edition, in the 1922 Boericke translation — full-text search, bookmarks and notes, no network.",
-   "category": "health",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "app-palimpsest": {
-   "description": "A journal that overwrites itself.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-panchang": {
-   "description": "A daily Indian almanac — tithi, nakshatra, yoga, karana, rahu-kaal and muhurat, computed offline.",
-   "category": "learning",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "app-pantry": {
-   "description": "What you have, what goes first, what to buy — expiry is the order the shelf is in, not a column.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-paperwork": {
-   "description": "Read the notice, see what it asks for, check whether you likely qualify, then fill the form from your own answers.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-poets-studio": {
-   "description": "Rhyme, metre and fixed forms, fully offline — a poetry workshop that measures what you wrote, with 124,085 words bundled.",
-   "category": "learning",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "app-quorum": {
-   "description": "Group decisions you can prove, with no server.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-rally": {
-   "description": "Party games for everyone in the room.",
-   "category": "games",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-repair": {
-   "description": "From the model number on the appliance to its repair guide and its parts, and whether this is a repair to attempt.",
-   "category": "learning",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-rota": {
-   "description": "Build the rota, catch the clashes, see the load, print it — no pay is calculated.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-semaphore": {
-   "description": "Messaging that works when the internet is down.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-stethoscope": {
-   "description": "Diagnose machines by their sound.",
-   "category": "tools",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-story-engine": {
-   "description": "A book the reader moves through: choices, carried state, and a trail of where you have been. Offline, no accounts.",
-   "category": "games",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "app-study": {
-   "description": "A page of notes into active recall — cards answered verbatim from your own text, SM-2 scheduling, and a tutor that asks without ever giving the answer.",
-   "category": "learning",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false,
-   "pin": true
-  },
-  "app-sundial": {
-   "description": "A calendar you schedule by drawing shadows.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-symbiote": {
-   "description": "An AI companion you owe something to, on device.",
-   "category": "media",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-thermals": {
-   "description": "Homoeopathic remedies by thermal reaction — what each classical source actually says, quoted in its own words with the source named, and where the sources do not say the same thing. Offline, no accounts.",
-   "category": "health",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "app-voice": {
-   "description": "An elder's own words, kept and printed as they were given — and your written voice, measured so a draft stays inside it.",
-   "category": "learning",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "app-weft-puzzles": {
-   "description": "Weft Puzzles — small programming puzzles you solve in Weft-8 assembly, on the machine from Jacquard.",
-   "category": "learning",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "art-kit": {
-   "description": "The art primitives Forge was missing: an indexed palette, a pixel canvas, draw ops, a delta undo stack, dithering, median-cut quantisation and sprite sheets.",
-   "category": "kits",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "astro-kit": {
-   "description": "The shared astronomy core: sun and moon longitude (Meeus), ayanamsa, sunrise/sunset, and tithi, nakshatra, yoga and karana.",
-   "category": "kits",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "audio-kit": {
-   "description": "Synthesis, theory, patterns and notation for offline apps: ADSR envelopes, oscillator voices, filters, scales, chords, a pattern sequencer and staff layout.",
-   "category": "kits",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "audit": {
-   "description": "The change log for the drsamonline fleet: what was measured, what was fixed, and the evidence.",
-   "category": "infra",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "backup": {
-   "description": "Snapshot a repository before a merge replaces it — a reusable GitHub workflow plus a zero-dependency script, compressed, timestamped and rotated to keep the newest 100.",
-   "category": "infra",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "base-bench": {
-   "description": "Every number base, unit and timezone on one page, with the working shown — offline, no accounts.",
-   "category": "tools",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "blinkcode-ai": {
-   "description": "An optical file-transfer PWA — compress a file into a File DNA container, paint it as SpectraCode colour matrices and recover it with a camera.",
-   "category": "tools",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "BLINKTRANSFER": {
-   "description": "Offline file transfer over animated QR codes — no internet, no Bluetooth, no cables.",
-   "category": "tools",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "bmi-bmr-tdee-macros-fluid-calculator": {
-   "description": "A single-file clinical calculator — BMI, BMR (Mifflin–St Jeor), TDEE, macros, fluids and body composition, with Indian and WHO cut-offs in English, Hindi and Gujarati.",
-   "category": "health",
-   "featured": false,
-   "demo": true,
-   "release": true,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "boericke-repertory": {
-   "description": "Boericke's Repertory as a free, offline single-file web app — a searchable clinical repertory and repertorisation tool, after Oscar E. Boericke, M.D. (1927).",
-   "category": "health",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "book-kit": {
-   "description": "The companion-app-from-a-book pattern: chapters, key points, practices, flashcards, search and reading progress.",
-   "category": "kits",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "canteen-lan": {
-   "description": "Order from your table over the room's own Wi-Fi — a LAN canteen board built with Forge.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "case-kit": {
-   "description": "Clinical case tracking: sections, dated symptoms, follow-ups, a timeline and a summary.",
-   "category": "kits",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "chalk-lan": {
-   "description": "A shared whiteboard for the room: everyone on the same Wi-Fi draws on the same board, live.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "CLDR": {
-   "description": "A single tiny Rust binary that sits in the system tray, pops up on a keystroke and runs whatever you type — a sum, a path, an app or a search.",
-   "category": "tools",
-   "featured": false,
-   "demo": true,
-   "release": true,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "Cobble": {
-   "description": "A city made of small things — save a moment you noticed and a building appears; colour is the kind of moment, height is how much it mattered.",
-   "category": "media",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "code-kit": {
-   "description": "QR encoding (versions 1-40, L/M/Q/H, all eight masks), a small syntax highlighter and copyable snippet blocks — one zero-dependency file.",
-   "category": "kits",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "compfactory": {
-   "description": "The development workspace for the CHCE multi-repository project.",
-   "category": "infra",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "compress-kit": {
-   "description": "The shared compression core: gzip, deflate and deflate-raw via the platform's Compression Streams.",
-   "category": "kits",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "conqueror-os": {
-   "description": "A private, offline resilience workspace in a single HTML file — read, reflect, journal, track and review.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": true,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "control-panel": {
-   "description": "Every workflow in every repo: what runs, when, what calls what, and what is connected to nothing.",
-   "category": "infra",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "corefit-md": {
-   "description": "CoreFit MD — a five-minute video-guided morning core routine. Clip-accurate playback (every set opens at 0:30), six-week progression, streaks, trilingual UI. Static, offline-first, no backend.",
-   "category": "health",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "corpus-extendum": {
-   "description": "The public domain, properly shelved — a free library of out-of-copyright books, readable in the page as PDF, EPUB or text. No accounts, no tracking, no paywall.",
-   "category": "learning",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "corpus-extendum-vault-01": {
-   "description": "Book storage for Corpus Extendum — public-domain books as PDF, EPUB, text and records, built to reach 2.5 GB where a Pages site cannot.",
-   "category": "learning",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "crypto-kit": {
-   "description": "The shared crypto core: AES-256-GCM, PBKDF2 passphrase keys, sealed envelopes and one-time view, on Web Crypto.",
-   "category": "kits",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "dance-fight": {
-   "description": "A single-file browser rhythm game where every fight move is a dance move, driven by the beat grid of your own track.",
-   "category": "games",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "dashboard": {
-   "description": "Live status of the drsamonline system — the repo fleet, build health, downloads and the store.",
-   "category": "infra",
-   "featured": true,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false,
-   "rank": 10
-  },
-  "DayDoc": {
-   "description": "Decision-first office notes — it stores decisions and treats notes as the evidence for them.",
-   "category": "business",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "eldervale": {
-   "description": "A third-person low-poly action RPG that runs in a browser tab. Sword, sprint, quest, save — Three.js r160 + TypeScript + Vite, and every tree, bone and sound effect generated in code.",
-   "category": "games",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "eon-commando": {
-   "description": "EON COMMANDO — a retro run-and-gun platformer in one self-contained HTML file: three eras, five weapons, three bosses, chiptune audio. No dependencies, works offline.",
-   "category": "games",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "export-kit": {
-   "description": "Save text, JSON, CSV and binary to the user's device, and bundle files into a store-only ZIP.",
-   "category": "kits",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "faztest-fast-file-forge": {
-   "description": "A Brotli front end for files you would rather not upload — compress and decompress in the browser.",
-   "category": "tools",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "feather": {
-   "description": "A read-only document viewer that opens before you blink — small, portable, cross-platform, summoned by a keystroke.",
-   "category": "tools",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "form-kit": {
-   "description": "24 form controls for offline apps — inputs, OTP, select, autocomplete, calendar, upload, checkbox, switch, slider, rate, toggles, colour — with one API and one validation pass.",
-   "category": "kits",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "frame-kit": {
-   "description": "The shared transfer-frame core: a self-describing frame, a rateless collector and byte/checksum utilities.",
-   "category": "kits",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "game-kit": {
-   "description": "The shared game core: a fixed-timestep loop, input, scenes, save/load and maths.",
-   "category": "kits",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "GAMEASSETS": {
-   "description": "GAME ASSESTS COLLECTION",
-   "category": "kits",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "GAMEASSETS2": {
-   "description": "GAME ASSESTS COLLECTION 2",
-   "category": "kits",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "gentle-pediatrics-companion": {
-   "description": "A triage-first home companion for a sick child — nine common childhood situations, a red-flag check and remedy orientation from the book Gentle Pediatrics.",
-   "category": "health",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "HCS": {
-   "description": "CHCE — Holistic Compression Sources: the reference compressor sources the CHCE engines are built from.",
-   "category": "infra",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "heavenzip": {
-   "description": "The CHCE orchestrator — chains prebuilt compression binaries into one pipeline.",
-   "category": "infra",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "helioprism": {
-   "description": "One app, two optical transports — send a file with light over QR codes or a colour matrix, with no network at all.",
-   "category": "tools",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "Hellgate": {
-   "description": "A Doom-style 2.5D arena shooter in a browser tab — procedural sector maps, three weapons, zero external assets.",
-   "category": "games",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "HMS": {
-   "description": "HHMS — a LAN-based hospital management system purpose-built for homeopathic hospitals and clinics, with a server-owned database and no cloud lock-in.",
-   "category": "health",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "holistic": {
-   "description": "Eight traditions, one quiet app — numerology, sun-sign astrology, lunar phase and biorhythm. Offline, private, 92 KB, zero network requests.",
-   "category": "learning",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "homoeopathic-materia-medica-repertory-json": {
-   "description": "Open-domain homoeopathic materia medica and repertory texts as app-ready JSON — 13 books (1840–1906), about 108,000 rubrics.",
-   "category": "health",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "idle-city-ages-of-growth": {
-   "description": "A single-file idle city-builder that grows from a Stone Age village into a Fusion Age world-city.",
-   "category": "games",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "INDIA": {
-   "description": "Twenty-four Indian monuments rebuilt as live 3D miniatures in the browser — every dome and lattice screen generated in code, no photographs, no downloaded meshes.",
-   "category": "learning",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "KILN": {
-   "description": "Spec in. Finished app out. A deterministic compiler for offline single-file apps — no model, no network, no dependencies.",
-   "category": "infra",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "kinemorph": {
-   "description": "A browser animation studio for real video: React + TypeScript + PixiJS editor with a GSAP timeline, a Tone.js generative score and WebCodecs MP4 export. The heavy sibling of Kinemotif.",
-   "category": "media",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "kinemotif": {
-   "description": "A single-file HTML animation studio: turn a paragraph into a moving, scored presentation. Six art styles, real shape morphing, a procedurally synthesised soundtrack, and a one-file offline HTML export.",
-   "category": "media",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "kitbox": {
-   "description": "493 tools across 27 categories in one HTML file — no install, no account, no server, works offline.",
-   "category": "tools",
-   "featured": true,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false,
-   "rank": 6,
-   "pin": true
-  },
-  "kosh": {
-   "description": "The CHCE file workbench — split, squeeze, archive, verify and inspect files. CLI plus a local web UI.",
-   "category": "infra",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "lan-kit": {
-   "description": "The shared LAN core: a local room with a real-time channel over Server-Sent Events and POST.",
-   "category": "kits",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "LARGE_GLOBE": {
-   "description": "A sourced reference library of hidden-world claims — the larger globe, the flat disc, the hollow shell, the ice wall, the inner sun, the sea beneath the sea — plus the giants, dragons, cryptids, aliens and secret societies that are said to live in them.",
-   "category": "learning",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "lexora": {
-   "description": "LEXORA — Layered EXact-text Repository and Adaptive compression architecture: canonicalise text, then compress it with guaranteed byte-exact recovery.",
-   "category": "infra",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "lm-kit": {
-   "description": "Small, schema-locked language models for the fleet — harvest the corpus, train a tiny transformer, export int8, ship it beside the app. Standard library only, no network, no key.",
-   "category": "kits",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false,
-   "pin": true
-  },
-  "lockhtml": {
-   "description": "PIN-protect or one-time-view any HTML file with AES-256-GCM — a cross-platform CLI plus a browser GUI that runs on any OS.",
-   "category": "tools",
-   "featured": false,
-   "demo": true,
-   "release": true,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "lofi-studio-pro": {
-   "description": "A lofi beat machine that runs entirely in the browser. Six tracks, nine ambience layers, live tape chain — offline-first PWA, no samples, no account.",
-   "category": "media",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "lumen": {
-   "description": "Lumen — a fast, fully offline photo library in the spirit of Google Picasa. Windows, Linux and Android from one Flutter codebase.",
-   "category": "tools",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "markdown-kit": {
-   "description": "Markdown to HTML with a streaming reveal: render what is finished and hold back what could still change, so model output never flashes a broken parse.",
-   "category": "kits",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "MATERIA-MEDICA-BUILDER": {
-   "description": "Build your own materia medica and repertory — offline, private and yours to export.",
-   "category": "health",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "Matneo": {
-   "description": "An AI-powered digital products and automation platform — practical planners, templates, AI resources and offline browser tools.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "ml-kit": {
-   "description": "The classic algorithms from scratch for offline features: tf-idf, Naive Bayes, k-NN, k-means, PCA, ID3, linear regression and Markov chains — no model, no API key, no network.",
-   "category": "kits",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "mnemosyne-companion": {
-   "description": "A study companion for Mnemosyne Materia Medica — 100 polycrest remedies as poetic pearls, keynotes and spaced-repetition drills.",
-   "category": "health",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "mood-mixer": {
-   "description": "A private, offline-ready color playground: three mood sliders in, a four-color palette out. HSL/RGB/HSV, six harmony schemes, WCAG contrast, CSS/JSON/Tailwind/PNG export, PWA. No tracking.",
-   "category": "tools",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "motion-kit": {
-   "description": "The shared motion core: springs, easings and transition presets as numbers — the Lobe UI motion vocabulary in one zero-dependency file.",
-   "category": "kits",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "music": {
-   "description": "Album-wise music page for drsamonline.github.io/music — streams from SoundCloud, Suno, Flow Music, Newgrounds and Freesound",
-   "category": "media",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "musicgen": {
-   "description": "A pocket generative composer — an offline-first PWA that writes, synthesises, masters and exports music in the browser, with no server and no samples.",
-   "category": "media",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "MyChrome": {
-   "description": "Portable browser launcher for Windows. Downloads a browser, unpacks it beside the executable and runs it with its own profile. No installer, no registry, no admin rights — delete the folder to uninstall.",
-   "category": "tools",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "NEO": {
-   "description": "NOVA — a statically typed, compiled systems programming language whose compiler lowers to C, JavaScript, Rust and WebAssembly.",
-   "category": "infra",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "neon-engine": {
-   "description": "A code-only open-world game engine for the browser — no assets, no dependencies; every texture, mesh and sound is generated at runtime.",
-   "category": "games",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "neon-games": {
-   "description": "Two free open-world browser games on the Neon Engine — Dead Zone (zombie survival) and Neon Police.",
-   "category": "games",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "neon-runner": {
-   "description": "A retro auto-fire side-scrolling shooter in one self-contained HTML file — move, jump and duck; the gun fires itself.",
-   "category": "games",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "Browser game",
-   "tag": "Auto-fire shooter",
-   "auto": false
-  },
-  "neon-velocity": {
-   "description": "A procedural retro side-scrolling shooter for Godot 4.3 — zero binary assets, every sprite and sound generated at runtime.",
-   "category": "games",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "neonboom": {
-   "description": "A beat workstation that lives in a browser tab. 27 procedurally synthesised loops, hardware-style pad grid, canvas arrangement, mixer with sends, master FX, automation, scenes and WAV/stem export. Offline-first PWA, 192 KB single file, zero dependencies. Feature-frozen at 2.4.0.",
-   "category": "media",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "NIDHI": {
-   "description": "A private record vault. Records, folders, tags and [[links]] between them — offline, no account, no server, no telemetry. Everything stays on the device you opened it on.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "Nived": {
-   "description": "A static, browser-only market research workspace for Indian markets — index dashboard, regime read, 24 shares and 9 funds with scenario bands and a call journal.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false,
-   "pin": true
-  },
-  "nodus": {
-   "description": "One browser core, many faces. Fork of NetSurf rebuilt as a library with framebuffer, GTK, headless and text frontends. Tier 1 of the Aetheris browser family.",
-   "category": "tools",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "offline-pdf-toolkit": {
-   "description": "Merge, split, rotate, reorder, watermark, number and compress PDFs entirely in the browser — no upload, no account, no server, works offline.",
-   "category": "tools",
-   "featured": true,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false,
-   "rank": 7
-  },
-  "open-materia-medica": {
-   "description": "The classical homeopathic materia medica in plain language — 344 remedy portraits, with a free web edition and an offline Android companion.",
-   "category": "health",
-   "featured": true,
-   "demo": true,
-   "release": false,
-   "kicker": "Homeopathy",
-   "tag": "344 remedy portraits",
-   "auto": false,
-   "rank": 1
-  },
-  "optical-kit": {
-   "description": "The shared optical-transfer core: a systematic LT fountain code, self-describing frames and a pluggable codec.",
-   "category": "kits",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "pico": {
-   "description": "A personal automation engine on the Python standard library alone: 66 rules, four risk tiers, universal undo, and an optional model that may only propose a command — never run one.",
-   "category": "tools",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "planner-pro": {
-   "description": "An offline-first planner for day, week, month and year. Multi-profile, PIN locked, no accounts, no servers, no networking code. ~210 KB of vanilla JS.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "profile-kit": {
-   "description": "A small reusable kit for a theme-aware, self-updating GitHub profile — hero banner, metrics card and README generator.",
-   "category": "infra",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "raylib-starter": {
-   "description": "One C file on raylib: fixed timestep, scenes, CRC-checked save and an ECS — the C answer to game-kit, built for the 10 MB ceiling.",
-   "category": "kits",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "read-live-transform-app": {
-   "description": "A companion PWA to Read. Live. Transform.: A Practical Reading of the Qur'an — read the verse, live the practice, keep the change.",
-   "category": "health",
-   "featured": false,
-   "demo": true,
-   "release": true,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "remedy-finder": {
-   "description": "An offline homeopathic repertory workbench — 178 remedies, 634 symptoms, 30,412 graded links from Repertorium Publicum (2008). Single-file HTML, PWA, no account, no tracking.",
-   "category": "health",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "remedy-relationship-explorer": {
-   "description": "An offline single-file explorer for homeopathic remedy relationships, built from public-domain materia medicas (Boericke 1927, Clarke 1900, Hering 1879).",
-   "category": "health",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "Homeopathy",
-   "tag": "686 remedies · 7,786 links",
-   "auto": false
-  },
-  "Repertorium-Publicum": {
-   "description": "Repertorium Publicum (2008), an open Kent-derived repertory, as a searchable ledger — 74,480 rubrics, 735,460 graded remedy links, a case builder and grade-weighted repertorisation. Offline in one HTML file: no server, no account.",
-   "category": "health",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "repertory-kit": {
-   "description": "The homeopathic repertorisation core: rubric grading and grade-weighted remedy scoring.",
-   "category": "kits",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "repertory-reader": {
-   "description": "A quiet reading room for seventeen classical homoeopathic repertories — 271,421 rubrics and 744,394 graded remedy links, read straight from the open JSON library. No account, no server, no tracking, no build step.",
-   "category": "health",
-   "featured": true,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false,
-   "rank": 3
-  },
-  "retro-strike": {
-   "description": "A complete retro third-person shooter in a single HTML file — a custom software 3D renderer and chiptune audio, no dependencies.",
-   "category": "games",
-   "featured": true,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false,
-   "rank": 9
-  },
-  "saga-vn-engine": {
-   "description": "Saga — a small, dependency-free visual-novel engine for the browser. Plain JavaScript, one stylesheet, no build step.",
-   "category": "games",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "savehorse": {
-   "description": "Twenty-two small Windows utilities replaced by thirteen modules behind one command line, with one desktop application to follow.",
-   "category": "tools",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "Scrap-and-Gun": {
-   "description": "SCRAP & GUN — a retro pixel-art arena-defence shooter with tactical construction, escalating waves, persistent upgrades, roguelite drafts, bosses and local co-op.",
-   "category": "games",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "seance": {
-   "description": "Strongbox — sealed notes opened once: seal a note with a passphrase and it opens a single time. Offline, no accounts.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "search-kit": {
-   "description": "Ranked search over big corpora — an inverted index with prefix and fuzzy matching.",
-   "category": "kits",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "skills": {
-   "description": "Reusable, machine-consumable skills extracted from every drsamonline project — a categorised, self-updating catalogue.",
-   "category": "infra",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "skin-case-tracker": {
-   "description": "A private, offline skin-case tracker built on the HHMS dashboard — history, habits, mapping and symptoms — with a 90-day pattern engine, from the book The Skin Is a Liar.",
-   "category": "health",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "smartbill-app": {
-   "description": "A fast, serverless single-page GST billing and invoicing app for Indian businesses, with local IndexedDB storage.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "smartnote-scheduler": {
-   "description": "Retired — merged into SmartNotes on 2026-12-03. The earlier build of the same app; its one unique file and its test were carried across, and this repository now points there.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false,
-   "hidden": true,
-   "pin": true
-  },
-  "SmartNotes": {
-   "description": "Notes that schedule themselves — write in plain English and the note is classified, prioritised, dated and reminded. React 19 + tRPC, SQLite or MySQL, portable Windows and Linux builds, offline mode. The app's only home since the earlier build was merged into it.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false,
-   "pin": true
-  },
-  "smlz": {
-   "description": "Pack, compress and unpack files in the browser. No upload, no account, no CDN.",
-   "category": "infra",
-   "featured": false,
-   "demo": true,
-   "release": true,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "sorex": {
-   "description": "A featherweight FLTK browser for machines the modern web forgot — a hardened, shell-scriptable fork of Dillo.",
-   "category": "tools",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "Sorta": {
-   "description": "An ultra-light, offline-first semantic document sorter — one binary, no service, no telemetry, no cloud; drop a file and it lands where you can predict.",
-   "category": "tools",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "pin": true,
-   "auto": false
-  },
-  "srs-kit": {
-   "description": "Spaced repetition (SM-2) for flashcards — scheduling, lapses, due cards and stats.",
-   "category": "kits",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "sui": {
-   "description": "Sui — verification-first, privacy-aware free-tier AI gateway. Free tiers, verified before use.",
-   "category": "infra",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "TaskMeet": {
-   "description": "Notes in. Decisions out. A private workspace where a meeting note becomes a numbered decision, and every decision keeps the follow-ups that hold it up.",
-   "category": "business",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "tessera": {
-   "description": "UNDER DEVELOPMENT — not finished, not released. Federation mesh + CRM core with a hash-chained ledger. 748 tests, 53 documents, 4 claims unverified.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "tessera-app": {
-   "description": "UNDER DEVELOPMENT — not finished, not released. Single-file CRM console: provenance per field, hash-chained ledger, works offline and as an installable app.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "the-symphony-companion": {
-   "description": "A pocket PWA companion to The Symphony of the Present — the book's ideas as cards, its practices as a checklist, a breathing timer and a gratitude journal.",
-   "category": "health",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "The_Browser": {
-   "description": "Aetheris — an experimental C++ browser engine on a Ladybird/SerenityOS-derived codebase, built to learn how rendering works. Not production-ready.",
-   "category": "tools",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "today-card": {
-   "description": "Today Card — one card for the day: your date, one intention, one task and a streak. Offline, no accounts.",
-   "category": "business",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "tokens-kit": {
-   "description": "The Lobe UI token set as data: 121 colour names, 187 values per mode, sizes and shadows — generated from lobe-mygo, opt-in only.",
-   "category": "kits",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "TOOLWORKS": {
-   "description": "969 tools from TTB and All4ONE in one searchable index. Both stay their own projects.",
-   "category": "tools",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "TTB": {
-   "description": "TinyToolBox — 568 tiny utilities across 18 categories in one lightweight, offline-first browser extension for Chrome, Edge, Firefox and Safari.",
-   "category": "tools",
-   "featured": true,
-   "demo": true,
-   "release": true,
-   "kicker": "",
-   "tag": "",
-   "auto": false,
-   "pin": true,
-   "rank": 5
-  },
-  "ui-kit": {
-   "description": "A reactive UI layer small enough for a single file: signals, computed, reactive effects, hyperscript, a keyed list, events, a hash router and form binding.",
-   "category": "kits",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "ULTIMATE-WINDOWS-OPTIMIZER": {
-   "description": "A PowerShell and batch toolkit for documented, reversible Windows 10/11 debloat and performance tweaks.",
-   "category": "tools",
-   "featured": false,
-   "demo": true,
-   "release": true,
-   "kicker": "Windows 10/11",
-   "tag": "Debloat & tune",
-   "auto": false
-  },
-  "UniRep": {
-   "description": "Universal index over the classical homoeopathic repertories — one search surface across several books. Policy documents here; the app runs on Replit.",
-   "category": "health",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "unstoppable-mind-companion": {
-   "description": "An offline companion to The Unstoppable Mind — the book's key points, exercises, a 7-day challenge and flashcards.",
-   "category": "health",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "volumen": {
-   "description": "The web as text, at the speed of reading. Fork of Lynx with deterministic markdown and JSON dumps for automation. Tier 3 of the Aetheris browser family.",
-   "category": "tools",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "web-kit": {
-   "description": "The shared offline-first runtime for drsamonline apps: storage, i18n (EN/HI/GU), CSV, PWA, theme, SEO and accessibility.",
-   "category": "kits",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "weft8-classroom": {
-   "description": "Weft-8 Classroom — a teacher's pack and exercises for teaching how a computer works, offline, in one file.",
-   "category": "learning",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "weft8-compare": {
-   "description": "Weft-8 beside x86 and ARM — the same algorithm in three machines, so you can see which part is the computer.",
-   "category": "learning",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "weft8-hardware": {
-   "description": "Weft-8 on real silicon — a C port of the Loom's 8-bit machine, an Arduino/ESP32 sketch and a parity harness.",
-   "category": "infra",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "weft8-kit": {
-   "description": "The Loom's Weft-8 as a reusable kit — an auditable, step-limited rule engine you can drop into another app.",
-   "category": "infra",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "whispering-body-first-aid": {
-   "description": "A home homeopathic first-aid companion of 30 remedies with a symptom finder, dosing guidance and emergency signs, in English, Hindi and Gujarati.",
-   "category": "health",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "widgets-kit": {
-   "description": "The component layer for offline apps: buttons, tags, avatars, alerts, progress, modals, drawers, toasts, menus, tabs, accordion, pagination, steps and layout. No CSS ships.",
-   "category": "kits",
-   "featured": false,
-   "demo": true,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  },
-  "ziptastic": {
-   "description": "The CHCE native engine — a single binary with the codecs embedded.",
-   "category": "infra",
-   "featured": false,
-   "demo": false,
-   "release": false,
-   "kicker": "",
-   "tag": "",
-   "auto": false
-  }
- }
 }
