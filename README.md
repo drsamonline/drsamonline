@@ -1,10 +1,11 @@
 
-<!-- visual:start -->
-<p align="center">
-  <img src="assets/readme/card.svg" alt="drsamonline — Dr. Sohil Momin — homeopathic physician &amp; builder of offline-first open-source software" width="100%">
-</p>
-<!-- visual:end -->
 <div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img src="assets/hero-light.svg" alt="Dr. Sohil Momin — homeopathic physician building offline-first, open-source software for medicine, learning and play" width="100%">
+</picture>
 
 <h3>I write software that keeps working when the connection drops.</h3>
 
