@@ -57,29 +57,46 @@ ACHIEVEMENTS = os.path.join(ROOT, "assets", "achievements")
 FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"
 
 PROJ_START, PROJ_END = "<!-- PROJECTS:START -->", "<!-- PROJECTS:END -->"
+NUM_START, NUM_END = "<!-- NUMBERS:START -->", "<!-- NUMBERS:END -->"
 ACH_START, ACH_END = "<!-- ACHIEVEMENTS:START -->", "<!-- ACHIEVEMENTS:END -->"
 
+# EIGHT PURPOSES, NOT TWELVE (2026-12-03).
+#
+# The old list had grown a category per family: "Weft-8 & Retrocomputing" and
+# "CHCE Compression" each held one project family, "Meta & Infrastructure" held
+# the plumbing, and "Other / New" was where a row landed when nobody decided. A
+# reader scanning the page could not tell what the difference between "Desktop,
+# System & Developer Tools" and "Libraries & Kits" was supposed to be, and the
+# catch-all was the first thing they saw at the bottom.
+#
+# Eight purposes now, each one a question a visitor actually asks: is this for my
+# health, my play, my machine, my learning, my making, my work, my build or the
+# machinery underneath. Families keep their members: the Weft-8 machine and the
+# CHCE compressor live in Platforms & Infrastructure, where a platform belongs.
 DEFAULT_LABELS = {
-    "desktop": "Desktop, System & Developer Tools",
+    "health": "Health & Wellbeing",
     "games": "Games & Engines",
-    "health": "Health & Medicine",
-    "mind": "Mind, Memory & Wellbeing",
-    "audio": "Audio & Media",
-    "business": "Business & Productivity",
+    "tools": "Tools & System",
     "learning": "Learning & Reference",
-    "weft": "Weft-8 & Retrocomputing",
+    "media": "Media & Creative",
+    "business": "Business & Productivity",
     "kits": "Libraries & Kits",
-    "chce": "CHCE Compression",
-    "infra": "Meta & Infrastructure",
-    "other": "Other / New",
+    "infra": "Platforms & Infrastructure",
+    # Not a purpose: the shelf a repository sits on until someone decides where it
+    # belongs. It renders last and only when it is not empty, so a new repository
+    # is visible as unsorted rather than quietly filed under a purpose it is not.
+    "other": "Unsorted",
 }
 
 DEFAULT_COLOURS = {
-    "desktop": "#1D4ED8", "games": "#6D28D9", "health": "#15803D",
-    "mind": "#0F766E", "audio": "#C2410C", "business": "#A21CAF",
-    "learning": "#A16207", "weft": "#475569", "kits": "#0369A1",
-    "chce": "#B91C1C", "infra": "#334155", "other": "#52525B",
+    "health": "#15803D", "games": "#6D28D9", "tools": "#1D4ED8",
+    "learning": "#A16207", "media": "#C2410C", "business": "#A21CAF",
+    "kits": "#0369A1", "infra": "#475569", "other": "#52525B",
 }
+
+# The icon set still carries one drawing per old family. These two purposes reuse
+# the closest drawing rather than shipping a near-duplicate of it.
+ICON_FOR = {"tools": "desktop", "media": "audio"}
 
 # GitHub's own achievement colours, echoed here so the cards read as a set.
 ACHIEVEMENT_COLOURS = {
@@ -109,22 +126,27 @@ _ADV = {
     "v": 556, "w": 778, "x": 556, "y": 556, "z": 500,
 }
 
+# The eight purposes, plus the shelf. First match wins, so the order is the rule.
 INFER_RULES = [
     ("health", ("homeopath", "materia medica", "repertor", "remed", "clinical",
-                "patient", "hospital", "physician", "pediatric", "first aid")),
-    ("weft", ("weft-8", "weft8", "jacquard", "loom", "assembly")),
-    ("games", ("game", "engine", "shooter", "rpg", "arcade", "visual novel",
-               "puzzle", "idle", "platformer")),
-    ("audio", ("audio", "music", "sound", "synth", "composer")),
-    ("chce", ("chce", "compression", "compressor", "zip")),
+                "patient", "hospital", "physician", "pediatric", "first aid",
+                "wellbeing", "meditat", "mindful", "gratitude", "calm")),
+    ("games", ("game", "shooter", "rpg", "arcade", "visual novel", "puzzle",
+               "idle", "platformer", "engine")),
+    ("media", ("audio", "music", "sound", "synth", "composer", "animation",
+               "video", "drawing", "doodle")),
     ("learning", ("learn", "teach", "classroom", "study", "reference", "almanac",
-                  "panchang", "poetry", "course", "textbook")),
-    ("mind", ("journal", "wellbeing", "meditat", "habit", "focus", "mindful",
-              "reading", "gratitude", "notes")),
+                  "panchang", "poetry", "course", "textbook", "journal")),
     ("business", ("billing", "invoice", "gst", "business", "canteen", "clipboard",
-                  "whiteboard", "productivity", "store", "shop")),
-    ("infra", ("workflow", "tooling", "build kit", "audit", "backup", "dashboard",
-               "catalogue", "infrastructure", "pipeline", "ci ")),
+                  "whiteboard", "productivity", "store", "shop", "planner",
+                  "notes", "focus", "habit")),
+    ("kits", ("kit", "library", "sdk", "primitives")),
+    ("infra", ("workflow", "tooling", "build", "audit", "backup", "dashboard",
+               "catalogue", "infrastructure", "pipeline", "ci ", "chce",
+               "compression", "compressor", "zip", "weft-8", "weft8", "jacquard",
+               "loom", "assembly", "compiler", "language")),
+    ("tools", ("tool", "convert", "compress", "pdf", "image", "file", "browser",
+               "system", "windows", "cli", "extension", "utility")),
 ]
 
 
@@ -578,9 +600,10 @@ def build_projects(api_repos, data):
         if entry:
             desc, cat = entry["description"], entry["category"]
             feat = bool(entry.get("featured"))
+            rank = int(entry.get("rank") or 0)
         else:
             desc = (repo.get("description") or "").strip() or "No description yet."
-            cat, feat = "other", False
+            cat, feat, rank = "other", False, 0
         # The repository's OWN homepage is where its owner says its page lives; a
         # Pages root is only the fallback. The dashboard is why: its app is at
         # /play/ and its root answers 404 by design (PAGES.json: landing is null),
@@ -591,7 +614,8 @@ def build_projects(api_repos, data):
             landing = ("https://%s.github.io/%s/" % (OWNER, name)
                        if repo.get("has_pages") else repo["html_url"])
         out.append({"name": name, "slug": name.lower(), "desc": desc, "cat": cat,
-                    "featured": feat, "landing": landing, "source": repo["html_url"]})
+                    "featured": feat, "rank": rank, "landing": landing,
+                    "source": repo["html_url"]})
     return out
 
 
@@ -599,10 +623,35 @@ def build_projects(api_repos, data):
 # rendering
 # --------------------------------------------------------------------------- #
 def heading(cat, label, count):
-    """A category heading with its coloured count pill, keeping a real anchor slug."""
+    """A category heading: icon, label, and the count as text.
+
+    The count used to be an SVG pill inside the <h3>, baseline-aligned against the
+    label. GitHub strips the CSS that would fix that alignment, so the pill read as
+    a badge stuck onto the side of the words. The pills still exist and still
+    count - they sit in the "by purpose" table at the top of the page, where a
+    column gives them room - and the heading carries the number as a <sub>.
+    """
+    icon = ICON_FOR.get(cat, cat)
     return ('### <img src="assets/icons/%s.svg" width="20" height="20" alt=""> %s '
-            '<img src="assets/pills/count-%s.svg" height="22" alt="%d projects">'
-            % (cat, label, cat, count))
+            '<sub>&middot; %d</sub>' % (icon, label, count))
+
+
+def render_numbers(projects, labels, pills):
+    """The fleet at a glance: one row per purpose, counted from the same data."""
+    rows = ["| | Purpose | Projects | A few names |", "| :-- | :-- | :-- | :-- |"]
+    for cat in labels:
+        group = sorted([p for p in projects if p["cat"] == cat], key=lambda p: p["name"].lower())
+        if not group:
+            continue
+        icon = ICON_FOR.get(cat, cat)
+        names = ", ".join(p["name"] for p in group[:4])
+        rest = len(group) - 4
+        tail = ", and %d more" % rest if rest > 0 else ""
+        rows.append('| <img src="assets/icons/%s.svg" width="18" height="18" alt=""> '
+                    '| **%s** | <img src="assets/pills/count-%s.svg" height="20" alt="%d projects"> '
+                    '| %s%s |'
+                    % (icon, labels.get(cat, cat), cat, len(group), names, tail))
+    return "\n".join(rows) + "\n"
 
 
 def render_projects(projects, labels, pills):
@@ -612,8 +661,13 @@ def render_projects(projects, labels, pills):
     # The pill IS the name and the link: one coloured object per row, then the
     # description in plain text. Repeating the name as bold text as well made every
     # line say everything twice.
-    lines = ["## Start here", ""]
-    for p in sorted([p for p in projects if p["featured"]], key=key):
+    # Alphabetical order put whatever began with "a" first, so the ten projects a
+    # visitor is most likely to open arrived in an order nobody chose. `rank` in the
+    # catalogue is the owner's order; 0 means unranked and sorts last.
+    lines = ["## Start here", "",
+             "Ten to open first — the widest, the deepest, and the ones the rest are built on.", ""]
+    for p in sorted([p for p in projects if p["featured"]],
+                    key=lambda p: (p.get("rank") or 999, p["name"].lower())):
         lines.append('- <a href="%s"><img src="%s" height="24" alt="%s"></a> \u2014 %s &nbsp;\u00b7&nbsp; [source](%s)'
                      % (p["landing"], pills[p["name"]], p["name"], p["desc"], p["source"]))
     lines += ["", "## Everything, by purpose", ""]
@@ -712,6 +766,9 @@ def main():
         readme = fh.read()
     readme = replace_region(readme, PROJ_START, PROJ_END,
                             render_projects(projects, labels, pills))
+    if NUM_START in readme and NUM_END in readme:
+        readme = replace_region(readme, NUM_START, NUM_END,
+                                render_numbers(projects, labels, pills))
     if ACH_START in readme and ACH_END in readme:
         readme = replace_region(readme, ACH_START, ACH_END,
                                 render_achievements(achievements, rows if progress else None))
