@@ -97,7 +97,7 @@
 | | Purpose | Projects | A few names |
 | :-- | :-- | :-- | :-- |
 | <img src="assets/icons/health.svg" width="18" height="18" alt=""> | **Health & Wellbeing** | <img src="assets/pills/count-health.svg" height="20" alt="27 projects"> | abhilekh, app-calm-room, app-encrypted-case-log, app-mind-kit, and 23 more |
-| <img src="assets/icons/games.svg" width="18" height="18" alt=""> | **Games & Engines** | <img src="assets/pills/count-games.svg" height="20" alt="17 projects"> | aethelgard-games, aethelgard-rpg-engine, APEX, app-rally, and 13 more |
+| <img src="assets/icons/games.svg" width="18" height="18" alt=""> | **Games & Engines** | <img src="assets/pills/count-games.svg" height="20" alt="18 projects"> | aethelgard-games, aethelgard-rpg-engine, APEX, app-rally, and 14 more |
 | <img src="assets/icons/desktop.svg" width="18" height="18" alt=""> | **Tools & System** | <img src="assets/pills/count-tools.svg" height="20" alt="33 projects"> | a2z, ai-bridge, All4ONE, app-babel, and 29 more |
 | <img src="assets/icons/learning.svg" width="18" height="18" alt=""> | **Learning & Reference** | <img src="assets/pills/count-learning.svg" height="20" alt="19 projects"> | app-argue, app-belief, app-claim, app-esoteric, and 15 more |
 | <img src="assets/icons/audio.svg" width="18" height="18" alt=""> | **Media & Creative** | <img src="assets/pills/count-media.svg" height="20" alt="12 projects"> | accent-oracle, ambient-sound-studio, app-daily-doodle, app-oracle, and 8 more |
@@ -172,7 +172,7 @@ Ten to open first — the widest, the deepest, and the ones the rest are built o
 - <a href="https://drsamonline.github.io/unstoppable-mind-companion/"><img src="assets/pills/unstoppable-mind-companion.svg" height="24" alt="unstoppable-mind-companion"></a> — An offline companion to The Unstoppable Mind — the book's key points, exercises, a 7-day challenge and flashcards.
 - <a href="https://drsamonline.github.io/whispering-body-first-aid/"><img src="assets/pills/whispering-body-first-aid.svg" height="24" alt="whispering-body-first-aid"></a> — A home homeopathic first-aid companion of 30 remedies with a symptom finder, dosing guidance and emergency signs, in English, Hindi and Gujarati.
 
-### <img src="assets/icons/games.svg" width="20" height="20" alt=""> Games & Engines <sub>&middot; 17</sub>
+### <img src="assets/icons/games.svg" width="20" height="20" alt=""> Games & Engines <sub>&middot; 18</sub>
 - <a href="https://drsamonline.github.io/aethelgard-games/"><img src="assets/pills/aethelgard-games.svg" height="24" alt="aethelgard-games"></a> — Two free Aethelgard browser games — a visual novel (The Books) and a role-playing game (Chronicles of Fate).
 - <a href="https://drsamonline.github.io/aethelgard-rpg-engine/"><img src="assets/pills/aethelgard-rpg-engine.svg" height="24" alt="aethelgard-rpg-engine"></a> — A dependency-free vanilla-JavaScript engine for deep single-player browser RPGs. Engine only — the games it powers live in aethelgard-games.
 - <a href="https://drsamonline.github.io/APEX/"><img src="assets/pills/apex.svg" height="24" alt="APEX"></a> — A browser-based open-world superpower simulation built on Three.js (WebGPU + TSL), Rust/WASM and Rapier. Batch 1 of 7 is playable.
@@ -190,6 +190,7 @@ Ten to open first — the widest, the deepest, and the ones the rest are built o
 - <a href="https://drsamonline.github.io/retro-strike/"><img src="assets/pills/retro-strike.svg" height="24" alt="retro-strike"></a> — A complete retro third-person shooter in a single HTML file — a custom software 3D renderer and chiptune audio, no dependencies.
 - <a href="https://drsamonline.github.io/saga-vn-engine/"><img src="assets/pills/saga-vn-engine.svg" height="24" alt="saga-vn-engine"></a> — Saga — a small, dependency-free visual-novel engine for the browser. Plain JavaScript, one stylesheet, no build step.
 - <a href="https://drsamonline.github.io/Scrap-and-Gun/"><img src="assets/pills/scrap-and-gun.svg" height="24" alt="Scrap-and-Gun"></a> — SCRAP & GUN — a retro pixel-art arena-defence shooter with tactical construction, escalating waves, persistent upgrades, roguelite drafts, bosses and local co-op.
+- <a href="https://drsamonline.github.io/Veldra/"><img src="assets/pills/veldra.svg" height="24" alt="Veldra"></a> — A town that builds itself. One hero who has to hold it.
 
 ### <img src="assets/icons/desktop.svg" width="20" height="20" alt=""> Tools & System <sub>&middot; 33</sub>
 - <a href="https://drsamonline.github.io/a2z/"><img src="assets/pills/a2z.svg" height="24" alt="a2z"></a> — The CHCE browser front end. Convert, compress, minify, unpack and inspect files on your own device — no upload, no account, no server, no telemetry, and no CDN.

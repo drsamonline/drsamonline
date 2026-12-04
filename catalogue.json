@@ -1923,6 +1923,16 @@
       "tag": "",
       "auto": false
     },
+    "Veldra": {
+      "description": "A town that builds itself. One hero who has to hold it.",
+      "category": "games",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "volumen": {
       "description": "The web as text, at the speed of reading. Fork of Lynx with deterministic markdown and JSON dumps for automation. Tier 3 of the Aetheris browser family.",
       "category": "tools",
