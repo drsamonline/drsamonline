@@ -1645,6 +1645,16 @@
       "tag": "",
       "auto": false
     },
+    "Samhati": {
+      "description": "A coding agent whose model is optional and never trusted with execution. 26 languages, a deterministic risk gate before every command, verification that decides what \"done\" means, plus security, performance and reverse-engineering engines. Zero dependencies.",
+      "category": "games",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "savehorse": {
       "description": "Twenty-two small Windows utilities replaced by thirteen modules behind one command line, with one desktop application to follow.",
       "category": "tools",
@@ -1870,6 +1880,16 @@
       "kicker": "",
       "tag": "",
       "auto": false
+    },
+    "trestle": {
+      "description": "Twelve Windows system-maintenance tools in one Rust workspace. One shared Win32 layer, two binaries per tool, no runtime, no installer, no telemetry — and every command labelled with what it actually does.",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
     },
     "TTB": {
       "description": "TinyToolBox — 568 tiny utilities across 18 categories in one lightweight, offline-first browser extension for Chrome, Edge, Firefox and Safari.",
