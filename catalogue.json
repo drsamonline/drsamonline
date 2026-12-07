@@ -1085,6 +1085,16 @@
       "tag": "",
       "auto": false
     },
+    "GENTOOL": {
+      "description": "Diagnose, shim, patch and repackage legacy Win32 software — without a debugger, a VM, or a support ticket.",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "HCS": {
       "description": "CHCE — Holistic Compression Sources: the reference compressor sources the CHCE engines are built from.",
       "category": "infra",

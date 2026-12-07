@@ -98,7 +98,7 @@
 | :-- | :-- | :-- | :-- |
 | <img src="assets/icons/health.svg" width="18" height="18" alt=""> | **Health & Wellbeing** | <img src="assets/pills/count-health.svg" height="20" alt="27 projects"> | abhilekh, app-calm-room, app-encrypted-case-log, app-mind-kit, and 23 more |
 | <img src="assets/icons/games.svg" width="18" height="18" alt=""> | **Games & Engines** | <img src="assets/pills/count-games.svg" height="20" alt="19 projects"> | aethelgard-games, aethelgard-rpg-engine, APEX, app-rally, and 15 more |
-| <img src="assets/icons/desktop.svg" width="18" height="18" alt=""> | **Tools & System** | <img src="assets/pills/count-tools.svg" height="20" alt="34 projects"> | a2z, ai-bridge, All4ONE, app-babel, and 30 more |
+| <img src="assets/icons/desktop.svg" width="18" height="18" alt=""> | **Tools & System** | <img src="assets/pills/count-tools.svg" height="20" alt="35 projects"> | a2z, ai-bridge, All4ONE, app-babel, and 31 more |
 | <img src="assets/icons/learning.svg" width="18" height="18" alt=""> | **Learning & Reference** | <img src="assets/pills/count-learning.svg" height="20" alt="19 projects"> | app-argue, app-belief, app-claim, app-esoteric, and 15 more |
 | <img src="assets/icons/audio.svg" width="18" height="18" alt=""> | **Media & Creative** | <img src="assets/pills/count-media.svg" height="20" alt="12 projects"> | accent-oracle, ambient-sound-studio, app-daily-doodle, app-oracle, and 8 more |
 | <img src="assets/icons/business.svg" width="18" height="18" alt=""> | **Business & Productivity** | <img src="assets/pills/count-business.svg" height="20" alt="32 projects"> | app-attention, app-carrier, app-decay, app-doc-diff, and 28 more |
@@ -193,7 +193,7 @@ Ten to open first — the widest, the deepest, and the ones the rest are built o
 - <a href="https://drsamonline.github.io/Scrap-and-Gun/"><img src="assets/pills/scrap-and-gun.svg" height="24" alt="Scrap-and-Gun"></a> — SCRAP & GUN — a retro pixel-art arena-defence shooter with tactical construction, escalating waves, persistent upgrades, roguelite drafts, bosses and local co-op.
 - <a href="https://drsamonline.github.io/Veldra/"><img src="assets/pills/veldra.svg" height="24" alt="Veldra"></a> — A town that builds itself. One hero who has to hold it.
 
-### <img src="assets/icons/desktop.svg" width="20" height="20" alt=""> Tools & System <sub>&middot; 34</sub>
+### <img src="assets/icons/desktop.svg" width="20" height="20" alt=""> Tools & System <sub>&middot; 35</sub>
 - <a href="https://drsamonline.github.io/a2z/"><img src="assets/pills/a2z.svg" height="24" alt="a2z"></a> — The CHCE browser front end. Convert, compress, minify, unpack and inspect files on your own device — no upload, no account, no server, no telemetry, and no CDN.
 - <a href="https://drsamonline.github.io/ai-bridge/"><img src="assets/pills/ai-bridge.svg" height="24" alt="ai-bridge"></a> — A VS Code extension that brings web-chat AI models into the editor, so you can work without leaving the code.
 - <a href="https://drsamonline.github.io/All4ONE/"><img src="assets/pills/all4one.svg" height="24" alt="All4ONE"></a> — 407 working tools in one portable Windows binary — file and folder work, encoding and hashing, images, PDFs, media, documents, network diagnostics, system maintenance, security checks and generators. No installer, no registry writes, no telemetry.
@@ -210,6 +210,7 @@ Ten to open first — the widest, the deepest, and the ones the rest are built o
 - <a href="https://drsamonline.github.io/CLDR/"><img src="assets/pills/cldr.svg" height="24" alt="CLDR"></a> — A single tiny Rust binary that sits in the system tray, pops up on a keystroke and runs whatever you type — a sum, a path, an app or a search.
 - <a href="https://drsamonline.github.io/faztest-fast-file-forge/"><img src="assets/pills/faztest-fast-file-forge.svg" height="24" alt="faztest-fast-file-forge"></a> — A Brotli front end for files you would rather not upload — compress and decompress in the browser.
 - <a href="https://drsamonline.github.io/feather/"><img src="assets/pills/feather.svg" height="24" alt="feather"></a> — A read-only document viewer that opens before you blink — small, portable, cross-platform, summoned by a keystroke.
+- <a href="https://drsamonline.github.io/GENTOOL/"><img src="assets/pills/gentool.svg" height="24" alt="GENTOOL"></a> — Diagnose, shim, patch and repackage legacy Win32 software — without a debugger, a VM, or a support ticket.
 - <a href="https://drsamonline.github.io/helioprism/"><img src="assets/pills/helioprism.svg" height="24" alt="helioprism"></a> — One app, two optical transports — send a file with light over QR codes or a colour matrix, with no network at all.
 - <a href="https://drsamonline.github.io/kitbox/"><img src="assets/pills/kitbox.svg" height="24" alt="kitbox"></a> — 493 tools across 27 categories in one HTML file — no install, no account, no server, works offline.
 - <a href="https://drsamonline.github.io/lockhtml/"><img src="assets/pills/lockhtml.svg" height="24" alt="lockhtml"></a> — PIN-protect or one-time-view any HTML file with AES-256-GCM — a cross-platform CLI plus a browser GUI that runs on any OS.
