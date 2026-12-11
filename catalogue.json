@@ -861,6 +861,16 @@
       "tag": "",
       "auto": false
     },
+    "collection1": {
+      "description": "No description yet.",
+      "category": "other",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "compfactory": {
       "description": "The development workspace for the CHCE multi-repository project.",
       "category": "infra",
@@ -1135,6 +1145,16 @@
       "tag": "",
       "pin": true,
       "auto": false
+    },
+    "HHMSPHARMA": {
+      "description": "Combined Offline LAN Hospital Management + Pharmacy Management System",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
     },
     "HMS": {
       "description": "HHMS — a LAN-based hospital management system purpose-built for homeopathic hospitals and clinics, with a server-owned database and no cloud lock-in.",

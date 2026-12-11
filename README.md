@@ -96,7 +96,7 @@
 
 | | Purpose | Projects | A few names |
 | :-- | :-- | :-- | :-- |
-| <img src="assets/icons/health.svg" width="18" height="18" alt=""> | **Health & Wellbeing** | <img src="assets/pills/count-health.svg" height="20" alt="27 projects"> | abhilekh, app-calm-room, app-encrypted-case-log, app-mind-kit, and 23 more |
+| <img src="assets/icons/health.svg" width="18" height="18" alt=""> | **Health & Wellbeing** | <img src="assets/pills/count-health.svg" height="20" alt="28 projects"> | abhilekh, app-calm-room, app-encrypted-case-log, app-mind-kit, and 24 more |
 | <img src="assets/icons/games.svg" width="18" height="18" alt=""> | **Games & Engines** | <img src="assets/pills/count-games.svg" height="20" alt="19 projects"> | aethelgard-games, aethelgard-rpg-engine, APEX, app-rally, and 15 more |
 | <img src="assets/icons/desktop.svg" width="18" height="18" alt=""> | **Tools & System** | <img src="assets/pills/count-tools.svg" height="20" alt="35 projects"> | a2z, ai-bridge, All4ONE, app-babel, and 31 more |
 | <img src="assets/icons/learning.svg" width="18" height="18" alt=""> | **Learning & Reference** | <img src="assets/pills/count-learning.svg" height="20" alt="19 projects"> | app-argue, app-belief, app-claim, app-esoteric, and 15 more |
@@ -143,7 +143,7 @@ Ten to open first — the widest, the deepest, and the ones the rest are built o
 
 ## Everything, by purpose
 
-### <img src="assets/icons/health.svg" width="20" height="20" alt=""> Health & Wellbeing <sub>&middot; 27</sub>
+### <img src="assets/icons/health.svg" width="20" height="20" alt=""> Health & Wellbeing <sub>&middot; 28</sub>
 - <a href="https://drsamonline.github.io/abhilekh/"><img src="assets/pills/abhilekh.svg" height="24" alt="abhilekh"></a> — Offline, print-ready accreditation documents for Indian hospitals — NABH 6th Edition, SHCO, AYUSH and NCH MES. Runs in the browser. No server.
 - <a href="https://drsamonline.github.io/app-calm-room/"><img src="assets/pills/app-calm-room.svg" height="24" alt="app-calm-room"></a> — A fire that burns down on its own, a place you can return to, and sand you can rake — nothing here asks anything of you.
 - <a href="https://drsamonline.github.io/app-encrypted-case-log/"><img src="assets/pills/app-encrypted-case-log.svg" height="24" alt="app-encrypted-case-log"></a> — Per-patient clinical notes encrypted on the device with AES-256-GCM — offline, no account, no server.
@@ -156,6 +156,7 @@ Ten to open first — the widest, the deepest, and the ones the rest are built o
 - <a href="https://drsamonline.github.io/boericke-repertory/"><img src="assets/pills/boericke-repertory.svg" height="24" alt="boericke-repertory"></a> — Boericke's Repertory as a free, offline single-file web app — a searchable clinical repertory and repertorisation tool, after Oscar E. Boericke, M.D. (1927).
 - <a href="https://drsamonline.github.io/corefit-md/"><img src="assets/pills/corefit-md.svg" height="24" alt="corefit-md"></a> — CoreFit MD — a five-minute video-guided morning core routine. Clip-accurate playback (every set opens at 0:30), six-week progression, streaks, trilingual UI. Static, offline-first, no backend.
 - <a href="https://drsamonline.github.io/gentle-pediatrics-companion/"><img src="assets/pills/gentle-pediatrics-companion.svg" height="24" alt="gentle-pediatrics-companion"></a> — A triage-first home companion for a sick child — nine common childhood situations, a red-flag check and remedy orientation from the book Gentle Pediatrics.
+- <a href="https://drsamonline.github.io/HHMSPHARMA/"><img src="assets/pills/hhmspharma.svg" height="24" alt="HHMSPHARMA"></a> — Combined Offline LAN Hospital Management + Pharmacy Management System
 - <a href="https://drsamonline.github.io/HMS/"><img src="assets/pills/hms.svg" height="24" alt="HMS"></a> — HHMS — a LAN-based hospital management system purpose-built for homeopathic hospitals and clinics, with a server-owned database and no cloud lock-in.
 - <a href="https://drsamonline.github.io/homoeopathic-materia-medica-repertory-json/"><img src="assets/pills/homoeopathic-materia-medica-repertory-json.svg" height="24" alt="homoeopathic-materia-medica-repertory-json"></a> — Open-domain homoeopathic materia medica and repertory texts as app-ready JSON — 13 books (1840–1906), about 108,000 rubrics.
 - <a href="https://drsamonline.github.io/MATERIA-MEDICA-BUILDER/"><img src="assets/pills/materia-medica-builder.svg" height="24" alt="MATERIA-MEDICA-BUILDER"></a> — Build your own materia medica and repertory — offline, private and yours to export.
@@ -352,6 +353,9 @@ Ten to open first — the widest, the deepest, and the ones the rest are built o
 - <a href="https://drsamonline.github.io/weft8-hardware/"><img src="assets/pills/weft8-hardware.svg" height="24" alt="weft8-hardware"></a> — Weft-8 on real silicon — a C port of the Loom's 8-bit machine, an Arduino/ESP32 sketch and a parity harness.
 - <a href="https://drsamonline.github.io/weft8-kit/"><img src="assets/pills/weft8-kit.svg" height="24" alt="weft8-kit"></a> — The Loom's Weft-8 as a reusable kit — an auditable, step-limited rule engine you can drop into another app.
 - <a href="https://drsamonline.github.io/ziptastic/"><img src="assets/pills/ziptastic.svg" height="24" alt="ziptastic"></a> — The CHCE native engine — a single binary with the codecs embedded.
+
+### <img src="assets/icons/other.svg" width="20" height="20" alt=""> Unsorted <sub>&middot; 1</sub>
+- <a href="https://github.com/drsamonline/collection1"><img src="assets/pills/collection1.svg" height="24" alt="collection1"></a> — No description yet.
 
 <!-- PROJECTS:END -->
 
