@@ -952,6 +952,16 @@
       "tag": "",
       "auto": false
     },
+    "dailyforge": {
+      "description": "DailyForge — one tiny, science-backed action per day. Offline-first PWA.",
+      "category": "other",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "dance-fight": {
       "description": "A single-file browser rhythm game where every fight move is a dance move, driven by the beat grid of your own track.",
       "category": "games",
@@ -1572,6 +1582,16 @@
       "kicker": "",
       "tag": "",
       "auto": false
+    },
+    "Print-kit": {
+      "description": "No description yet.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
     },
     "profile-kit": {
       "description": "A small reusable kit for a theme-aware, self-updating GitHub profile — hero banner, metrics card and README generator.",

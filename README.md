@@ -102,7 +102,7 @@
 | <img src="assets/icons/learning.svg" width="18" height="18" alt=""> | **Learning & Reference** | <img src="assets/pills/count-learning.svg" height="20" alt="19 projects"> | app-argue, app-belief, app-claim, app-esoteric, and 15 more |
 | <img src="assets/icons/audio.svg" width="18" height="18" alt=""> | **Media & Creative** | <img src="assets/pills/count-media.svg" height="20" alt="12 projects"> | accent-oracle, ambient-sound-studio, app-daily-doodle, app-oracle, and 8 more |
 | <img src="assets/icons/business.svg" width="18" height="18" alt=""> | **Business & Productivity** | <img src="assets/pills/count-business.svg" height="20" alt="32 projects"> | app-attention, app-carrier, app-decay, app-doc-diff, and 28 more |
-| <img src="assets/icons/kits.svg" width="18" height="18" alt=""> | **Libraries & Kits** | <img src="assets/pills/count-kits.svg" height="20" alt="28 projects"> | art-kit, astro-kit, audio-kit, book-kit, and 24 more |
+| <img src="assets/icons/kits.svg" width="18" height="18" alt=""> | **Libraries & Kits** | <img src="assets/pills/count-kits.svg" height="20" alt="29 projects"> | art-kit, astro-kit, audio-kit, book-kit, and 25 more |
 | <img src="assets/icons/infra.svg" width="18" height="18" alt=""> | **Platforms & Infrastructure** | <img src="assets/pills/count-infra.svg" height="20" alt="22 projects"> | app-builder, app-clip-loom, app-companion-forge, app-jacquard, and 18 more |
 
 <!-- NUMBERS:END -->
@@ -300,7 +300,7 @@ Ten to open first — the widest, the deepest, and the ones the rest are built o
 - <a href="https://drsamonline.github.io/tessera-app/"><img src="assets/pills/tessera-app.svg" height="24" alt="tessera-app"></a> — UNDER DEVELOPMENT — not finished, not released. Single-file CRM console: provenance per field, hash-chained ledger, works offline and as an installable app.
 - <a href="https://drsamonline.github.io/today-card/"><img src="assets/pills/today-card.svg" height="24" alt="today-card"></a> — Today Card — one card for the day: your date, one intention, one task and a streak. Offline, no accounts.
 
-### <img src="assets/icons/kits.svg" width="20" height="20" alt=""> Libraries & Kits <sub>&middot; 28</sub>
+### <img src="assets/icons/kits.svg" width="20" height="20" alt=""> Libraries & Kits <sub>&middot; 29</sub>
 - <a href="https://drsamonline.github.io/art-kit/"><img src="assets/pills/art-kit.svg" height="24" alt="art-kit"></a> — The art primitives Forge was missing: an indexed palette, a pixel canvas, draw ops, a delta undo stack, dithering, median-cut quantisation and sprite sheets.
 - <a href="https://drsamonline.github.io/astro-kit/"><img src="assets/pills/astro-kit.svg" height="24" alt="astro-kit"></a> — The shared astronomy core: sun and moon longitude (Meeus), ayanamsa, sunrise/sunset, and tithi, nakshatra, yoga and karana.
 - <a href="https://drsamonline.github.io/audio-kit/"><img src="assets/pills/audio-kit.svg" height="24" alt="audio-kit"></a> — Synthesis, theory, patterns and notation for offline apps: ADSR envelopes, oscillator voices, filters, scales, chords, a pattern sequencer and staff layout.
@@ -321,6 +321,7 @@ Ten to open first — the widest, the deepest, and the ones the rest are built o
 - <a href="https://drsamonline.github.io/ml-kit/"><img src="assets/pills/ml-kit.svg" height="24" alt="ml-kit"></a> — The classic algorithms from scratch for offline features: tf-idf, Naive Bayes, k-NN, k-means, PCA, ID3, linear regression and Markov chains — no model, no API key, no network.
 - <a href="https://drsamonline.github.io/motion-kit/"><img src="assets/pills/motion-kit.svg" height="24" alt="motion-kit"></a> — The shared motion core: springs, easings and transition presets as numbers — the Lobe UI motion vocabulary in one zero-dependency file.
 - <a href="https://drsamonline.github.io/optical-kit/"><img src="assets/pills/optical-kit.svg" height="24" alt="optical-kit"></a> — The shared optical-transfer core: a systematic LT fountain code, self-describing frames and a pluggable codec.
+- <a href="https://github.com/drsamonline/Print-kit"><img src="assets/pills/print-kit.svg" height="24" alt="Print-kit"></a> — No description yet.
 - <a href="https://drsamonline.github.io/raylib-starter/"><img src="assets/pills/raylib-starter.svg" height="24" alt="raylib-starter"></a> — One C file on raylib: fixed timestep, scenes, CRC-checked save and an ECS — the C answer to game-kit, built for the 10 MB ceiling.
 - <a href="https://drsamonline.github.io/repertory-kit/"><img src="assets/pills/repertory-kit.svg" height="24" alt="repertory-kit"></a> — The homeopathic repertorisation core: rubric grading and grade-weighted remedy scoring.
 - <a href="https://drsamonline.github.io/search-kit/"><img src="assets/pills/search-kit.svg" height="24" alt="search-kit"></a> — Ranked search over big corpora — an inverted index with prefix and fuzzy matching.
@@ -354,8 +355,9 @@ Ten to open first — the widest, the deepest, and the ones the rest are built o
 - <a href="https://drsamonline.github.io/weft8-kit/"><img src="assets/pills/weft8-kit.svg" height="24" alt="weft8-kit"></a> — The Loom's Weft-8 as a reusable kit — an auditable, step-limited rule engine you can drop into another app.
 - <a href="https://drsamonline.github.io/ziptastic/"><img src="assets/pills/ziptastic.svg" height="24" alt="ziptastic"></a> — The CHCE native engine — a single binary with the codecs embedded.
 
-### <img src="assets/icons/other.svg" width="20" height="20" alt=""> Unsorted <sub>&middot; 1</sub>
+### <img src="assets/icons/other.svg" width="20" height="20" alt=""> Unsorted <sub>&middot; 2</sub>
 - <a href="https://github.com/drsamonline/collection1"><img src="assets/pills/collection1.svg" height="24" alt="collection1"></a> — No description yet.
+- <a href="https://drsamonline.github.io/dailyforge/"><img src="assets/pills/dailyforge.svg" height="24" alt="dailyforge"></a> — DailyForge — one tiny, science-backed action per day. Offline-first PWA.
 
 <!-- PROJECTS:END -->
 
