@@ -102,7 +102,7 @@
 | <img src="assets/icons/learning.svg" width="18" height="18" alt=""> | **Learning & Reference** | <img src="assets/pills/count-learning.svg" height="20" alt="19 projects"> | app-argue, app-belief, app-claim, app-esoteric, and 15 more |
 | <img src="assets/icons/audio.svg" width="18" height="18" alt=""> | **Media & Creative** | <img src="assets/pills/count-media.svg" height="20" alt="12 projects"> | accent-oracle, ambient-sound-studio, app-daily-doodle, app-oracle, and 8 more |
 | <img src="assets/icons/business.svg" width="18" height="18" alt=""> | **Business & Productivity** | <img src="assets/pills/count-business.svg" height="20" alt="32 projects"> | app-attention, app-carrier, app-decay, app-doc-diff, and 28 more |
-| <img src="assets/icons/kits.svg" width="18" height="18" alt=""> | **Libraries & Kits** | <img src="assets/pills/count-kits.svg" height="20" alt="29 projects"> | art-kit, astro-kit, audio-kit, book-kit, and 25 more |
+| <img src="assets/icons/kits.svg" width="18" height="18" alt=""> | **Libraries & Kits** | <img src="assets/pills/count-kits.svg" height="20" alt="36 projects"> | art-kit, astro-kit, audio-kit, badge-kit, and 32 more |
 | <img src="assets/icons/infra.svg" width="18" height="18" alt=""> | **Platforms & Infrastructure** | <img src="assets/pills/count-infra.svg" height="20" alt="22 projects"> | app-builder, app-clip-loom, app-companion-forge, app-jacquard, and 18 more |
 
 <!-- NUMBERS:END -->
@@ -300,21 +300,25 @@ Ten to open first — the widest, the deepest, and the ones the rest are built o
 - <a href="https://drsamonline.github.io/tessera-app/"><img src="assets/pills/tessera-app.svg" height="24" alt="tessera-app"></a> — UNDER DEVELOPMENT — not finished, not released. Single-file CRM console: provenance per field, hash-chained ledger, works offline and as an installable app.
 - <a href="https://drsamonline.github.io/today-card/"><img src="assets/pills/today-card.svg" height="24" alt="today-card"></a> — Today Card — one card for the day: your date, one intention, one task and a streak. Offline, no accounts.
 
-### <img src="assets/icons/kits.svg" width="20" height="20" alt=""> Libraries & Kits <sub>&middot; 29</sub>
+### <img src="assets/icons/kits.svg" width="20" height="20" alt=""> Libraries & Kits <sub>&middot; 36</sub>
 - <a href="https://drsamonline.github.io/art-kit/"><img src="assets/pills/art-kit.svg" height="24" alt="art-kit"></a> — The art primitives Forge was missing: an indexed palette, a pixel canvas, draw ops, a delta undo stack, dithering, median-cut quantisation and sprite sheets.
 - <a href="https://drsamonline.github.io/astro-kit/"><img src="assets/pills/astro-kit.svg" height="24" alt="astro-kit"></a> — The shared astronomy core: sun and moon longitude (Meeus), ayanamsa, sunrise/sunset, and tithi, nakshatra, yoga and karana.
 - <a href="https://drsamonline.github.io/audio-kit/"><img src="assets/pills/audio-kit.svg" height="24" alt="audio-kit"></a> — Synthesis, theory, patterns and notation for offline apps: ADSR envelopes, oscillator voices, filters, scales, chords, a pattern sequencer and staff layout.
+- <a href="https://github.com/drsamonline/badge-kit"><img src="assets/pills/badge-kit.svg" height="24" alt="badge-kit"></a> — No description yet.
 - <a href="https://drsamonline.github.io/book-kit/"><img src="assets/pills/book-kit.svg" height="24" alt="book-kit"></a> — The companion-app-from-a-book pattern: chapters, key points, practices, flashcards, search and reading progress.
 - <a href="https://drsamonline.github.io/case-kit/"><img src="assets/pills/case-kit.svg" height="24" alt="case-kit"></a> — Clinical case tracking: sections, dated symptoms, follow-ups, a timeline and a summary.
 - <a href="https://drsamonline.github.io/code-kit/"><img src="assets/pills/code-kit.svg" height="24" alt="code-kit"></a> — QR encoding (versions 1-40, L/M/Q/H, all eight masks), a small syntax highlighter and copyable snippet blocks — one zero-dependency file.
 - <a href="https://drsamonline.github.io/compress-kit/"><img src="assets/pills/compress-kit.svg" height="24" alt="compress-kit"></a> — The shared compression core: gzip, deflate and deflate-raw via the platform's Compression Streams.
 - <a href="https://drsamonline.github.io/crypto-kit/"><img src="assets/pills/crypto-kit.svg" height="24" alt="crypto-kit"></a> — The shared crypto core: AES-256-GCM, PBKDF2 passphrase keys, sealed envelopes and one-time view, on Web Crypto.
+- <a href="https://github.com/drsamonline/diagram-kit"><img src="assets/pills/diagram-kit.svg" height="24" alt="diagram-kit"></a> — No description yet.
 - <a href="https://drsamonline.github.io/export-kit/"><img src="assets/pills/export-kit.svg" height="24" alt="export-kit"></a> — Save text, JSON, CSV and binary to the user's device, and bundle files into a store-only ZIP.
 - <a href="https://drsamonline.github.io/form-kit/"><img src="assets/pills/form-kit.svg" height="24" alt="form-kit"></a> — 24 form controls for offline apps — inputs, OTP, select, autocomplete, calendar, upload, checkbox, switch, slider, rate, toggles, colour — with one API and one validation pass.
 - <a href="https://drsamonline.github.io/frame-kit/"><img src="assets/pills/frame-kit.svg" height="24" alt="frame-kit"></a> — The shared transfer-frame core: a self-describing frame, a rateless collector and byte/checksum utilities.
 - <a href="https://drsamonline.github.io/game-kit/"><img src="assets/pills/game-kit.svg" height="24" alt="game-kit"></a> — The shared game core: a fixed-timestep loop, input, scenes, save/load and maths.
 - <a href="https://github.com/drsamonline/GAMEASSETS"><img src="assets/pills/gameassets.svg" height="24" alt="GAMEASSETS"></a> — GAME ASSESTS COLLECTION
 - <a href="https://github.com/drsamonline/GAMEASSETS2"><img src="assets/pills/gameassets2.svg" height="24" alt="GAMEASSETS2"></a> — GAME ASSESTS COLLECTION 2
+- <a href="https://github.com/drsamonline/gate-kit"><img src="assets/pills/gate-kit.svg" height="24" alt="gate-kit"></a> — No description yet.
+- <a href="https://github.com/drsamonline/i18n-kit"><img src="assets/pills/i18n-kit.svg" height="24" alt="i18n-kit"></a> — No description yet.
 - <a href="https://drsamonline.github.io/lan-kit/"><img src="assets/pills/lan-kit.svg" height="24" alt="lan-kit"></a> — The shared LAN core: a local room with a real-time channel over Server-Sent Events and POST.
 - <a href="https://github.com/drsamonline/lm-kit"><img src="assets/pills/lm-kit.svg" height="24" alt="lm-kit"></a> — Small, schema-locked language models for the fleet — harvest the corpus, train a tiny transformer, export int8, ship it beside the app. Standard library only, no network, no key.
 - <a href="https://drsamonline.github.io/markdown-kit/"><img src="assets/pills/markdown-kit.svg" height="24" alt="markdown-kit"></a> — Markdown to HTML with a streaming reveal: render what is finished and hold back what could still change, so model output never flashes a broken parse.
@@ -324,8 +328,11 @@ Ten to open first — the widest, the deepest, and the ones the rest are built o
 - <a href="https://github.com/drsamonline/Print-kit"><img src="assets/pills/print-kit.svg" height="24" alt="Print-kit"></a> — No description yet.
 - <a href="https://drsamonline.github.io/raylib-starter/"><img src="assets/pills/raylib-starter.svg" height="24" alt="raylib-starter"></a> — One C file on raylib: fixed timestep, scenes, CRC-checked save and an ECS — the C answer to game-kit, built for the 10 MB ceiling.
 - <a href="https://drsamonline.github.io/repertory-kit/"><img src="assets/pills/repertory-kit.svg" height="24" alt="repertory-kit"></a> — The homeopathic repertorisation core: rubric grading and grade-weighted remedy scoring.
+- <a href="https://github.com/drsamonline/sandbox-kit"><img src="assets/pills/sandbox-kit.svg" height="24" alt="sandbox-kit"></a> — No description yet.
 - <a href="https://drsamonline.github.io/search-kit/"><img src="assets/pills/search-kit.svg" height="24" alt="search-kit"></a> — Ranked search over big corpora — an inverted index with prefix and fuzzy matching.
 - <a href="https://drsamonline.github.io/srs-kit/"><img src="assets/pills/srs-kit.svg" height="24" alt="srs-kit"></a> — Spaced repetition (SM-2) for flashcards — scheduling, lapses, due cards and stats.
+- <a href="https://github.com/drsamonline/sw-kit"><img src="assets/pills/sw-kit.svg" height="24" alt="sw-kit"></a> — No description yet.
+- <a href="https://github.com/drsamonline/test-kit"><img src="assets/pills/test-kit.svg" height="24" alt="test-kit"></a> — No description yet.
 - <a href="https://drsamonline.github.io/tokens-kit/"><img src="assets/pills/tokens-kit.svg" height="24" alt="tokens-kit"></a> — The Lobe UI token set as data: 121 colour names, 187 values per mode, sizes and shadows — generated from lobe-mygo, opt-in only.
 - <a href="https://drsamonline.github.io/ui-kit/"><img src="assets/pills/ui-kit.svg" height="24" alt="ui-kit"></a> — A reactive UI layer small enough for a single file: signals, computed, reactive effects, hyperscript, a keyed list, events, a hash router and form binding.
 - <a href="https://drsamonline.github.io/web-kit/"><img src="assets/pills/web-kit.svg" height="24" alt="web-kit"></a> — The shared offline-first runtime for drsamonline apps: storage, i18n (EN/HI/GU), CSV, PWA, theme, SEO and accessibility.

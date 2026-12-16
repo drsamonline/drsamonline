@@ -740,6 +740,16 @@
       "tag": "",
       "auto": false
     },
+    "badge-kit": {
+      "description": "No description yet.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "base-bench": {
       "description": "Every number base, unit and timezone on one page, with the working shown — offline, no accounts.",
       "category": "tools",
@@ -994,6 +1004,16 @@
       "pin": true,
       "auto": false
     },
+    "diagram-kit": {
+      "description": "No description yet.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "eldervale": {
       "description": "A third-person low-poly action RPG that runs in a browser tab. Sword, sprint, quest, save — Three.js r160 + TypeScript + Vite, and every tree, bone and sound effect generated in code.",
       "category": "games",
@@ -1095,6 +1115,16 @@
       "tag": "",
       "auto": false
     },
+    "gate-kit": {
+      "description": "No description yet.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "gentle-pediatrics-companion": {
       "description": "A triage-first home companion for a sick child — nine common childhood situations, a red-flag check and remedy orientation from the book Gentle Pediatrics.",
       "category": "health",
@@ -1195,6 +1225,16 @@
       "kicker": "",
       "tag": "",
       "auto": false
+    },
+    "i18n-kit": {
+      "description": "No description yet.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
     },
     "idle-city-ages-of-growth": {
       "description": "A single-file idle city-builder that grows from a Stone Age village into a Fusion Age world-city.",
@@ -1705,6 +1745,16 @@
       "tag": "",
       "auto": true
     },
+    "sandbox-kit": {
+      "description": "No description yet.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "savehorse": {
       "description": "Twenty-two small Windows utilities replaced by thirteen modules behind one command line, with one desktop application to follow.",
       "category": "tools",
@@ -1851,6 +1901,16 @@
       "tag": "",
       "auto": false
     },
+    "sw-kit": {
+      "description": "No description yet.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "TaskMeet": {
       "description": "Notes in. Decisions out. A private workspace where a meeting note becomes a numbered decision, and every decision keeps the follow-ups that hold it up.",
       "category": "business",
@@ -1880,6 +1940,16 @@
       "kicker": "",
       "tag": "",
       "auto": false
+    },
+    "test-kit": {
+      "description": "No description yet.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
     },
     "the-symphony-companion": {
       "description": "A pocket PWA companion to The Symphony of the Present — the book's ideas as cards, its practices as a checklist, a breathing timer and a gratitude journal.",
