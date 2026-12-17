@@ -363,7 +363,7 @@ Ten to open first — the widest, the deepest, and the ones the rest are built o
 - <a href="https://drsamonline.github.io/ziptastic/"><img src="assets/pills/ziptastic.svg" height="24" alt="ziptastic"></a> — The CHCE native engine — a single binary with the codecs embedded.
 
 ### <img src="assets/icons/other.svg" width="20" height="20" alt=""> Unsorted <sub>&middot; 2</sub>
-- <a href="https://github.com/drsamonline/collection1"><img src="assets/pills/collection1.svg" height="24" alt="collection1"></a> — No description yet.
+- <a href="https://github.com/drsamonline/collection1"><img src="assets/pills/collection1.svg" height="24" alt="collection1"></a> — 56 projects · 27,543 files · 341.9 MB. Each folder is one upstream repository with the reading-useful parts kept: documentation, build manifests and the core source tree.
 - <a href="https://drsamonline.github.io/dailyforge/"><img src="assets/pills/dailyforge.svg" height="24" alt="dailyforge"></a> — DailyForge — one tiny, science-backed action per day. Offline-first PWA.
 
 <!-- PROJECTS:END -->
