@@ -96,13 +96,13 @@
 
 | | Purpose | Projects | A few names |
 | :-- | :-- | :-- | :-- |
-| <img src="assets/icons/health.svg" width="18" height="18" alt=""> | **Health & Wellbeing** | <img src="assets/pills/count-health.svg" height="20" alt="28 projects"> | abhilekh, app-calm-room, app-encrypted-case-log, app-mind-kit, and 24 more |
+| <img src="assets/icons/health.svg" width="18" height="18" alt=""> | **Health & Wellbeing** | <img src="assets/pills/count-health.svg" height="20" alt="29 projects"> | abhilekh, app-calm-room, app-encrypted-case-log, app-mind-kit, and 25 more |
 | <img src="assets/icons/games.svg" width="18" height="18" alt=""> | **Games & Engines** | <img src="assets/pills/count-games.svg" height="20" alt="19 projects"> | aethelgard-games, aethelgard-rpg-engine, APEX, app-rally, and 15 more |
-| <img src="assets/icons/desktop.svg" width="18" height="18" alt=""> | **Tools & System** | <img src="assets/pills/count-tools.svg" height="20" alt="35 projects"> | a2z, ai-bridge, All4ONE, app-babel, and 31 more |
+| <img src="assets/icons/desktop.svg" width="18" height="18" alt=""> | **Tools & System** | <img src="assets/pills/count-tools.svg" height="20" alt="37 projects"> | a2z, ai-bridge, All4ONE, app-babel, and 33 more |
 | <img src="assets/icons/learning.svg" width="18" height="18" alt=""> | **Learning & Reference** | <img src="assets/pills/count-learning.svg" height="20" alt="19 projects"> | app-argue, app-belief, app-claim, app-esoteric, and 15 more |
 | <img src="assets/icons/audio.svg" width="18" height="18" alt=""> | **Media & Creative** | <img src="assets/pills/count-media.svg" height="20" alt="12 projects"> | accent-oracle, ambient-sound-studio, app-daily-doodle, app-oracle, and 8 more |
 | <img src="assets/icons/business.svg" width="18" height="18" alt=""> | **Business & Productivity** | <img src="assets/pills/count-business.svg" height="20" alt="32 projects"> | app-attention, app-carrier, app-decay, app-doc-diff, and 28 more |
-| <img src="assets/icons/kits.svg" width="18" height="18" alt=""> | **Libraries & Kits** | <img src="assets/pills/count-kits.svg" height="20" alt="36 projects"> | art-kit, astro-kit, audio-kit, badge-kit, and 32 more |
+| <img src="assets/icons/kits.svg" width="18" height="18" alt=""> | **Libraries & Kits** | <img src="assets/pills/count-kits.svg" height="20" alt="37 projects"> | art-kit, astro-kit, audio-kit, badge-kit, and 33 more |
 | <img src="assets/icons/infra.svg" width="18" height="18" alt=""> | **Platforms & Infrastructure** | <img src="assets/pills/count-infra.svg" height="20" alt="22 projects"> | app-builder, app-clip-loom, app-companion-forge, app-jacquard, and 18 more |
 
 <!-- NUMBERS:END -->
@@ -143,7 +143,7 @@ Ten to open first — the widest, the deepest, and the ones the rest are built o
 
 ## Everything, by purpose
 
-### <img src="assets/icons/health.svg" width="20" height="20" alt=""> Health & Wellbeing <sub>&middot; 28</sub>
+### <img src="assets/icons/health.svg" width="20" height="20" alt=""> Health & Wellbeing <sub>&middot; 29</sub>
 - <a href="https://drsamonline.github.io/abhilekh/"><img src="assets/pills/abhilekh.svg" height="24" alt="abhilekh"></a> — Offline, print-ready accreditation documents for Indian hospitals — NABH 6th Edition, SHCO, AYUSH and NCH MES. Runs in the browser. No server.
 - <a href="https://drsamonline.github.io/app-calm-room/"><img src="assets/pills/app-calm-room.svg" height="24" alt="app-calm-room"></a> — A fire that burns down on its own, a place you can return to, and sand you can rake — nothing here asks anything of you.
 - <a href="https://drsamonline.github.io/app-encrypted-case-log/"><img src="assets/pills/app-encrypted-case-log.svg" height="24" alt="app-encrypted-case-log"></a> — Per-patient clinical notes encrypted on the device with AES-256-GCM — offline, no account, no server.
@@ -158,6 +158,7 @@ Ten to open first — the widest, the deepest, and the ones the rest are built o
 - <a href="https://drsamonline.github.io/gentle-pediatrics-companion/"><img src="assets/pills/gentle-pediatrics-companion.svg" height="24" alt="gentle-pediatrics-companion"></a> — A triage-first home companion for a sick child — nine common childhood situations, a red-flag check and remedy orientation from the book Gentle Pediatrics.
 - <a href="https://drsamonline.github.io/HHMSPHARMA/"><img src="assets/pills/hhmspharma.svg" height="24" alt="HHMSPHARMA"></a> — Combined Offline LAN Hospital Management + Pharmacy Management System
 - <a href="https://drsamonline.github.io/HMS/"><img src="assets/pills/hms.svg" height="24" alt="HMS"></a> — HHMS — a LAN-based hospital management system purpose-built for homeopathic hospitals and clinics, with a server-owned database and no cloud lock-in.
+- <a href="https://github.com/drsamonline/Homeopathy"><img src="assets/pills/homeopathy.svg" height="24" alt="Homeopathy"></a> — No description yet.
 - <a href="https://drsamonline.github.io/homoeopathic-materia-medica-repertory-json/"><img src="assets/pills/homoeopathic-materia-medica-repertory-json.svg" height="24" alt="homoeopathic-materia-medica-repertory-json"></a> — Open-domain homoeopathic materia medica and repertory texts as app-ready JSON — 13 books (1840–1906), about 108,000 rubrics.
 - <a href="https://drsamonline.github.io/MATERIA-MEDICA-BUILDER/"><img src="assets/pills/materia-medica-builder.svg" height="24" alt="MATERIA-MEDICA-BUILDER"></a> — Build your own materia medica and repertory — offline, private and yours to export.
 - <a href="https://drsamonline.github.io/mnemosyne-companion/"><img src="assets/pills/mnemosyne-companion.svg" height="24" alt="mnemosyne-companion"></a> — A study companion for Mnemosyne Materia Medica — 100 polycrest remedies as poetic pearls, keynotes and spaced-repetition drills.
@@ -194,7 +195,7 @@ Ten to open first — the widest, the deepest, and the ones the rest are built o
 - <a href="https://drsamonline.github.io/Scrap-and-Gun/"><img src="assets/pills/scrap-and-gun.svg" height="24" alt="Scrap-and-Gun"></a> — SCRAP & GUN — a retro pixel-art arena-defence shooter with tactical construction, escalating waves, persistent upgrades, roguelite drafts, bosses and local co-op.
 - <a href="https://drsamonline.github.io/Veldra/"><img src="assets/pills/veldra.svg" height="24" alt="Veldra"></a> — A town that builds itself. One hero who has to hold it.
 
-### <img src="assets/icons/desktop.svg" width="20" height="20" alt=""> Tools & System <sub>&middot; 35</sub>
+### <img src="assets/icons/desktop.svg" width="20" height="20" alt=""> Tools & System <sub>&middot; 37</sub>
 - <a href="https://drsamonline.github.io/a2z/"><img src="assets/pills/a2z.svg" height="24" alt="a2z"></a> — The CHCE browser front end. Convert, compress, minify, unpack and inspect files on your own device — no upload, no account, no server, no telemetry, and no CDN.
 - <a href="https://drsamonline.github.io/ai-bridge/"><img src="assets/pills/ai-bridge.svg" height="24" alt="ai-bridge"></a> — A VS Code extension that brings web-chat AI models into the editor, so you can work without leaving the code.
 - <a href="https://drsamonline.github.io/All4ONE/"><img src="assets/pills/all4one.svg" height="24" alt="All4ONE"></a> — 407 working tools in one portable Windows binary — file and folder work, encoding and hashing, images, PDFs, media, documents, network diagnostics, system maintenance, security checks and generators. No installer, no registry writes, no telemetry.
@@ -209,6 +210,8 @@ Ten to open first — the widest, the deepest, and the ones the rest are built o
 - <a href="https://drsamonline.github.io/blinkcode-ai/"><img src="assets/pills/blinkcode-ai.svg" height="24" alt="blinkcode-ai"></a> — An optical file-transfer PWA — compress a file into a File DNA container, paint it as SpectraCode colour matrices and recover it with a camera.
 - <a href="https://drsamonline.github.io/BLINKTRANSFER/"><img src="assets/pills/blinktransfer.svg" height="24" alt="BLINKTRANSFER"></a> — Offline file transfer over animated QR codes — no internet, no Bluetooth, no cables.
 - <a href="https://drsamonline.github.io/CLDR/"><img src="assets/pills/cldr.svg" height="24" alt="CLDR"></a> — A single tiny Rust binary that sits in the system tray, pops up on a keystroke and runs whatever you type — a sum, a path, an app or a search.
+- <a href="https://github.com/drsamonline/ClinicDesk"><img src="assets/pills/clinicdesk.svg" height="24" alt="ClinicDesk"></a> — No description yet.
+- <a href="https://github.com/drsamonline/data-workbench"><img src="assets/pills/data-workbench.svg" height="24" alt="data-workbench"></a> — Open a CSV, TSV or JSON file and ask it a question — offline, in the browser, on the machine the data is already on. No upload, no account, no server, no CDN.
 - <a href="https://drsamonline.github.io/faztest-fast-file-forge/"><img src="assets/pills/faztest-fast-file-forge.svg" height="24" alt="faztest-fast-file-forge"></a> — A Brotli front end for files you would rather not upload — compress and decompress in the browser.
 - <a href="https://drsamonline.github.io/feather/"><img src="assets/pills/feather.svg" height="24" alt="feather"></a> — A read-only document viewer that opens before you blink — small, portable, cross-platform, summoned by a keystroke.
 - <a href="https://drsamonline.github.io/GENTOOL/"><img src="assets/pills/gentool.svg" height="24" alt="GENTOOL"></a> — Diagnose, shim, patch and repackage legacy Win32 software — without a debugger, a VM, or a support ticket.
@@ -300,7 +303,7 @@ Ten to open first — the widest, the deepest, and the ones the rest are built o
 - <a href="https://drsamonline.github.io/tessera-app/"><img src="assets/pills/tessera-app.svg" height="24" alt="tessera-app"></a> — UNDER DEVELOPMENT — not finished, not released. Single-file CRM console: provenance per field, hash-chained ledger, works offline and as an installable app.
 - <a href="https://drsamonline.github.io/today-card/"><img src="assets/pills/today-card.svg" height="24" alt="today-card"></a> — Today Card — one card for the day: your date, one intention, one task and a streak. Offline, no accounts.
 
-### <img src="assets/icons/kits.svg" width="20" height="20" alt=""> Libraries & Kits <sub>&middot; 36</sub>
+### <img src="assets/icons/kits.svg" width="20" height="20" alt=""> Libraries & Kits <sub>&middot; 37</sub>
 - <a href="https://drsamonline.github.io/art-kit/"><img src="assets/pills/art-kit.svg" height="24" alt="art-kit"></a> — The art primitives Forge was missing: an indexed palette, a pixel canvas, draw ops, a delta undo stack, dithering, median-cut quantisation and sprite sheets.
 - <a href="https://drsamonline.github.io/astro-kit/"><img src="assets/pills/astro-kit.svg" height="24" alt="astro-kit"></a> — The shared astronomy core: sun and moon longitude (Meeus), ayanamsa, sunrise/sunset, and tithi, nakshatra, yoga and karana.
 - <a href="https://drsamonline.github.io/audio-kit/"><img src="assets/pills/audio-kit.svg" height="24" alt="audio-kit"></a> — Synthesis, theory, patterns and notation for offline apps: ADSR envelopes, oscillator voices, filters, scales, chords, a pattern sequencer and staff layout.
@@ -318,6 +321,7 @@ Ten to open first — the widest, the deepest, and the ones the rest are built o
 - <a href="https://github.com/drsamonline/GAMEASSETS"><img src="assets/pills/gameassets.svg" height="24" alt="GAMEASSETS"></a> — GAME ASSESTS COLLECTION
 - <a href="https://github.com/drsamonline/GAMEASSETS2"><img src="assets/pills/gameassets2.svg" height="24" alt="GAMEASSETS2"></a> — GAME ASSESTS COLLECTION 2
 - <a href="https://github.com/drsamonline/gate-kit"><img src="assets/pills/gate-kit.svg" height="24" alt="gate-kit"></a> — No description yet.
+- <a href="https://github.com/drsamonline/HybridKit"><img src="assets/pills/hybridkit.svg" height="24" alt="HybridKit"></a> — No description yet.
 - <a href="https://github.com/drsamonline/i18n-kit"><img src="assets/pills/i18n-kit.svg" height="24" alt="i18n-kit"></a> — No description yet.
 - <a href="https://drsamonline.github.io/lan-kit/"><img src="assets/pills/lan-kit.svg" height="24" alt="lan-kit"></a> — The shared LAN core: a local room with a real-time channel over Server-Sent Events and POST.
 - <a href="https://github.com/drsamonline/lm-kit"><img src="assets/pills/lm-kit.svg" height="24" alt="lm-kit"></a> — Small, schema-locked language models for the fleet — harvest the corpus, train a tiny transformer, export int8, ship it beside the app. Standard library only, no network, no key.
@@ -362,9 +366,15 @@ Ten to open first — the widest, the deepest, and the ones the rest are built o
 - <a href="https://drsamonline.github.io/weft8-kit/"><img src="assets/pills/weft8-kit.svg" height="24" alt="weft8-kit"></a> — The Loom's Weft-8 as a reusable kit — an auditable, step-limited rule engine you can drop into another app.
 - <a href="https://drsamonline.github.io/ziptastic/"><img src="assets/pills/ziptastic.svg" height="24" alt="ziptastic"></a> — The CHCE native engine — a single binary with the codecs embedded.
 
-### <img src="assets/icons/other.svg" width="20" height="20" alt=""> Unsorted <sub>&middot; 2</sub>
+### <img src="assets/icons/other.svg" width="20" height="20" alt=""> Unsorted <sub>&middot; 8</sub>
 - <a href="https://github.com/drsamonline/collection1"><img src="assets/pills/collection1.svg" height="24" alt="collection1"></a> — 56 projects · 27,543 files · 341.9 MB. Each folder is one upstream repository with the reading-useful parts kept: documentation, build manifests and the core source tree.
 - <a href="https://drsamonline.github.io/dailyforge/"><img src="assets/pills/dailyforge.svg" height="24" alt="dailyforge"></a> — DailyForge — one tiny, science-backed action per day. Offline-first PWA.
+- <a href="https://github.com/drsamonline/DriveVault"><img src="assets/pills/drivevault.svg" height="24" alt="DriveVault"></a> — No description yet.
+- <a href="https://github.com/drsamonline/OMI"><img src="assets/pills/omi.svg" height="24" alt="OMI"></a> — No description yet.
+- <a href="https://github.com/drsamonline/Terminal"><img src="assets/pills/terminal.svg" height="24" alt="Terminal"></a> — No description yet.
+- <a href="https://github.com/drsamonline/WinForge"><img src="assets/pills/winforge.svg" height="24" alt="WinForge"></a> — No description yet.
+- <a href="https://github.com/drsamonline/WinGetPro"><img src="assets/pills/wingetpro.svg" height="24" alt="WinGetPro"></a> — No description yet.
+- <a href="https://github.com/drsamonline/WinPERust"><img src="assets/pills/winperust.svg" height="24" alt="WinPERust"></a> — No description yet.
 
 <!-- PROJECTS:END -->
 

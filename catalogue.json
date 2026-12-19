@@ -850,6 +850,16 @@
       "tag": "",
       "auto": false
     },
+    "ClinicDesk": {
+      "description": "No description yet.",
+      "category": "tools",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "Cobble": {
       "description": "A city made of small things — save a moment you noticed and a building appears; colour is the kind of moment, height is how much it mattered.",
       "category": "media",
@@ -993,6 +1003,16 @@
       "auto": false,
       "rank": 10
     },
+    "data-workbench": {
+      "description": "Open a CSV, TSV or JSON file and ask it a question — offline, in the browser, on the machine the data is already on. No upload, no account, no server, no CDN.",
+      "category": "tools",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "DayDoc": {
       "description": "Decision-first office notes — it stores decisions and treats notes as the evidence for them.",
       "category": "business",
@@ -1007,6 +1027,16 @@
     "diagram-kit": {
       "description": "No description yet.",
       "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
+    "DriveVault": {
+      "description": "No description yet.",
+      "category": "other",
       "featured": false,
       "demo": false,
       "release": false,
@@ -1216,6 +1246,16 @@
       "tag": "",
       "auto": false
     },
+    "Homeopathy": {
+      "description": "No description yet.",
+      "category": "health",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "homoeopathic-materia-medica-repertory-json": {
       "description": "Open-domain homoeopathic materia medica and repertory texts as app-ready JSON — 13 books (1840–1906), about 108,000 rubrics.",
       "category": "health",
@@ -1225,6 +1265,16 @@
       "kicker": "",
       "tag": "",
       "auto": false
+    },
+    "HybridKit": {
+      "description": "No description yet.",
+      "category": "kits",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
     },
     "i18n-kit": {
       "description": "No description yet.",
@@ -1582,6 +1632,16 @@
       "auto": false,
       "rank": 7
     },
+    "OMI": {
+      "description": "No description yet.",
+      "category": "other",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "open-materia-medica": {
       "description": "The classical homeopathic materia medica in plain language — 344 remedy portraits, with a free web edition and an offline Android companion.",
       "category": "health",
@@ -1921,6 +1981,16 @@
       "tag": "",
       "auto": false
     },
+    "Terminal": {
+      "description": "No description yet.",
+      "category": "other",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "tessera": {
       "description": "UNDER DEVELOPMENT — not finished, not released. Federation mesh + CRM core with a hash-chained ledger. 748 tests, 53 documents, 4 claims unverified.",
       "category": "business",
@@ -2152,6 +2222,36 @@
       "kicker": "",
       "tag": "",
       "auto": false
+    },
+    "WinForge": {
+      "description": "No description yet.",
+      "category": "other",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
+    "WinGetPro": {
+      "description": "No description yet.",
+      "category": "other",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
+    "WinPERust": {
+      "description": "No description yet.",
+      "category": "other",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
     },
     "ziptastic": {
       "description": "The CHCE native engine — a single binary with the codecs embedded.",
