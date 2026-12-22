@@ -851,7 +851,7 @@
       "auto": false
     },
     "ClinicDesk": {
-      "description": "No description yet.",
+      "description": "Universal Offline Workstation Pre-Flight Guard, SHA-256 Delta Backup Vault & SQLite Desk Register 100% localhost-only Windows utility combining a zero-dependency Rust CLI (clinicdesk.exe) and zero-console Win10 Colourful Box Flask + SQLite GUI (ClinicDesk_GUI.exe).",
       "category": "tools",
       "featured": false,
       "demo": false,
@@ -1035,7 +1035,7 @@
       "auto": true
     },
     "DriveVault": {
-      "description": "No description yet.",
+      "description": "Universal Offline Multi-Drive Organizer, Archive Peeker, SHA-256 Deduplicator & Large Bloat Auditor Auto-discovers every fixed & removable Windows volume (C:\\–Z:\\), explains every file routing decision, peeks inside archives (.zip, .7z, .rar, .tar), finds exact SHA-256 duplicates & large bloat files, and writes byte-verified reversible Undo Ledgers",
       "category": "other",
       "featured": false,
       "demo": false,
@@ -1247,7 +1247,7 @@
       "auto": false
     },
     "Homeopathy": {
-      "description": "No description yet.",
+      "description": "100% Offline Hahnemannian Materia Medica, Differential Repertorizer, Organon of Medicine & Case Journal Standalone zero-dependency Rust binaries (homeopathy.exe & Homeopathy_GUI.exe) with all datasets and UI assets compressed inside — requiring zero external Python, Flask, or data folders at runtime.",
       "category": "health",
       "featured": false,
       "demo": false,
@@ -1633,7 +1633,7 @@
       "rank": 7
     },
     "OMI": {
-      "description": "No description yet.",
+      "description": "office-micro-installer",
       "category": "other",
       "featured": false,
       "demo": false,
@@ -1982,7 +1982,7 @@
       "auto": false
     },
     "Terminal": {
-      "description": "No description yet.",
+      "description": "A portable, single-file terminal with tabs and split panes — same promise as All4ONE and MyChrome: download one file, run it, delete it to uninstall. No installer, no registry, no admin rights.",
       "category": "other",
       "featured": false,
       "demo": false,
@@ -2224,7 +2224,7 @@
       "auto": false
     },
     "WinForge": {
-      "description": "No description yet.",
+      "description": "Universal Hardware-Adaptive Rust CLI + Zero-Console Windows 10/11 Flask GUI Auto-detects CPU, GPU, SSD/HDD, RAM tier & laptop/desktop profile on any PC to apply reversible tweaks, Focus Mode, Snapshot Rollback, and portable PC Blueprints.",
       "category": "other",
       "featured": false,
       "demo": false,
@@ -2234,7 +2234,7 @@
       "auto": true
     },
     "WinGetPro": {
-      "description": "No description yet.",
+      "description": "Zero-Dependency Rust CLI + Zero-Console Windows 10 Flask GUI for WinGet Search, install, uninstall, update all apps, and trigger Force Install, Force Update & Force Uninstall (with unambiguous MSI Registry {GUID} recovery).",
       "category": "other",
       "featured": false,
       "demo": false,
@@ -2244,7 +2244,7 @@
       "auto": true
     },
     "WinPERust": {
-      "description": "No description yet.",
+      "description": "WinPERust — Micro Windows 10/11 PE & Rust Recovery Suite",
       "category": "other",
       "featured": false,
       "demo": false,
