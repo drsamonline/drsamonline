@@ -690,6 +690,16 @@
       "tag": "",
       "auto": false
     },
+    "apvm": {
+      "description": "Portable zero-WSL Android APK and game runner for Windows, pure Rust + Win32",
+      "category": "games",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "art-kit": {
       "description": "The art primitives Forge was missing: an indexed palette, a pixel canvas, draw ops, a delta undo stack, dithering, median-cut quantisation and sprite sheets.",
       "category": "kits",
@@ -730,6 +740,16 @@
       "tag": "",
       "auto": false
     },
+    "audix": {
+      "description": "Per-app audio mixer: CLI and native GUI for Windows and Linux",
+      "category": "media",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "backup": {
       "description": "Snapshot a repository before a merge replaces it — a reusable GitHub workflow plus a zero-dependency script, compressed, timestamped and rotated to keep the newest 100.",
       "category": "infra",
@@ -741,7 +761,7 @@
       "auto": false
     },
     "badge-kit": {
-      "description": "No description yet.",
+      "description": "badge-kit — local SVG badges, no image service",
       "category": "kits",
       "featured": false,
       "demo": false,
@@ -860,6 +880,16 @@
       "tag": "",
       "auto": true
     },
+    "clintrix": {
+      "description": "Bedside clinical workbench: calculators, infusions, NEWS2 triage, drug interactions",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "Cobble": {
       "description": "A city made of small things — save a moment you noticed and a building appears; colour is the kind of moment, height is how much it mattered.",
       "category": "media",
@@ -921,6 +951,16 @@
       "tag": "",
       "auto": false
     },
+    "containr": {
+      "description": "Docker and Podman dashboard: CLI and native GUI with live logs and prune",
+      "category": "infra",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "control-panel": {
       "description": "Every workflow in every repo: what runs, when, what calls what, and what is connected to nothing.",
       "category": "infra",
@@ -961,6 +1001,16 @@
       "tag": "",
       "pin": true,
       "auto": false
+    },
+    "croniq": {
+      "description": "Cron validator, plain-English explainer and next 10 runs timeline",
+      "category": "other",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
     },
     "crypto-kit": {
       "description": "The shared crypto core: AES-256-GCM, PBKDF2 passphrase keys, sealed envelopes and one-time view, on Web Crypto.",
@@ -1013,6 +1063,16 @@
       "tag": "",
       "auto": true
     },
+    "datacmp": {
+      "description": "Zero-copy mmap viewer for large CSV, TSV and JSONL files",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "DayDoc": {
       "description": "Decision-first office notes — it stores decisions and treats notes as the evidence for them.",
       "category": "business",
@@ -1024,8 +1084,28 @@
       "pin": true,
       "auto": false
     },
+    "dayflow": {
+      "description": "Calendar, date diff, checklist and task-bound Pomodoro in one desktop window",
+      "category": "other",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
+    "deckr": {
+      "description": "Fullscreen Markdown slide presenter for the desktop",
+      "category": "other",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "diagram-kit": {
-      "description": "No description yet.",
+      "description": "A diagram in a document should be text in the repository, not a binary nobody can diff. Four kinds, one file, no dependencies: the same input gives the same bytes, so a diagram can be reviewed like code and a diff says what changed.",
       "category": "kits",
       "featured": false,
       "demo": false,
@@ -1034,9 +1114,59 @@
       "tag": "",
       "auto": true
     },
+    "docx2md": {
+      "description": "Streaming DOCX to Markdown converter with a native GUI",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "DriveVault": {
       "description": "Universal Offline Multi-Drive Organizer, Archive Peeker, SHA-256 Deduplicator & Large Bloat Auditor Auto-discovers every fixed & removable Windows volume (C:\\–Z:\\), explains every file routing decision, peeks inside archives (.zip, .7z, .rar, .tar), finds exact SHA-256 duplicates & large bloat files, and writes byte-verified reversible Undo Ledgers",
       "category": "other",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
+    "droidctl": {
+      "description": "Android device and package manager over ADB: CLI and Win32 GUI",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
+    "drsohil-site": {
+      "description": "Source for Dr Sohil Momin's personal site, with a weekly check of the dated figures",
+      "category": "other",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
+    "drvscan": {
+      "description": "Windows driver inventory, health audit, backup verification and update utility",
+      "category": "infra",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
+    "egui-kit": {
+      "description": "egui-kit: the theme, console attach and worker loop the 29 eframe apps share",
+      "category": "kits",
       "featured": false,
       "demo": false,
       "release": false,
@@ -1053,6 +1183,16 @@
       "kicker": "",
       "tag": "",
       "auto": false
+    },
+    "envx": {
+      "description": "Masked .env inspector and PATH health auditor: CLI and GUI",
+      "category": "infra",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
     },
     "eon-commando": {
       "description": "EON COMMANDO — a retro run-and-gun platformer in one self-contained HTML file: three eras, five weapons, three bosses, chiptune audio. No dependencies, works offline.",
@@ -1156,7 +1296,7 @@
       "auto": false
     },
     "gate-kit": {
-      "description": "No description yet.",
+      "description": "gate-kit — six self-checks a repository runs on itself",
       "category": "kits",
       "featured": false,
       "demo": false,
@@ -1177,6 +1317,16 @@
     },
     "GENTOOL": {
       "description": "Diagnose, shim, patch and repackage legacy Win32 software — without a debugger, a VM, or a support ticket.",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
+    "ghostterm": {
+      "description": "256 KB cyclic mmap PTY logger and session resurrector: CLI and GUI",
       "category": "tools",
       "featured": false,
       "demo": true,
@@ -1256,6 +1406,16 @@
       "tag": "",
       "auto": false
     },
+    "homeo-suite": {
+      "description": "Five-tab homeopathic clinical suite: biochem, miasm, remedy, plus, labels",
+      "category": "health",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "Homeopathy": {
       "description": "100% Offline Hahnemannian Materia Medica, Differential Repertorizer, Organon of Medicine & Case Journal Standalone zero-dependency Rust binaries (homeopathy.exe & Homeopathy_GUI.exe) with all datasets and UI assets compressed inside — requiring zero external Python, Flask, or data folders at runtime.",
       "category": "health",
@@ -1277,7 +1437,7 @@
       "auto": false
     },
     "HybridKit": {
-      "description": "No description yet.",
+      "description": "HybridKit — Windows 10/11 Image Debloat, Tweak & Rust Suite Builder",
       "category": "kits",
       "featured": false,
       "demo": false,
@@ -1287,7 +1447,7 @@
       "auto": true
     },
     "i18n-kit": {
-      "description": "No description yet.",
+      "description": "The gettext pipeline a browser app actually needs. Zero dependencies, one file, works offline in Node and in a page.",
       "category": "kits",
       "featured": false,
       "demo": false,
@@ -1306,6 +1466,16 @@
       "tag": "",
       "auto": false
     },
+    "imgkit": {
+      "description": "Image format converter, 6-layer .ico builder and EXIF scrubber",
+      "category": "kits",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "INDIA": {
       "description": "Twenty-four Indian monuments rebuilt as live 3D miniatures in the browser — every dome and lattice screen generated in code, no photographs, no downloaded meshes.",
       "category": "learning",
@@ -1316,6 +1486,36 @@
       "tag": "",
       "pin": true,
       "auto": false
+    },
+    "invoix": {
+      "description": "Native GUI TOML invoice editor and vector A4 PDF compiler",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
+    "iotrap": {
+      "description": "100 ms disk latency and per-PID stall tracer: CLI and GUI",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
+    "jetcopy": {
+      "description": "High-speed Windows file copy, sync and verify utility: CLI and GUI",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
     },
     "KILN": {
       "description": "Spec in. Finished app out. A deterministic compiler for offline single-file apps — no model, no network, no dependencies.",
@@ -1470,6 +1670,26 @@
       "tag": "",
       "auto": false
     },
+    "mediaforge": {
+      "description": "FFmpeg media studio: audio demux, lossless trim, GIF, 2-pass compress",
+      "category": "media",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
+    "meetnote": {
+      "description": "Native GUI meeting notes composer and Markdown exporter",
+      "category": "media",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "ml-kit": {
       "description": "The classic algorithms from scratch for offline features: tf-idf, Naive Bayes, k-NN, k-means, PCA, ID3, linear regression and Markov chains — no model, no API key, no network.",
       "category": "kits",
@@ -1600,6 +1820,26 @@
       "tag": "",
       "auto": false
     },
+    "netguard": {
+      "description": "Socket and PID inspector, process killer and timed firewall port lock",
+      "category": "other",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
+    "nexdir": {
+      "description": "Fast repo and project launcher with .git/HEAD telemetry",
+      "category": "other",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "NIDHI": {
       "description": "A private record vault. Records, folders, tags and links between them — offline, in one HTML file, on your disk.",
       "category": "business",
@@ -1631,6 +1871,16 @@
       "tag": "",
       "auto": false
     },
+    "noor": {
+      "description": "Offline Quran and Hadith reader with search, marks and an Insert tool for Windows",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "offline-pdf-toolkit": {
       "description": "Merge, split, rotate, reorder, watermark, number and compress PDFs entirely in the browser — no upload, no account, no server, works offline.",
       "category": "tools",
@@ -1643,10 +1893,20 @@
       "rank": 7
     },
     "OMI": {
-      "description": "office-micro-installer",
+      "description": "Modular Microsoft Office Click-to-Run (C2R) installer, in-place modifier, channel switcher, and idempotent telemetry/privacy optimizer for Windows 10 (1809+) and Windows 11, built on .NET 8 / C# 12.",
       "category": "other",
       "featured": false,
       "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
+    "omnishell": {
+      "description": "Pure-Win32 card-based control hub for the modular native Windows utility suite",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
       "release": false,
       "kicker": "",
       "tag": "",
@@ -1673,6 +1933,16 @@
       "tag": "",
       "auto": false
     },
+    "pdfx": {
+      "description": "Low-memory PDF text inspector, metadata viewer and page splitter",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "pico": {
       "description": "A personal automation engine on the Python standard library alone: 66 rules, four risk tiers, universal undo, and an optional model that may only propose a command — never run one.",
       "category": "tools",
@@ -1683,6 +1953,16 @@
       "tag": "",
       "auto": false
     },
+    "pkgwatch": {
+      "description": "Installed software inventory, winget update check and silent install/uninstall wrapper",
+      "category": "other",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "planner-pro": {
       "description": "An offline-first planner for day, week, month and year. Multi-profile, PIN locked, no accounts, no servers, no networking code. ~210 KB of vanilla JS.",
       "category": "business",
@@ -1692,6 +1972,16 @@
       "kicker": "",
       "tag": "",
       "auto": false
+    },
+    "portlock": {
+      "description": "USB and removable drive security: autorun scanner, quarantine vault, drive vaccination",
+      "category": "other",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
     },
     "Print-kit": {
       "description": "No description yet.",
@@ -1713,6 +2003,16 @@
       "tag": "",
       "auto": false
     },
+    "pubz": {
+      "description": "HTML to EPUB3 compiler and chapter builder with a native GUI",
+      "category": "infra",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "raylib-starter": {
       "description": "One C file on raylib: fixed timestep, scenes, CRC-checked save and an ECS — the C answer to game-kit, built for the 10 MB ceiling.",
       "category": "kits",
@@ -1733,6 +2033,16 @@
       "tag": "",
       "auto": false
     },
+    "regexr": {
+      "description": "Live regex tester with highlighter and capture inspector",
+      "category": "other",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "remedy-finder": {
       "description": "An offline homeopathic repertory workbench — 178 remedies, 634 symptoms, 30,412 graded links from Repertorium Publicum (2008). Single-file HTML, PWA, no account, no tracking.",
       "category": "health",
@@ -1752,6 +2062,16 @@
       "kicker": "Homeopathy",
       "tag": "686 remedies · 7,786 links",
       "auto": false
+    },
+    "renamx": {
+      "description": "Safe dry-run batch renamer with collision guard and undo: CLI and GUI",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
     },
     "Repertorium-Publicum": {
       "description": "Repertorium Publicum (2008), an open Kent-derived repertory, as a searchable ledger — 74,480 rubrics, 735,460 graded remedy links, a case builder and grade-weighted repertorisation. Offline in one HTML file: no server, no account.",
@@ -1783,6 +2103,16 @@
       "tag": "",
       "auto": false,
       "rank": 3
+    },
+    "restx": {
+      "description": "API client, cURL importer and DNS, TCP, TTFB latency profiler",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
     },
     "retro-strike": {
       "description": "A complete retro third-person shooter in a single HTML file — a custom software 3D renderer and chiptune audio, no dependencies.",
@@ -1816,7 +2146,7 @@
       "auto": true
     },
     "sandbox-kit": {
-      "description": "No description yet.",
+      "description": "Run an untrusted command with a stated blast radius — or refuse. Zero dependencies, one file. The JavaScript implementation of the contract in Samhati's docs/EXEC-TIER.md, for pico's actions and any Node host that turns text into a process.",
       "category": "kits",
       "featured": false,
       "demo": false,
@@ -1866,6 +2196,26 @@
       "tag": "",
       "auto": false
     },
+    "shet": {
+      "description": "26x100 micro-spreadsheet with formula evaluator and cycle guard",
+      "category": "other",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
+    "signdoc": {
+      "description": "Streaming SHA-256 document stamper and integrity verifier: CLI and GUI",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "skills": {
       "description": "Reusable, machine-consumable skills extracted from every drsamonline project — a categorised, self-updating catalogue.",
       "category": "infra",
@@ -1885,6 +2235,16 @@
       "kicker": "",
       "tag": "",
       "auto": false
+    },
+    "skycast": {
+      "description": "Async weather widget with a 2 second timeout (wttr.in)",
+      "category": "other",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
     },
     "smartbill-app": {
       "description": "A fast, serverless single-page GST billing and invoicing app for Indian businesses, with local IndexedDB storage.",
@@ -1929,6 +2289,16 @@
       "tag": "",
       "auto": false
     },
+    "snipr": {
+      "description": "In-memory Python, shell and JSON scratchpad with timeout guard",
+      "category": "other",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
     "sorex": {
       "description": "A featherweight FLTK browser for machines the modern web forgot — a hardened, shell-scriptable fork of Dillo.",
       "category": "tools",
@@ -1972,7 +2342,7 @@
       "auto": false
     },
     "sw-kit": {
-      "description": "No description yet.",
+      "description": "sw-kit — the service worker and the offline page, generated",
       "category": "kits",
       "featured": false,
       "demo": false,
@@ -2022,10 +2392,20 @@
       "auto": false
     },
     "test-kit": {
-      "description": "No description yet.",
+      "description": "test-kit — the four tests a single-file app needs",
       "category": "kits",
       "featured": false,
       "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
+    "the-elder-crypts": {
+      "description": "First-person retro 3D dungeon crawler in the browser, built with Three.js and Vite",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
       "release": false,
       "kicker": "",
       "tag": "",
@@ -2080,6 +2460,26 @@
       "kicker": "",
       "tag": "",
       "auto": false
+    },
+    "tp-radio": {
+      "description": "TP Radio: ultra-compact multi-edition Windows media player in C++, C# and x64 assembly",
+      "category": "infra",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
+    "traymini": {
+      "description": "Window manager: hide to tray, always-on-top, opacity, auto-rules and hotkeys",
+      "category": "other",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
     },
     "trestle": {
       "description": "Twelve Windows system-maintenance tools in one Rust workspace. One shared Win32 layer, two binaries per tool, no runtime, no installer, no telemetry — and every command labelled with what it actually does.",
@@ -2142,6 +2542,16 @@
       "kicker": "",
       "tag": "",
       "auto": false
+    },
+    "vclip": {
+      "description": "50-item clipboard ring with transforms and visual diff",
+      "category": "business",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
     },
     "Veldra": {
       "description": "A town that builds itself. One hero who has to hold it.",
@@ -2258,6 +2668,36 @@
       "category": "other",
       "featured": false,
       "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
+    "winstate": {
+      "description": "winstate: atomic state.json, .json.bad quarantine and the test-mode guard the Windows utilities share",
+      "category": "tools",
+      "featured": false,
+      "demo": false,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
+    "wvm": {
+      "description": "Windows app packer and virtualizer: single-EXE packing, VFS and virtual registry in Rust",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
+      "release": false,
+      "kicker": "",
+      "tag": "",
+      "auto": true
+    },
+    "xtr": {
+      "description": "Universal archive and PE-SFX overlay extractor: CLI and GUI",
+      "category": "tools",
+      "featured": false,
+      "demo": true,
       "release": false,
       "kicker": "",
       "tag": "",
